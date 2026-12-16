@@ -1,0 +1,6 @@
+# Keep bytes stable on every OS: evidence files are verified by SHA-256.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.xlsx binary
+outputs/**/evidence/** -text
