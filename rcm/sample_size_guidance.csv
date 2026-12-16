@@ -1,0 +1,7 @@
+frequency,max_occurrences_per_quarter,sample_size_lower_risk,sample_size_higher_risk
+Annual,1,1,1
+Quarterly,1,1,1
+Monthly,3,2,2
+Weekly,13,5,15
+Daily,63,20,40
+Multiple times per day,999999,25,60

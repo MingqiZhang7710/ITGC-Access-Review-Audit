@@ -1,0 +1,22 @@
+name: ticket-link
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+permissions:
+  issues: read
+  pull-requests: read
+jobs:
+  ticket-link:
+    runs-on: ubuntu-latest
+    steps:
+      - name: PR must reference an approved change ticket (LFC-<issue number>)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event.pull_request.title }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          key=$(printf '%s\n%s' "$TITLE" "$BODY" | grep -oE 'LFC-[0-9]+' | head -1 || true)
+          if [ -z "$key" ]; then echo "No LFC-<n> change ticket referenced"; exit 1; fi
+          labels=$(gh api "repos/${{ github.repository }}/issues/${key#LFC-}" --jq '[.labels[].name] | join(",")')
+          echo "$key labels: $labels"
+          case ",$labels," in *,change-approved,*) echo "Ticket approved";; *) echo "Ticket $key is not approved"; exit 1;; esac

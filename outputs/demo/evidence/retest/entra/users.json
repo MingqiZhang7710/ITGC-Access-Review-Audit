@@ -1,0 +1,3305 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users",
+  "value": [
+    {
+      "id": "2a79b6bc-3752-44fa-871f-55031919210a",
+      "userPrincipalName": "steven.mccoy@larkspur-freight.example",
+      "displayName": "Steven Mccoy",
+      "mail": "steven.mccoy@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10001",
+      "department": "Executive",
+      "jobTitle": "Chief Executive Officer",
+      "userType": "Member",
+      "createdDateTime": "2019-02-01T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "873f2489-20bf-4b24-9f6c-5977699e817d",
+      "userPrincipalName": "jeffrey.parker@larkspur-freight.example",
+      "displayName": "Jeffrey Parker",
+      "mail": "jeffrey.parker@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10002",
+      "department": "Executive",
+      "jobTitle": "Chief Financial Officer",
+      "userType": "Member",
+      "createdDateTime": "2017-03-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "51f2f6fc-f2d9-4147-853a-7c93a8f4e88c",
+      "userPrincipalName": "wayne.shepard@larkspur-freight.example",
+      "displayName": "Wayne Shepard",
+      "mail": "wayne.shepard@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10003",
+      "department": "Executive",
+      "jobTitle": "Chief Operating Officer",
+      "userType": "Member",
+      "createdDateTime": "2020-10-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "ee0d43f1-950e-4cf4-b4a5-8d4ff7b5fae0",
+      "userPrincipalName": "dawn.short@larkspur-freight.example",
+      "displayName": "Dawn Short",
+      "mail": "dawn.short@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10004",
+      "department": "Executive",
+      "jobTitle": "Chief Information Officer",
+      "userType": "Member",
+      "createdDateTime": "2024-01-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "9f67035a-2174-4f8f-9fae-4fea962f4880",
+      "userPrincipalName": "brendan.zimmerman@larkspur-freight.example",
+      "displayName": "Brendan Zimmerman",
+      "mail": "brendan.zimmerman@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10005",
+      "department": "Executive",
+      "jobTitle": "General Counsel",
+      "userType": "Member",
+      "createdDateTime": "2017-12-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "dfbaeb99-124b-4e11-a827-9860be0e3fac",
+      "userPrincipalName": "yvonne.owens@larkspur-freight.example",
+      "displayName": "Yvonne Owens",
+      "mail": "yvonne.owens@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10006",
+      "department": "Finance & Accounting",
+      "jobTitle": "Corporate Controller",
+      "userType": "Member",
+      "createdDateTime": "2019-11-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "19d4c4ce-0cc2-43dd-bbc2-8545a4009c47",
+      "userPrincipalName": "miranda.silva@larkspur-freight.example",
+      "displayName": "Miranda Silva",
+      "mail": "miranda.silva@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10007",
+      "department": "Finance & Accounting",
+      "jobTitle": "Accounting Manager",
+      "userType": "Member",
+      "createdDateTime": "2025-05-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "9d4326a3-4e10-4ffb-954d-dc3ae8df80e0",
+      "userPrincipalName": "anthony.williams@larkspur-freight.example",
+      "displayName": "Anthony Williams",
+      "mail": "anthony.williams@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10008",
+      "department": "Finance & Accounting",
+      "jobTitle": "Staff Accountant",
+      "userType": "Member",
+      "createdDateTime": "2020-10-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "a2922d5c-14b6-43ea-8928-c1bba9293721",
+      "userPrincipalName": "michelle.thompson@larkspur-freight.example",
+      "displayName": "Michelle Thompson",
+      "mail": "michelle.thompson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10009",
+      "department": "Finance & Accounting",
+      "jobTitle": "AP Specialist",
+      "userType": "Member",
+      "createdDateTime": "2024-06-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "31b9081f-52f1-4dd6-a0c5-1130dbd7db28",
+      "userPrincipalName": "amanda.jones@larkspur-freight.example",
+      "displayName": "Amanda Jones",
+      "mail": "amanda.jones@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10010",
+      "department": "Finance & Accounting",
+      "jobTitle": "Senior Accountant",
+      "userType": "Member",
+      "createdDateTime": "2025-07-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "61f337d3-f2ee-4355-a779-0ce0b6af1cf9",
+      "userPrincipalName": "nicholas.morris@larkspur-freight.example",
+      "displayName": "Nicholas Morris",
+      "mail": "nicholas.morris@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10011",
+      "department": "Finance & Accounting",
+      "jobTitle": "Financial Analyst",
+      "userType": "Member",
+      "createdDateTime": "2018-11-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "80478058-36f1-4690-ab2e-af2eed5d2d6c",
+      "userPrincipalName": "megan.patton@larkspur-freight.example",
+      "displayName": "Megan Patton",
+      "mail": "megan.patton@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10012",
+      "department": "Finance & Accounting",
+      "jobTitle": "AR Specialist",
+      "userType": "Member",
+      "createdDateTime": "2017-07-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "2db2df34-3a14-49c0-af7e-4c5718639a0b",
+      "userPrincipalName": "savannah.merritt@larkspur-freight.example",
+      "displayName": "Savannah Merritt",
+      "mail": "savannah.merritt@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10013",
+      "department": "Finance & Accounting",
+      "jobTitle": "Staff Accountant",
+      "userType": "Member",
+      "createdDateTime": "2017-08-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "259e8f91-8040-4924-bde6-3ccb4cb0c3c6",
+      "userPrincipalName": "john.smith@larkspur-freight.example",
+      "displayName": "John Smith",
+      "mail": "john.smith@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10014",
+      "department": "Finance & Accounting",
+      "jobTitle": "AP Specialist",
+      "userType": "Member",
+      "createdDateTime": "2025-11-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "0fc31097-965a-4fcd-89f7-b19162c6b25f",
+      "userPrincipalName": "joshua.spence@larkspur-freight.example",
+      "displayName": "Joshua Spence",
+      "mail": "joshua.spence@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10015",
+      "department": "Finance & Accounting",
+      "jobTitle": "Senior Accountant",
+      "userType": "Member",
+      "createdDateTime": "2026-05-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "ec110bcd-810e-40de-bb7f-7d63a94a768e",
+      "userPrincipalName": "william.gardner@larkspur-freight.example",
+      "displayName": "William Gardner",
+      "mail": "william.gardner@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10016",
+      "department": "Finance & Accounting",
+      "jobTitle": "Financial Analyst",
+      "userType": "Member",
+      "createdDateTime": "2021-06-04T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "8fbc7fe9-291e-45a3-9d96-a8606c26a293",
+      "userPrincipalName": "james.mejia@larkspur-freight.example",
+      "displayName": "James Mejia",
+      "mail": "james.mejia@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10017",
+      "department": "Finance & Accounting",
+      "jobTitle": "AR Specialist",
+      "userType": "Member",
+      "createdDateTime": "2024-02-21T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "48a37854-ec7f-4d1e-8573-b8de62dfb23f",
+      "userPrincipalName": "amanda.martin@larkspur-freight.example",
+      "displayName": "Amanda Martin",
+      "mail": "amanda.martin@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10018",
+      "department": "Finance & Accounting",
+      "jobTitle": "Staff Accountant",
+      "userType": "Member",
+      "createdDateTime": "2023-05-25T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "62b79c16-1188-4900-b7c5-234c6a677095",
+      "userPrincipalName": "joseph.bailey@larkspur-freight.example",
+      "displayName": "Joseph Bailey",
+      "mail": "joseph.bailey@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10019",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2017-10-10T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "18857056-55e9-40ab-8b5e-2c53c5d3258c",
+      "userPrincipalName": "angela.rice@larkspur-freight.example",
+      "displayName": "Angela Rice",
+      "mail": "angela.rice@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10020",
+      "department": "Finance & Accounting",
+      "jobTitle": "Senior Accountant",
+      "userType": "Member",
+      "createdDateTime": "2020-06-27T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "75e7472c-bfcb-43f3-b1ff-9b5f631e3e23",
+      "userPrincipalName": "dustin.white@larkspur-freight.example",
+      "displayName": "Dustin White",
+      "mail": "dustin.white@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10021",
+      "department": "Finance & Accounting",
+      "jobTitle": "Financial Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-10-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "904dedaa-aeeb-4b17-8ec7-d5f613d51f21",
+      "userPrincipalName": "austin.foster@larkspur-freight.example",
+      "displayName": "Austin Foster",
+      "mail": "austin.foster@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10022",
+      "department": "Finance & Accounting",
+      "jobTitle": "AR Specialist",
+      "userType": "Member",
+      "createdDateTime": "2026-01-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "ea21fc40-3618-4b84-9e07-c37cdc8f98b8",
+      "userPrincipalName": "trevor.brewer@larkspur-freight.example",
+      "displayName": "Trevor Brewer",
+      "mail": "trevor.brewer@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10023",
+      "department": "Procurement",
+      "jobTitle": "Procurement Analyst",
+      "userType": "Member",
+      "createdDateTime": "2025-12-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "79305637-d5c4-4ec8-8c02-3c4b67b9979d",
+      "userPrincipalName": "amanda.baker@larkspur-freight.example",
+      "displayName": "Amanda Baker",
+      "mail": "amanda.baker@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10024",
+      "department": "Procurement",
+      "jobTitle": "Procurement Director",
+      "userType": "Member",
+      "createdDateTime": "2017-09-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "1f319d73-9c87-4d9e-b6a5-543d3da3abf0",
+      "userPrincipalName": "alexander.murphy@larkspur-freight.example",
+      "displayName": "Alexander Murphy",
+      "mail": "alexander.murphy@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10025",
+      "department": "Procurement",
+      "jobTitle": "Purchasing Manager",
+      "userType": "Member",
+      "createdDateTime": "2022-09-01T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "6d500101-1162-439e-9459-a0d6d29a4a14",
+      "userPrincipalName": "jessica.cooper@larkspur-freight.example",
+      "displayName": "Jessica Cooper",
+      "mail": "jessica.cooper@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10026",
+      "department": "Procurement",
+      "jobTitle": "Buyer",
+      "userType": "Member",
+      "createdDateTime": "2020-06-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "eb9050b9-b516-4828-bdb6-8a56930bc0b7",
+      "userPrincipalName": "joseph.dodson@larkspur-freight.example",
+      "displayName": "Joseph Dodson",
+      "mail": "joseph.dodson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10027",
+      "department": "Procurement",
+      "jobTitle": "Procurement Analyst",
+      "userType": "Member",
+      "createdDateTime": "2018-03-07T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "616670c2-45d4-4b2c-80f0-272cdf1d2629",
+      "userPrincipalName": "carl.cox@larkspur-freight.example",
+      "displayName": "Carl Cox",
+      "mail": "carl.cox@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10028",
+      "department": "Procurement",
+      "jobTitle": "Buyer",
+      "userType": "Member",
+      "createdDateTime": "2022-07-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "e10ae47e-0e6d-4d74-a282-3777d682e649",
+      "userPrincipalName": "christina.king@larkspur-freight.example",
+      "displayName": "Christina King",
+      "mail": "christina.king@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10029",
+      "department": "Procurement",
+      "jobTitle": "Procurement Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-08-04T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "dc579f99-467a-4486-9326-962944aa281f",
+      "userPrincipalName": "mary.roth@larkspur-freight.example",
+      "displayName": "Mary Roth",
+      "mail": "mary.roth@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10030",
+      "department": "Procurement",
+      "jobTitle": "Buyer",
+      "userType": "Member",
+      "createdDateTime": "2025-08-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "d6e9bd41-b88e-400c-8b16-e1f95cd92195",
+      "userPrincipalName": "luis.walters@larkspur-freight.example",
+      "displayName": "Luis Walters",
+      "mail": "luis.walters@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10031",
+      "department": "Procurement",
+      "jobTitle": "Procurement Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-05-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "24efbfc8-a3bb-45e4-b3b0-368d20f27833",
+      "userPrincipalName": "sherry.arnold@larkspur-freight.example",
+      "displayName": "Sherry Arnold",
+      "mail": "sherry.arnold@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10032",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2021-07-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "0bc1e2ce-6bda-42c2-8bce-5bb17711d0a8",
+      "userPrincipalName": "kenneth.norris@larkspur-freight.example",
+      "displayName": "Kenneth Norris",
+      "mail": "kenneth.norris@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10033",
+      "department": "Procurement",
+      "jobTitle": "Procurement Analyst",
+      "userType": "Member",
+      "createdDateTime": "2017-03-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "eb9d399d-dc5e-44fe-a9e1-1bc10bb087bd",
+      "userPrincipalName": "natasha.davis@larkspur-freight.example",
+      "displayName": "Natasha Davis",
+      "mail": "natasha.davis@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10034",
+      "department": "HR & Payroll",
+      "jobTitle": "HR Director",
+      "userType": "Member",
+      "createdDateTime": "2021-07-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "1ac2f499-afae-440a-9d26-c518f13f076f",
+      "userPrincipalName": "bernard.jackson@larkspur-freight.example",
+      "displayName": "Bernard Jackson",
+      "mail": "bernard.jackson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10035",
+      "department": "HR & Payroll",
+      "jobTitle": "Payroll Manager",
+      "userType": "Member",
+      "createdDateTime": "2018-07-12T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "f644f71f-a97e-4723-b513-b3678bd5b406",
+      "userPrincipalName": "joshua.myers@larkspur-freight.example",
+      "displayName": "Joshua Myers",
+      "mail": "joshua.myers@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10036",
+      "department": "HR & Payroll",
+      "jobTitle": "HR Generalist",
+      "userType": "Member",
+      "createdDateTime": "2020-03-25T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "e02a4428-e68d-4bfa-8232-fbbd7f047e43",
+      "userPrincipalName": "heather.johnson@larkspur-freight.example",
+      "displayName": "Heather Johnson",
+      "mail": "heather.johnson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10037",
+      "department": "HR & Payroll",
+      "jobTitle": "Payroll Specialist",
+      "userType": "Member",
+      "createdDateTime": "2023-06-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "45ce9a87-a2b9-4a0f-90ee-31d7376af788",
+      "userPrincipalName": "lindsey.valenzuela@larkspur-freight.example",
+      "displayName": "Lindsey Valenzuela",
+      "mail": "lindsey.valenzuela@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10038",
+      "department": "HR & Payroll",
+      "jobTitle": "Recruiter",
+      "userType": "Member",
+      "createdDateTime": "2025-12-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "c819f801-d93a-4f61-82e6-99c95b712125",
+      "userPrincipalName": "charles.rivera@larkspur-freight.example",
+      "displayName": "Charles Rivera",
+      "mail": "charles.rivera@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10039",
+      "department": "HR & Payroll",
+      "jobTitle": "HR Generalist",
+      "userType": "Member",
+      "createdDateTime": "2024-07-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "1b471a34-4419-4ff9-86b1-c73d701afbae",
+      "userPrincipalName": "alexander.williams@larkspur-freight.example",
+      "displayName": "Alexander Williams",
+      "mail": "alexander.williams@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10040",
+      "department": "Finance & Accounting",
+      "jobTitle": "Staff Accountant",
+      "userType": "Member",
+      "createdDateTime": "2017-11-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "09676cab-c9a7-4c75-8fd8-9d8ac8f62214",
+      "userPrincipalName": "jason.waller@larkspur-freight.example",
+      "displayName": "Jason Waller",
+      "mail": "jason.waller@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10041",
+      "department": "HR & Payroll",
+      "jobTitle": "Recruiter",
+      "userType": "Member",
+      "createdDateTime": "2021-10-14T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "3632ebef-530c-4533-9350-435314819897",
+      "userPrincipalName": "elizabeth.hughes@larkspur-freight.example",
+      "displayName": "Elizabeth Hughes",
+      "mail": "elizabeth.hughes@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10042",
+      "department": "IT Operations",
+      "jobTitle": "IT Operations Manager",
+      "userType": "Member",
+      "createdDateTime": "2024-08-07T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "e563b681-cb98-43fe-907e-68a00d553b28",
+      "userPrincipalName": "nicholas.jenkins@larkspur-freight.example",
+      "displayName": "Nicholas Jenkins",
+      "mail": "nicholas.jenkins@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10043",
+      "department": "IT Operations",
+      "jobTitle": "Infrastructure Lead",
+      "userType": "Member",
+      "createdDateTime": "2024-10-25T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "6e6e292e-18f5-4db3-9e5d-5bc10c1b76a3",
+      "userPrincipalName": "melanie.rogers@larkspur-freight.example",
+      "displayName": "Melanie Rogers",
+      "mail": "melanie.rogers@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10044",
+      "department": "IT Operations",
+      "jobTitle": "Systems Administrator",
+      "userType": "Member",
+      "createdDateTime": "2022-05-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "23c27938-3726-47a2-80e4-4470b95a7f4b",
+      "userPrincipalName": "julie.petersen@larkspur-freight.example",
+      "displayName": "Julie Petersen",
+      "mail": "julie.petersen@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10045",
+      "department": "IT Operations",
+      "jobTitle": "Identity Administrator",
+      "userType": "Member",
+      "createdDateTime": "2025-11-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "8026781d-7303-4bbe-8274-05462920b859",
+      "userPrincipalName": "sara.williams@larkspur-freight.example",
+      "displayName": "Sara Williams",
+      "mail": "sara.williams@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10046",
+      "department": "IT Operations",
+      "jobTitle": "Service Desk Analyst",
+      "userType": "Member",
+      "createdDateTime": "2020-08-27T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "49fcb98c-890f-44c5-afdc-3d8c7e24629e",
+      "userPrincipalName": "brittany.richardson@larkspur-freight.example",
+      "displayName": "Brittany Richardson",
+      "mail": "brittany.richardson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10047",
+      "department": "IT Operations",
+      "jobTitle": "Network Engineer",
+      "userType": "Member",
+      "createdDateTime": "2018-12-10T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "830a064e-a69a-4402-9fb4-7446a89b5abe",
+      "userPrincipalName": "mary.reed@larkspur-freight.example",
+      "displayName": "Mary Reed",
+      "mail": "mary.reed@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10048",
+      "department": "IT Operations",
+      "jobTitle": "ERP Administrator",
+      "userType": "Member",
+      "createdDateTime": "2022-01-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "a5674e24-b7b1-4895-a888-cc53e6c5f91d",
+      "userPrincipalName": "andrew.wilson@larkspur-freight.example",
+      "displayName": "Andrew Wilson",
+      "mail": "andrew.wilson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10049",
+      "department": "IT Operations",
+      "jobTitle": "Systems Administrator",
+      "userType": "Member",
+      "createdDateTime": "2022-03-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "84def7bd-c02f-48fd-977d-71b1d4cf6c20",
+      "userPrincipalName": "caleb.aguirre@larkspur-freight.example",
+      "displayName": "Caleb Aguirre",
+      "mail": "caleb.aguirre@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10050",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-12-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "1af0478d-7ad4-40cc-a5c3-e6c1f800e83e",
+      "userPrincipalName": "caitlin.jackson@larkspur-freight.example",
+      "displayName": "Caitlin Jackson",
+      "mail": "caitlin.jackson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10051",
+      "department": "IT Operations",
+      "jobTitle": "Service Desk Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-08-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "6ebca3ae-2342-41c7-9569-04bc6d827bdf",
+      "userPrincipalName": "amy.rose@larkspur-freight.example",
+      "displayName": "Amy Rose",
+      "mail": "amy.rose@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10052",
+      "department": "IT Operations",
+      "jobTitle": "Network Engineer",
+      "userType": "Member",
+      "createdDateTime": "2017-05-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "02c8ceb7-07ed-49d8-b5d4-ce5d7f7a2d1e",
+      "userPrincipalName": "randy.salinas@larkspur-freight.example",
+      "displayName": "Randy Salinas",
+      "mail": "randy.salinas@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10053",
+      "department": "IT Operations",
+      "jobTitle": "ERP Administrator",
+      "userType": "Member",
+      "createdDateTime": "2018-06-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "c2266550-5975-49fd-95e8-9c438f20c0ca",
+      "userPrincipalName": "monica.yu@larkspur-freight.example",
+      "displayName": "Monica Yu",
+      "mail": "monica.yu@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10054",
+      "department": "Engineering",
+      "jobTitle": "Director of Engineering",
+      "userType": "Member",
+      "createdDateTime": "2021-03-15T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "ed6c5354-7b75-4f3c-b91e-e27d5504c4b1",
+      "userPrincipalName": "michelle.stark@larkspur-freight.example",
+      "displayName": "Michelle Stark",
+      "mail": "michelle.stark@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10055",
+      "department": "Engineering",
+      "jobTitle": "Engineering Manager",
+      "userType": "Member",
+      "createdDateTime": "2018-04-15T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "bfa3a0d4-a26d-4434-a18b-cfd2ccf3434c",
+      "userPrincipalName": "april.valdez@larkspur-freight.example",
+      "displayName": "April Valdez",
+      "mail": "april.valdez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10056",
+      "department": "Engineering",
+      "jobTitle": "Engineering Manager",
+      "userType": "Member",
+      "createdDateTime": "2022-09-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "c80418bb-17e0-4858-9ab2-d0376bd24d6b",
+      "userPrincipalName": "kimberly.davis@larkspur-freight.example",
+      "displayName": "Kimberly Davis",
+      "mail": "kimberly.davis@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10057",
+      "department": "Engineering",
+      "jobTitle": "Engineering Manager",
+      "userType": "Member",
+      "createdDateTime": "2020-05-14T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "aa534f5e-b8aa-4b65-99b2-78c4e7928c33",
+      "userPrincipalName": "tom.cline@larkspur-freight.example",
+      "displayName": "Tom Cline",
+      "mail": "tom.cline@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10058",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2022-04-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "6032d95a-2fcb-4a25-8158-c69e8dce76b5",
+      "userPrincipalName": "michael.villa@larkspur-freight.example",
+      "displayName": "Michael Villa",
+      "mail": "michael.villa@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10059",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2021-12-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "1a2f46f6-422d-4972-bb59-8f95a7fc40cf",
+      "userPrincipalName": "martha.long@larkspur-freight.example",
+      "displayName": "Martha Long",
+      "mail": "martha.long@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10060",
+      "department": "IT Operations",
+      "jobTitle": "Service Desk Analyst",
+      "userType": "Member",
+      "createdDateTime": "2025-07-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "ea5a83d8-41cc-414a-b6dd-000e4cbb0e80",
+      "userPrincipalName": "janet.burns@larkspur-freight.example",
+      "displayName": "Janet Burns",
+      "mail": "janet.burns@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10061",
+      "department": "Engineering",
+      "jobTitle": "DevOps Engineer",
+      "userType": "Member",
+      "createdDateTime": "2023-06-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "63485316-5bdc-4cb7-96ed-9dcd39d43004",
+      "userPrincipalName": "arthur.ali@larkspur-freight.example",
+      "displayName": "Arthur Ali",
+      "mail": "arthur.ali@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10062",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2021-10-10T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "7dbaf1a2-2f3e-49d0-accf-62242de74420",
+      "userPrincipalName": "matthew.davis@larkspur-freight.example",
+      "displayName": "Matthew Davis",
+      "mail": "matthew.davis@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10063",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2019-02-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "64b54e96-5c4e-4da8-bba3-0c85adc669b3",
+      "userPrincipalName": "katie.jones@larkspur-freight.example",
+      "displayName": "Katie Jones",
+      "mail": "katie.jones@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10064",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "userType": "Member",
+      "createdDateTime": "2022-05-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "86d79a64-1cfd-47f2-8849-22cc8cdffa59",
+      "userPrincipalName": "jesse.roth@larkspur-freight.example",
+      "displayName": "Jesse Roth",
+      "mail": "jesse.roth@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10065",
+      "department": "Engineering",
+      "jobTitle": "DevOps Engineer",
+      "userType": "Member",
+      "createdDateTime": "2017-01-24T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "cc69b12b-0046-4bc4-858c-7cf86c8004b2",
+      "userPrincipalName": "angie.moreno@larkspur-freight.example",
+      "displayName": "Angie Moreno",
+      "mail": "angie.moreno@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10066",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2017-03-04T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "ae7fb6ad-7bd8-465f-a9cc-b9200e8c9038",
+      "userPrincipalName": "george.moody@larkspur-freight.example",
+      "displayName": "George Moody",
+      "mail": "george.moody@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10067",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2020-12-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "8c70e7c9-c24b-4724-bc69-ce92f47581e5",
+      "userPrincipalName": "robert.burnett@larkspur-freight.example",
+      "displayName": "Robert Burnett",
+      "mail": "robert.burnett@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10068",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "userType": "Member",
+      "createdDateTime": "2024-08-04T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "7fe3415c-4d27-40b1-9465-3187859de7c0",
+      "userPrincipalName": "laura.young@larkspur-freight.example",
+      "displayName": "Laura Young",
+      "mail": "laura.young@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10069",
+      "department": "Engineering",
+      "jobTitle": "DevOps Engineer",
+      "userType": "Member",
+      "createdDateTime": "2025-10-24T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "28e7ba95-d71d-4a12-97a0-8c2694f5b1a0",
+      "userPrincipalName": "lisa.harvey@larkspur-freight.example",
+      "displayName": "Lisa Harvey",
+      "mail": "lisa.harvey@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10070",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2022-06-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "6739603f-2a3d-40ef-9034-2cefff3c627f",
+      "userPrincipalName": "marisa.navarro@larkspur-freight.example",
+      "displayName": "Marisa Navarro",
+      "mail": "marisa.navarro@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10071",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2020-09-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "4c750a0d-ef76-44c4-bd47-8426a0a0a6bf",
+      "userPrincipalName": "ashley.mosley@larkspur-freight.example",
+      "displayName": "Ashley Mosley",
+      "mail": "ashley.mosley@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10072",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "userType": "Member",
+      "createdDateTime": "2026-03-29T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "ac3cadd1-5896-41b3-9784-7a1bdfd52789",
+      "userPrincipalName": "ivan.chavez@larkspur-freight.example",
+      "displayName": "Ivan Chavez",
+      "mail": "ivan.chavez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10073",
+      "department": "Engineering",
+      "jobTitle": "DevOps Engineer",
+      "userType": "Member",
+      "createdDateTime": "2020-02-21T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "a2cbfcf8-9617-4713-8602-7a1dae4c8630",
+      "userPrincipalName": "brandi.mendez@larkspur-freight.example",
+      "displayName": "Brandi Mendez",
+      "mail": "brandi.mendez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10074",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2020-06-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "cf9030af-f96f-4279-9e21-765ae48056a0",
+      "userPrincipalName": "alicia.stevens@larkspur-freight.example",
+      "displayName": "Alicia Stevens",
+      "mail": "alicia.stevens@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10075",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2024-06-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "d37ce693-e17d-471c-949f-2e940346debb",
+      "userPrincipalName": "amanda.duncan@larkspur-freight.example",
+      "displayName": "Amanda Duncan",
+      "mail": "amanda.duncan@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10076",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "userType": "Member",
+      "createdDateTime": "2017-07-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "a318a00e-bde7-4c91-89e2-b91e707c9a98",
+      "userPrincipalName": "stephanie.humphrey@larkspur-freight.example",
+      "displayName": "Stephanie Humphrey",
+      "mail": "stephanie.humphrey@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10077",
+      "department": "Engineering",
+      "jobTitle": "DevOps Engineer",
+      "userType": "Member",
+      "createdDateTime": "2020-03-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "7ba8716d-afc0-4f1d-8fa8-7dc45aef9c88",
+      "userPrincipalName": "david.schroeder@larkspur-freight.example",
+      "displayName": "David Schroeder",
+      "mail": "david.schroeder@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10078",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2023-10-13T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "a5cba9f0-4bb0-4b1a-8046-7520988f3735",
+      "userPrincipalName": "carl.smith@larkspur-freight.example",
+      "displayName": "Carl Smith",
+      "mail": "carl.smith@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10079",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2017-04-21T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "f2d5953a-9b56-402c-83db-1a1ce929d89d",
+      "userPrincipalName": "nicholas.bell@larkspur-freight.example",
+      "displayName": "Nicholas Bell",
+      "mail": "nicholas.bell@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10080",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "userType": "Member",
+      "createdDateTime": "2019-06-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "70d55146-f912-4ebd-8a82-22f364cf6885",
+      "userPrincipalName": "randy.dillon@larkspur-freight.example",
+      "displayName": "Randy Dillon",
+      "mail": "randy.dillon@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10081",
+      "department": "Engineering",
+      "jobTitle": "DevOps Engineer",
+      "userType": "Member",
+      "createdDateTime": "2024-05-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "6bbe1b6b-bdb4-414f-bf88-e01fcf5841e2",
+      "userPrincipalName": "sarah.harris@larkspur-freight.example",
+      "displayName": "Sarah Harris",
+      "mail": "sarah.harris@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10082",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2021-05-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "be5b974d-2089-4d52-a6f4-2238c5144037",
+      "userPrincipalName": "charles.hahn@larkspur-freight.example",
+      "displayName": "Charles Hahn",
+      "mail": "charles.hahn@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10083",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2021-04-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "4edfec1f-1d5f-4cfa-b64d-f3be9299bdc2",
+      "userPrincipalName": "robert.salas@larkspur-freight.example",
+      "displayName": "Robert Salas",
+      "mail": "robert.salas@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10084",
+      "department": "Sales",
+      "jobTitle": "VP Sales",
+      "userType": "Member",
+      "createdDateTime": "2019-02-12T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "ddce88ef-cfd0-46e9-ba28-a1fe987d3532",
+      "userPrincipalName": "russell.hunter@larkspur-freight.example",
+      "displayName": "Russell Hunter",
+      "mail": "russell.hunter@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10085",
+      "department": "Sales",
+      "jobTitle": "Regional Sales Manager",
+      "userType": "Member",
+      "createdDateTime": "2026-08-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "e7d477af-6d0f-46ba-8cec-b2c8138f9792",
+      "userPrincipalName": "linda.maldonado@larkspur-freight.example",
+      "displayName": "Linda Maldonado",
+      "mail": "linda.maldonado@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10086",
+      "department": "Sales",
+      "jobTitle": "Regional Sales Manager",
+      "userType": "Member",
+      "createdDateTime": "2018-02-27T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "3fce1883-2143-4704-89e7-c077b5c6343f",
+      "userPrincipalName": "mary.hughes@larkspur-freight.example",
+      "displayName": "Mary Hughes",
+      "mail": "mary.hughes@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10087",
+      "department": "Sales",
+      "jobTitle": "Regional Sales Manager",
+      "userType": "Member",
+      "createdDateTime": "2018-04-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "9ece0c1e-fd51-4a56-8869-0255bd6667a9",
+      "userPrincipalName": "jeremiah.mack@larkspur-freight.example",
+      "displayName": "Jeremiah Mack",
+      "mail": "jeremiah.mack@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10088",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2021-01-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "84d01a0e-3eb4-4d12-b686-fd53aade2c52",
+      "userPrincipalName": "sherry.woods@larkspur-freight.example",
+      "displayName": "Sherry Woods",
+      "mail": "sherry.woods@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10089",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2020-12-27T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "4e971cb3-38f2-4b6c-8ed3-850425218615",
+      "userPrincipalName": "cathy.rocha@larkspur-freight.example",
+      "displayName": "Cathy Rocha",
+      "mail": "cathy.rocha@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10090",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2017-03-12T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "aa8247db-652f-4616-b70e-98bdabe7f0b3",
+      "userPrincipalName": "bailey.martin@larkspur-freight.example",
+      "displayName": "Bailey Martin",
+      "mail": "bailey.martin@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10091",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2024-08-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "08534fad-672a-442a-b701-9fc4c80ff3cb",
+      "userPrincipalName": "claudia.wilson@larkspur-freight.example",
+      "displayName": "Claudia Wilson",
+      "mail": "claudia.wilson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10092",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2020-06-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "0d105d45-0d12-40d8-9fb2-02b32642f48f",
+      "userPrincipalName": "dennis.taylor@larkspur-freight.example",
+      "displayName": "Dennis Taylor",
+      "mail": "dennis.taylor@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10093",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-02-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "0327a41b-2455-4a67-a93e-99e3ef2c3251",
+      "userPrincipalName": "kathleen.gordon@larkspur-freight.example",
+      "displayName": "Kathleen Gordon",
+      "mail": "kathleen.gordon@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10094",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2026-08-10T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "c85b5fd8-51b5-4c8e-8e52-dcc996867ccf",
+      "userPrincipalName": "elizabeth.middleton@larkspur-freight.example",
+      "displayName": "Elizabeth Middleton",
+      "mail": "elizabeth.middleton@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10095",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2021-10-07T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "2de09c1f-ee3c-4fd8-8dea-11f999282cce",
+      "userPrincipalName": "holly.curry@larkspur-freight.example",
+      "displayName": "Holly Curry",
+      "mail": "holly.curry@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10096",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2025-09-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "f7082e45-7fe7-4f08-85ad-432c5f3c2e53",
+      "userPrincipalName": "joseph.perez@larkspur-freight.example",
+      "displayName": "Joseph Perez",
+      "mail": "joseph.perez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10097",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2018-10-07T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "2636fd7c-a82d-4d42-bfeb-ca6bd4776b63",
+      "userPrincipalName": "dana.gordon@larkspur-freight.example",
+      "displayName": "Dana Gordon",
+      "mail": "dana.gordon@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10098",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2024-08-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "6012c5b3-e8ba-4663-9140-4f33b8a28ca6",
+      "userPrincipalName": "matthew.flores@larkspur-freight.example",
+      "displayName": "Matthew Flores",
+      "mail": "matthew.flores@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10099",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2019-11-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "21944621-8fa8-440e-b48b-c7c9e273d16e",
+      "userPrincipalName": "matthew.bennett@larkspur-freight.example",
+      "displayName": "Matthew Bennett",
+      "mail": "matthew.bennett@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10100",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2025-09-24T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "49525276-bbd6-4cb5-babf-0c83eca8f29c",
+      "userPrincipalName": "monica.garcia@larkspur-freight.example",
+      "displayName": "Monica Garcia",
+      "mail": "monica.garcia@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10101",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2025-10-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "b1333556-c337-4f78-bc5a-1ee80a781ddd",
+      "userPrincipalName": "henry.arias@larkspur-freight.example",
+      "displayName": "Henry Arias",
+      "mail": "henry.arias@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10102",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2021-03-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "836dd876-e857-4930-bbea-dc671e91ad62",
+      "userPrincipalName": "patricia.scott@larkspur-freight.example",
+      "displayName": "Patricia Scott",
+      "mail": "patricia.scott@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10103",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2022-05-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "7831fccd-2416-4a63-9874-af6fe826c05d",
+      "userPrincipalName": "troy.lane@larkspur-freight.example",
+      "displayName": "Troy Lane",
+      "mail": "troy.lane@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10104",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2024-11-29T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "a1c1910c-fcdd-4b75-8822-ffd81a9d16be",
+      "userPrincipalName": "judith.chaney@larkspur-freight.example",
+      "displayName": "Judith Chaney",
+      "mail": "judith.chaney@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10105",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2020-09-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "5525eea0-631d-4985-9209-49412ffa5933",
+      "userPrincipalName": "jason.obrien@larkspur-freight.example",
+      "displayName": "Jason Obrien",
+      "mail": "jason.obrien@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10106",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2020-10-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "c214674b-a9da-4582-ad39-b95e8cb91cc5",
+      "userPrincipalName": "cody.leon@larkspur-freight.example",
+      "displayName": "Cody Leon",
+      "mail": "cody.leon@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10107",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2018-12-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "d1218b7c-5c41-4b85-84fe-98db39b355b5",
+      "userPrincipalName": "daniel.bishop@larkspur-freight.example",
+      "displayName": "Daniel Bishop",
+      "mail": "daniel.bishop@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10108",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-10-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "62290b75-eb9f-4caa-8a65-fd9e47c9a7e1",
+      "userPrincipalName": "amber.smith@larkspur-freight.example",
+      "displayName": "Amber Smith",
+      "mail": "amber.smith@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10109",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2025-02-13T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "2c615840-675b-4cbc-a905-06eba3685bc6",
+      "userPrincipalName": "michael.bowman@larkspur-freight.example",
+      "displayName": "Michael Bowman",
+      "mail": "michael.bowman@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10110",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2022-08-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "913e4ab4-c9ca-4add-a0f2-79a44a3ae568",
+      "userPrincipalName": "gloria.mosley@larkspur-freight.example",
+      "displayName": "Gloria Mosley",
+      "mail": "gloria.mosley@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10111",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-11-04T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "22b225e1-c6ea-46c8-a48d-72cac6886d1f",
+      "userPrincipalName": "catherine.ford@larkspur-freight.example",
+      "displayName": "Catherine Ford",
+      "mail": "catherine.ford@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10112",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2022-07-29T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "f7d7284a-fabd-4a84-b787-1a23f01af8e8",
+      "userPrincipalName": "william.gomez@larkspur-freight.example",
+      "displayName": "William Gomez",
+      "mail": "william.gomez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10113",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2022-03-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "66d51226-ddb4-450a-b9f1-0c7722aa720a",
+      "userPrincipalName": "alexandra.franklin@larkspur-freight.example",
+      "displayName": "Alexandra Franklin",
+      "mail": "alexandra.franklin@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10114",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2025-04-24T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "182378e5-a29f-4ad1-b76b-79ff1508d128",
+      "userPrincipalName": "karla.cunningham@larkspur-freight.example",
+      "displayName": "Karla Cunningham",
+      "mail": "karla.cunningham@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10115",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2026-09-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "094cb495-d2ee-40f5-a9ba-b3636c157446",
+      "userPrincipalName": "amy.crane@larkspur-freight.example",
+      "displayName": "Amy Crane",
+      "mail": "amy.crane@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10116",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2024-03-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "f859ac26-52ad-4b12-922a-8372f0ffe5c8",
+      "userPrincipalName": "lauren.thomas@larkspur-freight.example",
+      "displayName": "Lauren Thomas",
+      "mail": "lauren.thomas@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10117",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-12-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "d84c8851-a10d-41e1-bf18-ef05a16e0a36",
+      "userPrincipalName": "daniel.bentley@larkspur-freight.example",
+      "displayName": "Daniel Bentley",
+      "mail": "daniel.bentley@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10118",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Manager",
+      "userType": "Member",
+      "createdDateTime": "2017-06-21T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "0c6ec876-1625-4d2b-99b0-1297cfbc224c",
+      "userPrincipalName": "angela.huber@larkspur-freight.example",
+      "displayName": "Angela Huber",
+      "mail": "angela.huber@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10119",
+      "department": "Operations & Logistics",
+      "jobTitle": "VP Operations",
+      "userType": "Member",
+      "createdDateTime": "2016-10-13T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "31ca744f-6ead-499c-b882-ab1879f98fd0",
+      "userPrincipalName": "robert.bishop@larkspur-freight.example",
+      "displayName": "Robert Bishop",
+      "mail": "robert.bishop@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10120",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Manager",
+      "userType": "Member",
+      "createdDateTime": "2019-10-10T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "9f5a8458-9fb5-4028-a70c-b6bbe13711dc",
+      "userPrincipalName": "brian.mcgee@larkspur-freight.example",
+      "displayName": "Brian Mcgee",
+      "mail": "brian.mcgee@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10121",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Manager",
+      "userType": "Member",
+      "createdDateTime": "2022-01-21T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "33091a27-ca82-4ee1-89b0-ca962852262a",
+      "userPrincipalName": "curtis.christensen@larkspur-freight.example",
+      "displayName": "Curtis Christensen",
+      "mail": "curtis.christensen@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10122",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Manager",
+      "userType": "Member",
+      "createdDateTime": "2024-06-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "fb255f6e-c0a0-4c84-abda-6b660c1bd0ec",
+      "userPrincipalName": "jenny.collins@larkspur-freight.example",
+      "displayName": "Jenny Collins",
+      "mail": "jenny.collins@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10123",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Manager",
+      "userType": "Member",
+      "createdDateTime": "2019-08-01T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "d0190c4a-a1fa-4feb-b1c0-ffc9efa0ea33",
+      "userPrincipalName": "kevin.vargas@larkspur-freight.example",
+      "displayName": "Kevin Vargas",
+      "mail": "kevin.vargas@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10124",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Manager",
+      "userType": "Member",
+      "createdDateTime": "2025-05-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "4c87c3b0-0fe7-44fb-b5b3-abb7a1bae30a",
+      "userPrincipalName": "jeffrey.scott@larkspur-freight.example",
+      "displayName": "Jeffrey Scott",
+      "mail": "jeffrey.scott@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10125",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Manager",
+      "userType": "Member",
+      "createdDateTime": "2022-01-21T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "c3ffa949-1e8c-4e04-8782-a057b4d7f456",
+      "userPrincipalName": "laura.hunt@larkspur-freight.example",
+      "displayName": "Laura Hunt",
+      "mail": "laura.hunt@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10126",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2017-10-13T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": null
+      }
+    },
+    {
+      "id": "be65135c-16f6-40b7-b95d-b7e08dd5dbe4",
+      "userPrincipalName": "mary.payne@larkspur-freight.example",
+      "displayName": "Mary Payne",
+      "mail": "mary.payne@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10127",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2020-07-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "6d4f5277-1f44-432d-8042-ad95229a47ef",
+      "userPrincipalName": "sandra.nguyen@larkspur-freight.example",
+      "displayName": "Sandra Nguyen",
+      "mail": "sandra.nguyen@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10128",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2019-08-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "93cb9ceb-abc0-4c31-b804-cd817bcdccee",
+      "userPrincipalName": "robert.hall@larkspur-freight.example",
+      "displayName": "Robert Hall",
+      "mail": "robert.hall@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10129",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2020-04-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "7ce330cc-ca02-4e83-b3e4-b9df40babe2e",
+      "userPrincipalName": "jason.washington@larkspur-freight.example",
+      "displayName": "Jason Washington",
+      "mail": "jason.washington@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10130",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2019-02-24T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "e770772b-0ed7-4df9-ab74-79756c32f478",
+      "userPrincipalName": "nicole.kelly@larkspur-freight.example",
+      "displayName": "Nicole Kelly",
+      "mail": "nicole.kelly@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10131",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2024-10-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "07f44462-1bbd-4244-9c39-573b28c480b3",
+      "userPrincipalName": "nicole.oliver@larkspur-freight.example",
+      "displayName": "Nicole Oliver",
+      "mail": "nicole.oliver@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10132",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2025-03-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "410a0150-cbc0-479d-91a7-497a541cba3f",
+      "userPrincipalName": "leah.wallace@larkspur-freight.example",
+      "displayName": "Leah Wallace",
+      "mail": "leah.wallace@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10133",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2025-04-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "cd559c6c-c547-4da7-9266-4f3bfe1177b4",
+      "userPrincipalName": "savannah.smith@larkspur-freight.example",
+      "displayName": "Savannah Smith",
+      "mail": "savannah.smith@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10134",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2021-11-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "aade9a68-b2f9-4ded-8288-ffb459614771",
+      "userPrincipalName": "jennifer.calderon@larkspur-freight.example",
+      "displayName": "Jennifer Calderon",
+      "mail": "jennifer.calderon@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10135",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-04-07T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "c7ed6e0a-3ff0-4d7b-8c1b-2da3dbb4604b",
+      "userPrincipalName": "brian.carr@larkspur-freight.example",
+      "displayName": "Brian Carr",
+      "mail": "brian.carr@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10136",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2024-05-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "1896202f-2243-46bc-b38d-bb7cbb840c37",
+      "userPrincipalName": "jose.carrillo@larkspur-freight.example",
+      "displayName": "Jose Carrillo",
+      "mail": "jose.carrillo@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10137",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2025-04-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-05-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "1f46e2d1-458e-43b3-a37d-3def52a83030",
+      "userPrincipalName": "misty.hendricks@larkspur-freight.example",
+      "displayName": "Misty Hendricks",
+      "mail": "misty.hendricks@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10138",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2017-12-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "a155b09f-526c-41b7-8f41-25ee028fd8e3",
+      "userPrincipalName": "debbie.soto@larkspur-freight.example",
+      "displayName": "Debbie Soto",
+      "mail": "debbie.soto@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10139",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2021-11-10T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "7ad39dfb-a150-43bc-859f-d31f4175b4f3",
+      "userPrincipalName": "amanda.richardson@larkspur-freight.example",
+      "displayName": "Amanda Richardson",
+      "mail": "amanda.richardson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10140",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2019-10-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "bc4b755c-1646-4f3a-818c-0682bc68cf5c",
+      "userPrincipalName": "mary.gill@larkspur-freight.example",
+      "displayName": "Mary Gill",
+      "mail": "mary.gill@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10141",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2023-12-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "3df0f779-34ca-4c69-a410-69a0f4c0c880",
+      "userPrincipalName": "christopher.hogan@larkspur-freight.example",
+      "displayName": "Christopher Hogan",
+      "mail": "christopher.hogan@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10142",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2018-10-14T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "7dee98da-d670-4aaf-993d-966dce861392",
+      "userPrincipalName": "alyssa.anderson@larkspur-freight.example",
+      "displayName": "Alyssa Anderson",
+      "mail": "alyssa.anderson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10143",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2020-09-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "ace22cff-f9e6-429a-a7fe-429f7bf08890",
+      "userPrincipalName": "monique.steele@larkspur-freight.example",
+      "displayName": "Monique Steele",
+      "mail": "monique.steele@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10144",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2020-04-15T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "121a224a-8333-4516-9da7-f94d133f3e1f",
+      "userPrincipalName": "grace.solomon@larkspur-freight.example",
+      "displayName": "Grace Solomon",
+      "mail": "grace.solomon@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10145",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-10-12T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "cd5f3c36-2301-4517-a94c-89eac5845978",
+      "userPrincipalName": "timothy.hoffman@larkspur-freight.example",
+      "displayName": "Timothy Hoffman",
+      "mail": "timothy.hoffman@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10146",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2021-10-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "e5c7bba3-2158-4192-84fb-a4187ce69ce1",
+      "userPrincipalName": "amy.fletcher@larkspur-freight.example",
+      "displayName": "Amy Fletcher",
+      "mail": "amy.fletcher@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10147",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2023-09-24T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "e253a7f1-9a6e-45a5-8471-da32f4608d1f",
+      "userPrincipalName": "jessica.thompson@larkspur-freight.example",
+      "displayName": "Jessica Thompson",
+      "mail": "jessica.thompson@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10148",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2020-10-30T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-10-30T15:00:00Z"
+      }
+    },
+    {
+      "id": "3441e463-f430-4234-964b-46a99c8e883a",
+      "userPrincipalName": "scott.fleming@larkspur-freight.example",
+      "displayName": "Scott Fleming",
+      "mail": "scott.fleming@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10149",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2017-12-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "f1b973c0-6976-40b0-876b-a247b863ec3e",
+      "userPrincipalName": "carolyn.hodge@larkspur-freight.example",
+      "displayName": "Carolyn Hodge",
+      "mail": "carolyn.hodge@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10150",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-06-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "89a2dc5f-8f3e-4769-af94-2ef70a861430",
+      "userPrincipalName": "nicole.scott@larkspur-freight.example",
+      "displayName": "Nicole Scott",
+      "mail": "nicole.scott@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10151",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2019-06-12T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "d5bd5a27-f027-4b45-92ed-2b1e83473911",
+      "userPrincipalName": "carlos.davis@larkspur-freight.example",
+      "displayName": "Carlos Davis",
+      "mail": "carlos.davis@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10152",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2017-07-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "a27ccabd-431b-4a21-acb1-9a80f14c296a",
+      "userPrincipalName": "sean.wolfe@larkspur-freight.example",
+      "displayName": "Sean Wolfe",
+      "mail": "sean.wolfe@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10153",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2026-04-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "fee5b23c-db64-48b4-8fb1-6c31df1b0466",
+      "userPrincipalName": "charles.johnston@larkspur-freight.example",
+      "displayName": "Charles Johnston",
+      "mail": "charles.johnston@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10154",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2024-12-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "d1f1c1dc-e328-4c85-a798-1d71a284dcb4",
+      "userPrincipalName": "yvette.drake@larkspur-freight.example",
+      "displayName": "Yvette Drake",
+      "mail": "yvette.drake@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10155",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2023-06-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-25T23:00:00Z"
+      }
+    },
+    {
+      "id": "e240958e-6401-48a4-aeed-3d84f920873c",
+      "userPrincipalName": "brandon.hart@larkspur-freight.example",
+      "displayName": "Brandon Hart",
+      "mail": "brandon.hart@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10156",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2016-10-07T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "f879633a-b4e3-4c24-978f-e4e8df327227",
+      "userPrincipalName": "ellen.zimmerman@larkspur-freight.example",
+      "displayName": "Ellen Zimmerman",
+      "mail": "ellen.zimmerman@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10157",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2020-06-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-02-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "38199446-8a1b-437e-b67f-2eb633fdfe4f",
+      "userPrincipalName": "shawn.taylor@larkspur-freight.example",
+      "displayName": "Shawn Taylor",
+      "mail": "shawn.taylor@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10158",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2019-10-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "1bdac023-cb57-4ed4-997a-248ea31fdf48",
+      "userPrincipalName": "christine.williamson@larkspur-freight.example",
+      "displayName": "Christine Williamson",
+      "mail": "christine.williamson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10159",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2017-11-13T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "ea41af68-d9a7-4795-9b77-67e88b1f6632",
+      "userPrincipalName": "thomas.vargas@larkspur-freight.example",
+      "displayName": "Thomas Vargas",
+      "mail": "thomas.vargas@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10160",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-03-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "d254000c-7d2e-43bd-84a3-9ce9c79a5a13",
+      "userPrincipalName": "brendan.sanchez@larkspur-freight.example",
+      "displayName": "Brendan Sanchez",
+      "mail": "brendan.sanchez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10161",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2020-06-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "34ed3ce7-cbb3-46e0-99d1-93ac765b4806",
+      "userPrincipalName": "cheryl.burton@larkspur-freight.example",
+      "displayName": "Cheryl Burton",
+      "mail": "cheryl.burton@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10162",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2024-12-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "ab474e00-07cb-46f5-9692-c19dbf1331cb",
+      "userPrincipalName": "vincent.rivera@larkspur-freight.example",
+      "displayName": "Vincent Rivera",
+      "mail": "vincent.rivera@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10163",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2026-05-01T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T15:00:00Z"
+      }
+    },
+    {
+      "id": "21ec8fac-159c-4d61-a0a2-577ccc725430",
+      "userPrincipalName": "debbie.jones@larkspur-freight.example",
+      "displayName": "Debbie Jones",
+      "mail": "debbie.jones@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10164",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2018-09-14T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "7d5d27e8-b83a-42f5-bc7b-1f1ac05d1be0",
+      "userPrincipalName": "troy.williams@larkspur-freight.example",
+      "displayName": "Troy Williams",
+      "mail": "troy.williams@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10165",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2020-12-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-22T23:00:00Z"
+      }
+    },
+    {
+      "id": "5b7f5977-cd38-4494-8462-a5e3917d58d9",
+      "userPrincipalName": "anthony.saunders@larkspur-freight.example",
+      "displayName": "Anthony Saunders",
+      "mail": "anthony.saunders@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10166",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2020-02-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "09af2458-42ec-4c03-8fcf-6960f98287f6",
+      "userPrincipalName": "heidi.warner@larkspur-freight.example",
+      "displayName": "Heidi Warner",
+      "mail": "heidi.warner@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10167",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2018-06-16T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "3d3b9cd5-6ff1-45cf-90d8-084cc510034f",
+      "userPrincipalName": "dillon.harrison@larkspur-freight.example",
+      "displayName": "Dillon Harrison",
+      "mail": "dillon.harrison@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10168",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2018-03-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "41c80c56-256b-4403-a0b9-308066a5dd19",
+      "userPrincipalName": "william.bernard@larkspur-freight.example",
+      "displayName": "William Bernard",
+      "mail": "william.bernard@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10169",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2024-06-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "6015e0b0-8b62-4558-b3c1-2c26c6bcb5a0",
+      "userPrincipalName": "chad.wilson@larkspur-freight.example",
+      "displayName": "Chad Wilson",
+      "mail": "chad.wilson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10170",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2024-03-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-24T23:00:00Z"
+      }
+    },
+    {
+      "id": "c163627b-b59b-423b-891e-55a35b5ce29d",
+      "userPrincipalName": "luis.foster@larkspur-freight.example",
+      "displayName": "Luis Foster",
+      "mail": "luis.foster@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10171",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2019-09-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-02-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "fb0ed92f-70a7-4c77-b1ee-e262516e6c66",
+      "userPrincipalName": "jessica.reyes@larkspur-freight.example",
+      "displayName": "Jessica Reyes",
+      "mail": "jessica.reyes@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10172",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2023-07-20T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "9762042b-ee21-4599-b6a0-b4a1d4048a07",
+      "userPrincipalName": "joshua.rodriguez@larkspur-freight.example",
+      "displayName": "Joshua Rodriguez",
+      "mail": "joshua.rodriguez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10173",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2025-05-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "3675c015-fe41-462d-b5cb-5b5f09ec6a06",
+      "userPrincipalName": "susan.sanford@larkspur-freight.example",
+      "displayName": "Susan Sanford",
+      "mail": "susan.sanford@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10174",
+      "department": "Operations & Logistics",
+      "jobTitle": "Fleet Supervisor",
+      "userType": "Member",
+      "createdDateTime": "2021-05-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "e76c32f2-4d6f-42db-8c1b-3c9007c5b03b",
+      "userPrincipalName": "deanna.greer@larkspur-freight.example",
+      "displayName": "Deanna Greer",
+      "mail": "deanna.greer@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10175",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2018-08-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "6bbfa65a-1c5a-4c17-ba27-b3728b16ffe0",
+      "userPrincipalName": "emma.mccormick@larkspur-freight.example",
+      "displayName": "Emma Mccormick",
+      "mail": "emma.mccormick@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10176",
+      "department": "Operations & Logistics",
+      "jobTitle": "Logistics Coordinator",
+      "userType": "Member",
+      "createdDateTime": "2025-06-14T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-03T15:00:00Z"
+      }
+    },
+    {
+      "id": "8df8bf3b-2549-42c7-841f-54e020e7de06",
+      "userPrincipalName": "emily.jimenez@larkspur-freight.example",
+      "displayName": "Emily Jimenez",
+      "mail": "emily.jimenez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10177",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2018-08-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "c92569f4-6afb-4a63-a007-3fe30217dc14",
+      "userPrincipalName": "anthony.king@larkspur-freight.example",
+      "displayName": "Anthony King",
+      "mail": "anthony.king@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10178",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2019-10-27T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "234ca638-f0b5-4bb5-a2e4-c3340ec1046b",
+      "userPrincipalName": "courtney.harper@larkspur-freight.example",
+      "displayName": "Courtney Harper",
+      "mail": "courtney.harper@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10179",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Director",
+      "userType": "Member",
+      "createdDateTime": "2024-06-27T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-05-16T23:00:00Z"
+      }
+    },
+    {
+      "id": "887f9ea6-259a-4ad8-99c4-f6af9584f0b2",
+      "userPrincipalName": "gregory.dixon@larkspur-freight.example",
+      "displayName": "Gregory Dixon",
+      "mail": "gregory.dixon@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10180",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Manager",
+      "userType": "Member",
+      "createdDateTime": "2018-09-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-04-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "c828ddd3-32ef-4cdf-ae8a-099562e20232",
+      "userPrincipalName": "brenda.dean@larkspur-freight.example",
+      "displayName": "Brenda Dean",
+      "mail": "brenda.dean@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10181",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Manager",
+      "userType": "Member",
+      "createdDateTime": "2025-06-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "dd28a0ce-498f-4954-a644-d8bb67aad262",
+      "userPrincipalName": "christine.gutierrez@larkspur-freight.example",
+      "displayName": "Christine Gutierrez",
+      "mail": "christine.gutierrez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10182",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2025-04-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "977ab2b3-aaa9-4dc2-be08-af6b035c8df0",
+      "userPrincipalName": "felicia.jefferson@larkspur-freight.example",
+      "displayName": "Felicia Jefferson",
+      "mail": "felicia.jefferson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10183",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2024-11-19T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "4f37364c-7bc1-49d7-9743-ec2807b90b98",
+      "userPrincipalName": "ronald.walker@larkspur-freight.example",
+      "displayName": "Ronald Walker",
+      "mail": "ronald.walker@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10184",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2019-05-15T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "78b10280-6444-4d52-a0a0-e4428fa01ce8",
+      "userPrincipalName": "jon.duncan@larkspur-freight.example",
+      "displayName": "Jon Duncan",
+      "mail": "jon.duncan@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10185",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2018-07-29T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "0402a49f-be1b-427f-a4ee-5438c59e201a",
+      "userPrincipalName": "leslie.gardner@larkspur-freight.example",
+      "displayName": "Leslie Gardner",
+      "mail": "leslie.gardner@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10186",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2026-01-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-18T23:00:00Z"
+      }
+    },
+    {
+      "id": "69d7cb3f-f78b-43d3-b70e-020282179bb1",
+      "userPrincipalName": "jennifer.bowers@larkspur-freight.example",
+      "displayName": "Jennifer Bowers",
+      "mail": "jennifer.bowers@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10187",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2026-09-01T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "9f1f0757-850e-4165-9fe4-58eb1115c910",
+      "userPrincipalName": "victor.holland@larkspur-freight.example",
+      "displayName": "Victor Holland",
+      "mail": "victor.holland@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10188",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2017-05-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "64c2f49a-130a-4600-adea-3a850b2b8d25",
+      "userPrincipalName": "jerry.holmes@larkspur-freight.example",
+      "displayName": "Jerry Holmes",
+      "mail": "jerry.holmes@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10189",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2018-06-25T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "fdd11c22-cfb8-4120-b783-6dc093a32732",
+      "userPrincipalName": "chad.walton@larkspur-freight.example",
+      "displayName": "Chad Walton",
+      "mail": "chad.walton@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10190",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2018-07-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-23T23:00:00Z"
+      }
+    },
+    {
+      "id": "48220a23-f2b7-4dda-9047-02a51d2c2a30",
+      "userPrincipalName": "carlos.stevenson@larkspur-freight.example",
+      "displayName": "Carlos Stevenson",
+      "mail": "carlos.stevenson@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10191",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2020-09-03T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-20T23:00:00Z"
+      }
+    },
+    {
+      "id": "3614fa82-e2e7-4dad-9934-f41aac3fa5ce",
+      "userPrincipalName": "louis.hernandez@larkspur-freight.example",
+      "displayName": "Louis Hernandez",
+      "mail": "louis.hernandez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10192",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2023-07-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "1ed80b33-c068-4aa9-9cfc-b3314de85a5f",
+      "userPrincipalName": "linda.thomas@larkspur-freight.example",
+      "displayName": "Linda Thomas",
+      "mail": "linda.thomas@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10193",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2019-04-23T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-29T23:00:00Z"
+      }
+    },
+    {
+      "id": "f5c04c21-a3e3-457c-85cc-6260a02a6366",
+      "userPrincipalName": "michael.ramirez@larkspur-freight.example",
+      "displayName": "Michael Ramirez",
+      "mail": "michael.ramirez@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10194",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2023-09-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-28T23:00:00Z"
+      }
+    },
+    {
+      "id": "e0263fb0-2ee1-49a3-8026-1244270a4327",
+      "userPrincipalName": "ashley.green@larkspur-freight.example",
+      "displayName": "Ashley Green",
+      "mail": "ashley.green@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10195",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2017-12-22T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-27T23:00:00Z"
+      }
+    },
+    {
+      "id": "09890c27-d9f4-403a-8d73-15247180339e",
+      "userPrincipalName": "karen.garrett@larkspur-freight.example",
+      "displayName": "Karen Garrett",
+      "mail": "karen.garrett@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10196",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2022-10-15T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-30T23:00:00Z"
+      }
+    },
+    {
+      "id": "c46e7d70-711c-44f2-9a06-d258b16d7a97",
+      "userPrincipalName": "angelica.lee@larkspur-freight.example",
+      "displayName": "Angelica Lee",
+      "mail": "angelica.lee@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10197",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2022-11-02T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "12250e31-face-42bd-9c5c-c989888cdfa7",
+      "userPrincipalName": "ryan.harding@larkspur-freight.example",
+      "displayName": "Ryan Harding",
+      "mail": "ryan.harding@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10198",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2023-04-17T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "fbc83cb3-818d-485a-a7dd-1e35f714f869",
+      "userPrincipalName": "jill.lawrence@larkspur-freight.example",
+      "displayName": "Jill Lawrence",
+      "mail": "jill.lawrence@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10199",
+      "department": "Customer Service",
+      "jobTitle": "Claims Specialist",
+      "userType": "Member",
+      "createdDateTime": "2019-01-09T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "75cab9c5-a603-412d-9885-4cc148daaad2",
+      "userPrincipalName": "kayla.brewer@larkspur-freight.example",
+      "displayName": "Kayla Brewer",
+      "mail": "kayla.brewer@larkspur-freight.example",
+      "accountEnabled": true,
+      "employeeId": "E10200",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2018-11-01T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-19T23:00:00Z"
+      }
+    },
+    {
+      "id": "3aa7ac78-423c-4c8e-86f2-a0264626b08f",
+      "userPrincipalName": "tonya.figueroa@larkspur-freight.example",
+      "displayName": "Tonya Figueroa",
+      "mail": "tonya.figueroa@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10201",
+      "department": "IT Operations",
+      "jobTitle": "Systems Administrator",
+      "userType": "Member",
+      "createdDateTime": "2024-04-08T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2025-12-20T16:00:00Z"
+      }
+    },
+    {
+      "id": "bb951488-81b5-400f-92cd-ccc0a9e53486",
+      "userPrincipalName": "justin.rodriguez@larkspur-freight.example",
+      "displayName": "Justin Rodriguez",
+      "mail": "justin.rodriguez@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10202",
+      "department": "Finance & Accounting",
+      "jobTitle": "AP Specialist",
+      "userType": "Member",
+      "createdDateTime": "2021-02-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-04-03T16:00:00Z"
+      }
+    },
+    {
+      "id": "7a2026ae-6c09-4224-b4ad-0f174bac1c70",
+      "userPrincipalName": "yvette.barnes@larkspur-freight.example",
+      "displayName": "Yvette Barnes",
+      "mail": "yvette.barnes@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10203",
+      "department": "Finance & Accounting",
+      "jobTitle": "Staff Accountant",
+      "userType": "Member",
+      "createdDateTime": "2022-10-05T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-02-04T16:00:00Z"
+      }
+    },
+    {
+      "id": "3ed1d474-f35c-42c7-a632-965a23427103",
+      "userPrincipalName": "joanna.hicks@larkspur-freight.example",
+      "displayName": "Joanna Hicks",
+      "mail": "joanna.hicks@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10204",
+      "department": "Procurement",
+      "jobTitle": "Buyer",
+      "userType": "Member",
+      "createdDateTime": "2023-01-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2025-12-08T16:00:00Z"
+      }
+    },
+    {
+      "id": "741ec774-0f27-4b5b-993e-2edd73750a0f",
+      "userPrincipalName": "angela.nelson@larkspur-freight.example",
+      "displayName": "Angela Nelson",
+      "mail": "angela.nelson@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10205",
+      "department": "HR & Payroll",
+      "jobTitle": "Payroll Specialist",
+      "userType": "Member",
+      "createdDateTime": "2020-12-25T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-08-03T16:00:00Z"
+      }
+    },
+    {
+      "id": "c46e8ec7-4698-4738-b34f-0977de7c7ff0",
+      "userPrincipalName": "michele.little@larkspur-freight.example",
+      "displayName": "Michele Little",
+      "mail": "michele.little@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10206",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer",
+      "userType": "Member",
+      "createdDateTime": "2023-02-15T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-07-15T16:00:00Z"
+      }
+    },
+    {
+      "id": "1f422db0-b513-4569-bada-5fe8f0a9951d",
+      "userPrincipalName": "scott.farley@larkspur-freight.example",
+      "displayName": "Scott Farley",
+      "mail": "scott.farley@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10207",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "userType": "Member",
+      "createdDateTime": "2024-03-11T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-02-05T16:00:00Z"
+      }
+    },
+    {
+      "id": "63c35183-cea4-43c1-b424-c99038a22b4b",
+      "userPrincipalName": "scott.mcconnell@larkspur-freight.example",
+      "displayName": "Scott Mcconnell",
+      "mail": "scott.mcconnell@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10208",
+      "department": "Sales",
+      "jobTitle": "Account Executive",
+      "userType": "Member",
+      "createdDateTime": "2021-10-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-09-01T22:14:00Z"
+      }
+    },
+    {
+      "id": "a51172da-6e6d-4926-b824-332e7051ccba",
+      "userPrincipalName": "yolanda.webster@larkspur-freight.example",
+      "displayName": "Yolanda Webster",
+      "mail": "yolanda.webster@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10209",
+      "department": "Sales",
+      "jobTitle": "Sales Development Rep",
+      "userType": "Member",
+      "createdDateTime": "2024-01-26T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-06-25T16:00:00Z"
+      }
+    },
+    {
+      "id": "e333b0d1-280a-4e2a-9a3c-cd1338cfb37c",
+      "userPrincipalName": "carrie.bowman@larkspur-freight.example",
+      "displayName": "Carrie Bowman",
+      "mail": "carrie.bowman@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10210",
+      "department": "Sales",
+      "jobTitle": "Sales Operations Analyst",
+      "userType": "Member",
+      "createdDateTime": "2022-03-28T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-03-03T16:00:00Z"
+      }
+    },
+    {
+      "id": "e0017460-ca88-414c-91e2-1d89e579265a",
+      "userPrincipalName": "sarah.goodman@larkspur-freight.example",
+      "displayName": "Sarah Goodman",
+      "mail": "sarah.goodman@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10211",
+      "department": "Operations & Logistics",
+      "jobTitle": "Inventory Analyst",
+      "userType": "Member",
+      "createdDateTime": "2020-10-31T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-03-04T16:00:00Z"
+      }
+    },
+    {
+      "id": "bc9dc04a-3157-4f47-8d1b-eac5881d4389",
+      "userPrincipalName": "jeremiah.mcgee@larkspur-freight.example",
+      "displayName": "Jeremiah Mcgee",
+      "mail": "jeremiah.mcgee@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10212",
+      "department": "Operations & Logistics",
+      "jobTitle": "Warehouse Associate",
+      "userType": "Member",
+      "createdDateTime": "2023-06-04T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-06-04T16:00:00Z"
+      }
+    },
+    {
+      "id": "b25b3016-c226-4d6a-ad36-17dab226007f",
+      "userPrincipalName": "corey.robinson@larkspur-freight.example",
+      "displayName": "Corey Robinson",
+      "mail": "corey.robinson@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10213",
+      "department": "Operations & Logistics",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "createdDateTime": "2023-10-06T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-06-29T16:00:00Z"
+      }
+    },
+    {
+      "id": "5d53a64e-574e-4f7a-84ef-7a389c207dd7",
+      "userPrincipalName": "gregory.vega@larkspur-freight.example",
+      "displayName": "Gregory Vega",
+      "mail": "gregory.vega@larkspur-freight.example",
+      "accountEnabled": false,
+      "employeeId": "E10214",
+      "department": "Customer Service",
+      "jobTitle": "Customer Service Rep",
+      "userType": "Member",
+      "createdDateTime": "2022-08-25T14:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-09-05T16:00:00Z"
+      }
+    },
+    {
+      "id": "295c793b-3c34-4610-b435-da8f29cb4bf8",
+      "userPrincipalName": "svc-erp-integration@larkspur-freight.example",
+      "displayName": "svc-erp-integration",
+      "mail": null,
+      "accountEnabled": true,
+      "employeeId": null,
+      "department": null,
+      "jobTitle": null,
+      "userType": "Member",
+      "createdDateTime": "2024-04-13T23:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-17T23:00:00Z"
+      }
+    },
+    {
+      "id": "569752ff-7fec-4141-adc1-28e318c96f3a",
+      "userPrincipalName": "svc-backup@larkspur-freight.example",
+      "displayName": "svc-backup",
+      "mail": null,
+      "accountEnabled": true,
+      "employeeId": null,
+      "department": null,
+      "jobTitle": null,
+      "userType": "Member",
+      "createdDateTime": "2024-04-13T23:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-15T23:00:00Z"
+      }
+    },
+    {
+      "id": "b841d2f0-d3a5-4a38-bf3f-74c608a1bbfe",
+      "userPrincipalName": "svc-hr-sync@larkspur-freight.example",
+      "displayName": "svc-hr-sync",
+      "mail": null,
+      "accountEnabled": true,
+      "employeeId": null,
+      "department": null,
+      "jobTitle": null,
+      "userType": "Member",
+      "createdDateTime": "2024-04-13T23:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-26T23:00:00Z"
+      }
+    },
+    {
+      "id": "308f3707-30c7-4e5c-b358-f5ab92e0db29",
+      "userPrincipalName": "test.admin@larkspur-freight.example",
+      "displayName": "test.admin",
+      "mail": null,
+      "accountEnabled": false,
+      "employeeId": null,
+      "department": null,
+      "jobTitle": null,
+      "userType": "Member",
+      "createdDateTime": "2024-10-30T23:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2025-12-04T23:00:00Z"
+      }
+    },
+    {
+      "id": "b6489aff-4d62-4f9c-b9ba-01751865ffc0",
+      "userPrincipalName": "svc-legacy-ftp@larkspur-freight.example",
+      "displayName": "svc-legacy-ftp",
+      "mail": null,
+      "accountEnabled": true,
+      "employeeId": null,
+      "department": null,
+      "jobTitle": null,
+      "userType": "Member",
+      "createdDateTime": "2022-08-22T23:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-11-21T23:00:00Z"
+      }
+    },
+    {
+      "id": "65810dcf-5d42-4e6f-96f7-feb4de1cba6f",
+      "userPrincipalName": "j.walsh.consultant@larkspur-freight.example",
+      "displayName": "j.walsh.consultant",
+      "mail": null,
+      "accountEnabled": false,
+      "employeeId": null,
+      "department": null,
+      "jobTitle": null,
+      "userType": "Member",
+      "createdDateTime": "2026-01-13T23:00:00Z",
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-09-15T23:00:00Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+[
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "tonya.figueroa@larkspur-freight.example",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "remove_all_privileged",
+    "target": "tonya.figueroa@larkspur-freight.example",
+    "detail": "Leaver removed from privileged groups",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "justin.rodriguez@larkspur-freight.example",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "remove_all_privileged",
+    "target": "justin.rodriguez@larkspur-freight.example",
+    "detail": "Leaver removed from privileged groups",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "justin.rodriguez",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "joanna.hicks",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "michele.little@larkspur-freight.example",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "remove_all_privileged",
+    "target": "michele.little@larkspur-freight.example",
+    "detail": "Leaver removed from privileged groups",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "scott.mcconnell@larkspur-freight.example",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "remove_all_privileged",
+    "target": "scott.mcconnell@larkspur-freight.example",
+    "detail": "Leaver removed from privileged groups",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "process",
+    "action": "open_incident",
+    "target": "scott.mcconnell@larkspur-freight.example",
+    "detail": "Security incident opened to review activity after termination (sign-in logs, mailbox, files)",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "sarah.goodman@larkspur-freight.example",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "entra",
+    "action": "remove_all_privileged",
+    "target": "sarah.goodman@larkspur-freight.example",
+    "detail": "Leaver removed from privileged groups",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-01",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "sarah.goodman",
+    "detail": "Leaver account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-02",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "j.walsh.consultant@larkspur-freight.example",
+    "detail": "Unowned account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-02",
+    "system": "register",
+    "action": "register_service_account",
+    "target": "svc-legacy-ftp@larkspur-freight.example",
+    "detail": "Registered with an owner after review: Carrier EDI file transfer (legacy SFTP bridge)",
+    "owner_title": "Infrastructure Lead",
+    "purpose": "Carrier EDI file transfer (legacy SFTP bridge)",
+    "account_system": "entra",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-02",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "test.admin@larkspur-freight.example",
+    "detail": "Unowned account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-02",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "erp.test",
+    "detail": "Unowned account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-02",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "vendor.temp",
+    "detail": "Unowned account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "courtney.harper@larkspur-freight.example",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "ellen.zimmerman@larkspur-freight.example",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "gregory.dixon@larkspur-freight.example",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "jose.carrillo@larkspur-freight.example",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "laura.hunt@larkspur-freight.example",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "entra",
+    "action": "disable_account",
+    "target": "luis.foster@larkspur-freight.example",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "amanda.martin",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "curtis.christensen",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "william.gardner",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-04",
+    "system": "keycloak",
+    "action": "disable_account",
+    "target": "yvette.drake",
+    "detail": "Dormant account disabled",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "entra",
+    "action": "require_mfa",
+    "target": "andrew.wilson@larkspur-freight.example",
+    "detail": "MFA registered (Entra) or OTP enrolment enforced (Keycloak)",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "entra",
+    "action": "remove_entitlement",
+    "target": "caleb.aguirre@larkspur-freight.example",
+    "detail": "Unauthorized privileged entitlement removed",
+    "entitlement": "GRP-PRIV-UserAdmins",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "entra",
+    "action": "remove_entitlement",
+    "target": "ivan.chavez@larkspur-freight.example",
+    "detail": "Unauthorized privileged entitlement removed",
+    "entitlement": "GRP-PRIV-ServerAdmins",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "entra",
+    "action": "require_mfa",
+    "target": "melanie.rogers@larkspur-freight.example",
+    "detail": "MFA registered (Entra) or OTP enrolment enforced (Keycloak)",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "entra",
+    "action": "remove_entitlement",
+    "target": "test.admin@larkspur-freight.example",
+    "detail": "Unauthorized privileged entitlement removed",
+    "entitlement": "GRP-PRIV-GlobalAdmins",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "entra",
+    "action": "remove_entitlement",
+    "target": "tonya.figueroa@larkspur-freight.example",
+    "detail": "Unauthorized privileged entitlement removed",
+    "entitlement": "GRP-PRIV-ServerAdmins",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "angela.rice",
+    "detail": "Unauthorized privileged entitlement removed",
+    "entitlement": "erp_user_admin",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "caleb.aguirre",
+    "detail": "Unauthorized privileged entitlement removed",
+    "entitlement": "erp_user_admin",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-05",
+    "system": "keycloak",
+    "action": "require_mfa",
+    "target": "mary.reed",
+    "detail": "MFA registered (Entra) or OTP enrolment enforced (Keycloak)",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-06",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "joseph.bailey",
+    "detail": "Former-role entitlement removed",
+    "entitlement": "ap_invoice_enter",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-06",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "sherry.arnold",
+    "detail": "Former-role entitlement removed",
+    "entitlement": "po_create",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-06",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "alexander.williams",
+    "detail": "Former-role entitlement removed",
+    "entitlement": "payroll_maintain",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "michelle.thompson",
+    "detail": "SOD-02 conflict resolved",
+    "entitlement": "ap_payment_approve",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "amanda.jones",
+    "detail": "SOD-03 conflict resolved",
+    "entitlement": "gl_journal_approve",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "mary.roth",
+    "detail": "SOD-05 conflict resolved",
+    "entitlement": "po_approve",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "luis.walters",
+    "detail": "SOD-01 conflict resolved",
+    "entitlement": "ap_payment_approve",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "register",
+    "action": "accept_sod_risk",
+    "target": "bernard.jackson",
+    "detail": "Conflict accepted by the CFO with a compensating control",
+    "rule_id": "SOD-04",
+    "compensating_control": "Each payroll cycle the HR Director reviews the payroll change report against approved HR forms and signs the register before release (compensating detective control).",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "github",
+    "action": "remove_team_member",
+    "target": "chahn-lfc",
+    "detail": "Removed from repo-admins",
+    "entitlement": "repo-admins",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-07",
+    "system": "keycloak",
+    "action": "remove_entitlement",
+    "target": "erp.test",
+    "detail": "SOD-02 conflict resolved",
+    "entitlement": "ap_payment_approve",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-AC-03",
+    "system": "process",
+    "action": "launch_campaign",
+    "target": "next quarter",
+    "detail": "Recertification tool routes accounts without an employee ID to their registered owner; IT tracks revocations to closure",
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  },
+  {
+    "control": "ITGC-CM-04",
+    "system": "github",
+    "action": "protect_branch",
+    "target": "main",
+    "detail": "Branch protection: PR + 1 non-author approval, stale approvals dismissed, last-push approval, required checks 'test' and 'ticket-link', enforced for admins, no force pushes",
+    "protection": {
+      "required_status_checks": {
+        "strict": false,
+        "contexts": [
+          "test",
+          "ticket-link"
+        ]
+      },
+      "enforce_admins": {
+        "enabled": true
+      },
+      "required_pull_request_reviews": {
+        "dismiss_stale_reviews": true,
+        "require_code_owner_reviews": false,
+        "required_approving_review_count": 1,
+        "require_last_push_approval": true
+      },
+      "restrictions": null,
+      "allow_force_pushes": {
+        "enabled": false
+      },
+      "allow_deletions": {
+        "enabled": false
+      }
+    },
+    "status": "Done",
+    "applied_on": "2026-10-10"
+  }
+]

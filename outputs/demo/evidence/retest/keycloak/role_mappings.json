@@ -1,0 +1,279 @@
+{
+  "alexander.murphy": [
+    "po_approve",
+    "readonly"
+  ],
+  "alexander.williams": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "amanda.baker": [
+    "po_approve",
+    "readonly"
+  ],
+  "amanda.jones": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "amanda.martin": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "amanda.richardson": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "angela.huber": [
+    "readonly"
+  ],
+  "angela.nelson": [
+    "payroll_maintain"
+  ],
+  "angela.rice": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "anthony.saunders": [
+    "readonly"
+  ],
+  "anthony.williams": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "austin.foster": [
+    "readonly"
+  ],
+  "bernard.jackson": [
+    "payroll_approve",
+    "payroll_maintain",
+    "readonly"
+  ],
+  "brandon.hart": [
+    "readonly"
+  ],
+  "brendan.sanchez": [
+    "readonly"
+  ],
+  "brian.carr": [
+    "readonly"
+  ],
+  "brian.mcgee": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "caleb.aguirre": [],
+  "carl.cox": [
+    "po_create",
+    "readonly"
+  ],
+  "carolyn.hodge": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "chad.wilson": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "christina.king": [
+    "readonly",
+    "vendor_maintain"
+  ],
+  "curtis.christensen": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "deanna.greer": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "dustin.white": [
+    "readonly"
+  ],
+  "elizabeth.hughes": [
+    "erp_config_admin"
+  ],
+  "emma.mccormick": [
+    "readonly"
+  ],
+  "erp.test": [
+    "ap_invoice_enter",
+    "readonly"
+  ],
+  "grace.solomon": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "heather.johnson": [
+    "payroll_maintain"
+  ],
+  "james.mejia": [
+    "readonly"
+  ],
+  "jason.washington": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "jeffrey.parker": [
+    "ap_payment_approve",
+    "gl_journal_approve",
+    "readonly"
+  ],
+  "jeffrey.scott": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "jennifer.calderon": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "jenny.collins": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "jessica.cooper": [
+    "po_create",
+    "readonly"
+  ],
+  "joanna.hicks": [
+    "po_create",
+    "readonly"
+  ],
+  "john.smith": [
+    "ap_invoice_enter",
+    "readonly"
+  ],
+  "joseph.bailey": [],
+  "joseph.dodson": [
+    "readonly",
+    "vendor_maintain"
+  ],
+  "joshua.spence": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "julie.petersen": [
+    "erp_user_admin"
+  ],
+  "justin.rodriguez": [
+    "ap_invoice_enter",
+    "readonly"
+  ],
+  "kenneth.norris": [
+    "readonly",
+    "vendor_maintain"
+  ],
+  "kevin.vargas": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "laura.hunt": [
+    "readonly"
+  ],
+  "luis.foster": [
+    "readonly"
+  ],
+  "luis.walters": [
+    "readonly",
+    "vendor_maintain"
+  ],
+  "mary.gill": [
+    "readonly"
+  ],
+  "mary.reed": [
+    "erp_config_admin",
+    "erp_user_admin"
+  ],
+  "mary.roth": [
+    "po_create",
+    "readonly"
+  ],
+  "megan.patton": [
+    "readonly"
+  ],
+  "michelle.thompson": [
+    "ap_invoice_enter",
+    "readonly"
+  ],
+  "miranda.silva": [
+    "gl_journal_approve",
+    "readonly"
+  ],
+  "natasha.davis": [
+    "payroll_approve",
+    "readonly"
+  ],
+  "nicholas.morris": [
+    "readonly"
+  ],
+  "nicole.kelly": [
+    "readonly"
+  ],
+  "nicole.scott": [
+    "readonly"
+  ],
+  "randy.salinas": [
+    "erp_config_admin",
+    "erp_user_admin"
+  ],
+  "robert.bishop": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "sarah.goodman": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "savannah.merritt": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "sherry.arnold": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "steven.mccoy": [
+    "readonly"
+  ],
+  "svc-integration": [
+    "ap_invoice_enter",
+    "readonly"
+  ],
+  "thomas.vargas": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "timothy.hoffman": [
+    "readonly"
+  ],
+  "trevor.brewer": [
+    "readonly",
+    "vendor_maintain"
+  ],
+  "troy.williams": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "vendor.temp": [
+    "readonly",
+    "vendor_maintain"
+  ],
+  "wayne.shepard": [
+    "readonly"
+  ],
+  "william.gardner": [
+    "readonly"
+  ],
+  "yvette.barnes": [
+    "gl_journal_post",
+    "readonly"
+  ],
+  "yvette.drake": [
+    "goods_receipt",
+    "readonly"
+  ],
+  "yvonne.owens": [
+    "ap_payment_approve",
+    "gl_journal_approve",
+    "readonly"
+  ]
+}

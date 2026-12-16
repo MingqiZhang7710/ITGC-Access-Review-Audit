@@ -1,0 +1,40 @@
+{
+  "developers": [
+    "aali-lfc",
+    "aduncan-lfc",
+    "amoreno-lfc",
+    "amosley-lfc",
+    "astevens-lfc",
+    "bmendez-lfc",
+    "chahn-lfc",
+    "csmith-lfc",
+    "dschroeder-lfc",
+    "gmoody-lfc",
+    "ichavez-lfc",
+    "jburns-lfc",
+    "jroth-lfc",
+    "kjones-lfc",
+    "lharvey-lfc",
+    "lyoung-lfc",
+    "mdavis-lfc",
+    "mnavarro-lfc",
+    "mvilla-lfc",
+    "nbell-lfc",
+    "rburnett-lfc",
+    "rdillon-lfc",
+    "sharris-lfc",
+    "shumphrey-lfc",
+    "tcline-lfc"
+  ],
+  "release-approvers": [
+    "avaldez-lfc",
+    "gmoody-lfc",
+    "kdavis-lfc",
+    "mdavis-lfc",
+    "mstark-lfc",
+    "mvilla-lfc"
+  ],
+  "repo-admins": [
+    "ehughes-lfc"
+  ]
+}

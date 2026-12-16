@@ -1,0 +1,519 @@
+{
+  "mode": "simulated",
+  "baseline": {
+    "passed": 1,
+    "tested": 12,
+    "pass_rate": 8.3,
+    "controls": [
+      {
+        "control_id": "ITGC-AC-01",
+        "title": "Terminated-user access removal",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population reconciliation",
+        "population": 14,
+        "sample": "Full population",
+        "exceptions": 9,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-AC-02",
+        "title": "Account ownership (orphan accounts)",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population reconciliation",
+        "population": 285,
+        "sample": "Full population",
+        "exceptions": 5,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-AC-03",
+        "title": "Quarterly user access recertification",
+        "domain": "Access to programs and data",
+        "test_type": "Test of design and operating effectiveness - one quarterly instance",
+        "population": 1,
+        "sample": 1,
+        "exceptions": 10,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-AC-04",
+        "title": "Dormant accounts (90+ days)",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population recomputation",
+        "population": 268,
+        "sample": "Full population",
+        "exceptions": 10,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-AC-05",
+        "title": "Privileged access and MFA",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population",
+        "population": 16,
+        "sample": "Full population",
+        "exceptions": 13,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-AC-06",
+        "title": "Access changes on transfer",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population of transfers",
+        "population": 9,
+        "sample": "Full population",
+        "exceptions": 5,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-AC-07",
+        "title": "Segregation of duties",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population rule scan",
+        "population": 102,
+        "sample": "Full population",
+        "exceptions": 9,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-CM-01",
+        "title": "Independent approval of changes",
+        "domain": "Program change",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 176,
+        "sample": 25,
+        "exceptions": 6,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-CM-02",
+        "title": "Automated testing before merge",
+        "domain": "Program change",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 176,
+        "sample": 25,
+        "exceptions": 3,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-CM-03",
+        "title": "Change ticket authorization",
+        "domain": "Program change",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 176,
+        "sample": 25,
+        "exceptions": 8,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-CM-04",
+        "title": "Restricted path to production (branch protection)",
+        "domain": "Program change",
+        "test_type": "Test of design (configuration inspection) plus test of operating effectiveness (population)",
+        "population": 180,
+        "sample": "Full population",
+        "exceptions": 10,
+        "mitigated": 0,
+        "conclusion": "Not effective"
+      },
+      {
+        "control_id": "ITGC-OP-01",
+        "title": "Backup monitoring and failure resolution",
+        "domain": "Computer operations",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 92,
+        "sample": 20,
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      }
+    ]
+  },
+  "retest": {
+    "passed": 11,
+    "tested": 12,
+    "pass_rate": 91.7,
+    "controls": [
+      {
+        "control_id": "ITGC-AC-01",
+        "title": "Terminated-user access removal",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population reconciliation",
+        "population": 17,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-AC-02",
+        "title": "Account ownership (orphan accounts)",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population reconciliation",
+        "population": 259,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-AC-03",
+        "title": "Quarterly user access recertification",
+        "domain": "Access to programs and data",
+        "test_type": "Test of design and operating effectiveness - one quarterly instance",
+        "population": 1,
+        "sample": 1,
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-AC-04",
+        "title": "Dormant accounts (90+ days)",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population recomputation",
+        "population": 254,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-AC-05",
+        "title": "Privileged access and MFA",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population",
+        "population": 10,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-AC-06",
+        "title": "Access changes on transfer",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population of transfers",
+        "population": 9,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-AC-07",
+        "title": "Segregation of duties",
+        "domain": "Access to programs and data",
+        "test_type": "Test of operating effectiveness - full population rule scan",
+        "population": 92,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 1,
+        "conclusion": "Not effective - exception mitigated by compensating control"
+      },
+      {
+        "control_id": "ITGC-CM-01",
+        "title": "Independent approval of changes",
+        "domain": "Program change",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 88,
+        "sample": 25,
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-CM-02",
+        "title": "Automated testing before merge",
+        "domain": "Program change",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 88,
+        "sample": 25,
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-CM-03",
+        "title": "Change ticket authorization",
+        "domain": "Program change",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 88,
+        "sample": 25,
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-CM-04",
+        "title": "Restricted path to production (branch protection)",
+        "domain": "Program change",
+        "test_type": "Test of design (configuration inspection) plus test of operating effectiveness (population)",
+        "population": 88,
+        "sample": "Full population",
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      },
+      {
+        "control_id": "ITGC-OP-01",
+        "title": "Backup monitoring and failure resolution",
+        "domain": "Computer operations",
+        "test_type": "Test of operating effectiveness - attribute sample plus full-population analytics",
+        "population": 47,
+        "sample": 20,
+        "exceptions": 0,
+        "mitigated": 0,
+        "conclusion": "Effective"
+      }
+    ]
+  },
+  "baseline_metrics": {
+    "ITGC-AC-01": {
+      "terminations_in_scope": 14,
+      "entra_terminated_enabled": 5,
+      "keycloak_terminated_enabled": 3,
+      "post_termination_signins": 1,
+      "terminated_enabled_accounts": 8,
+      "persons_with_exception": 6
+    },
+    "ITGC-AC-02": {
+      "enabled_accounts": 285,
+      "entra_enabled_accounts": 211,
+      "keycloak_enabled_accounts": 74,
+      "orphans": 5,
+      "entra_orphans": 3,
+      "keycloak_orphans": 2,
+      "service_accounts": 4
+    },
+    "ITGC-AC-03": {
+      "reviewers": 21,
+      "review_items": 129,
+      "population_gap_accounts": 5,
+      "late_signoffs": 2,
+      "incomplete_reviewers": 1,
+      "revocations_not_actioned": 2
+    },
+    "ITGC-AC-04": {
+      "accounts_tested": 268,
+      "entra_dormant": 6,
+      "keycloak_dormant": 4,
+      "dormant": 10
+    },
+    "ITGC-AC-05": {
+      "privileged_accounts": 16,
+      "entra_privileged": 10,
+      "keycloak_privileged": 6,
+      "unauthorized_privileged": 6,
+      "privileged_without_mfa": 7
+    },
+    "ITGC-AC-06": {
+      "transfers_in_scope": 9,
+      "residual_entitlements": 5,
+      "movers_with_residual": 4
+    },
+    "ITGC-AC-07": {
+      "people_scanned": 102,
+      "rules": 8,
+      "sod_conflicts": 9,
+      "sod_mitigated": 0,
+      "high_risk_conflicts": 7
+    },
+    "ITGC-CM-01": {
+      "population": 176,
+      "sample_size": 25,
+      "sample_exceptions": 0,
+      "population_exceptions": 6,
+      "prs_with_exception": 6
+    },
+    "ITGC-CM-02": {
+      "population": 176,
+      "sample_size": 25,
+      "sample_exceptions": 1,
+      "population_exceptions": 3,
+      "prs_with_exception": 3
+    },
+    "ITGC-CM-03": {
+      "population": 176,
+      "sample_size": 25,
+      "sample_exceptions": 0,
+      "population_exceptions": 8,
+      "prs_with_exception": 8
+    },
+    "ITGC-CM-04": {
+      "commits_on_main": 180,
+      "direct_pushes": 4,
+      "design_gaps": 6,
+      "branch_protected": false
+    },
+    "ITGC-OP-01": {
+      "days": 92,
+      "jobs": 276,
+      "failed_jobs": 4,
+      "sample_size": 20,
+      "population_exceptions": 0
+    }
+  },
+  "retest_metrics": {
+    "ITGC-AC-01": {
+      "terminations_in_scope": 17,
+      "entra_terminated_enabled": 0,
+      "keycloak_terminated_enabled": 0,
+      "post_termination_signins": 0,
+      "terminated_enabled_accounts": 0,
+      "persons_with_exception": 0
+    },
+    "ITGC-AC-02": {
+      "enabled_accounts": 259,
+      "entra_enabled_accounts": 195,
+      "keycloak_enabled_accounts": 64,
+      "orphans": 0,
+      "entra_orphans": 0,
+      "keycloak_orphans": 0,
+      "service_accounts": 5
+    },
+    "ITGC-AC-03": {
+      "reviewers": 20,
+      "review_items": 113,
+      "population_gap_accounts": 0,
+      "late_signoffs": 0,
+      "incomplete_reviewers": 0,
+      "revocations_not_actioned": 0
+    },
+    "ITGC-AC-04": {
+      "accounts_tested": 254,
+      "entra_dormant": 0,
+      "keycloak_dormant": 0,
+      "dormant": 0
+    },
+    "ITGC-AC-05": {
+      "privileged_accounts": 10,
+      "entra_privileged": 6,
+      "keycloak_privileged": 4,
+      "unauthorized_privileged": 0,
+      "privileged_without_mfa": 0
+    },
+    "ITGC-AC-06": {
+      "transfers_in_scope": 9,
+      "residual_entitlements": 0,
+      "movers_with_residual": 0
+    },
+    "ITGC-AC-07": {
+      "people_scanned": 92,
+      "rules": 8,
+      "sod_conflicts": 0,
+      "sod_mitigated": 1,
+      "high_risk_conflicts": 0
+    },
+    "ITGC-CM-01": {
+      "population": 88,
+      "sample_size": 25,
+      "sample_exceptions": 0,
+      "population_exceptions": 0,
+      "prs_with_exception": 0
+    },
+    "ITGC-CM-02": {
+      "population": 88,
+      "sample_size": 25,
+      "sample_exceptions": 0,
+      "population_exceptions": 0,
+      "prs_with_exception": 0
+    },
+    "ITGC-CM-03": {
+      "population": 88,
+      "sample_size": 25,
+      "sample_exceptions": 0,
+      "population_exceptions": 0,
+      "prs_with_exception": 0
+    },
+    "ITGC-CM-04": {
+      "commits_on_main": 88,
+      "direct_pushes": 0,
+      "design_gaps": 0,
+      "branch_protected": true
+    },
+    "ITGC-OP-01": {
+      "days": 47,
+      "jobs": 141,
+      "failed_jobs": 4,
+      "sample_size": 20,
+      "population_exceptions": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "title": "Terminated workers retained active access",
+      "rating": "High",
+      "exceptions": 9,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-05",
+      "title": "Unauthorized privileged access and missing MFA",
+      "rating": "High",
+      "exceptions": 13,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-07",
+      "title": "Segregation-of-duties conflicts",
+      "rating": "High",
+      "exceptions": 9,
+      "retest_status": "Open - risk accepted with compensating control"
+    },
+    {
+      "id": "F-08",
+      "title": "Changes reached production without independent review",
+      "rating": "High",
+      "exceptions": 16,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-02",
+      "title": "Accounts without an owner",
+      "rating": "Medium",
+      "exceptions": 5,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-03",
+      "title": "Quarterly access review incomplete and not followed through",
+      "rating": "Medium",
+      "exceptions": 10,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-04",
+      "title": "Dormant accounts not disabled",
+      "rating": "Medium",
+      "exceptions": 10,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-06",
+      "title": "Access not adjusted after transfers",
+      "rating": "Medium",
+      "exceptions": 5,
+      "retest_status": "Closed - retest passed"
+    },
+    {
+      "id": "F-09",
+      "title": "Changes merged with failing tests or without an approved ticket",
+      "rating": "Medium",
+      "exceptions": 11,
+      "retest_status": "Closed - retest passed"
+    }
+  ],
+  "remediation_actions": 50
+}

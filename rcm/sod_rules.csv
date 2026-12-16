@@ -1,0 +1,9 @@
+rule_id,risk_rating,system_scope,role_a,role_b,conflict_description
+SOD-01,High,ERP,vendor_maintain,ap_payment_approve,"Create or change a vendor and approve payments to it (fictitious vendor fraud)."
+SOD-02,High,ERP,ap_invoice_enter,ap_payment_approve,"Enter an AP invoice and approve its payment."
+SOD-03,High,ERP,gl_journal_post,gl_journal_approve,"Post a manual journal entry and approve it."
+SOD-04,High,ERP,payroll_maintain,payroll_approve,"Maintain payroll master data and approve the payroll run."
+SOD-05,Medium,ERP,po_create,po_approve,"Create a purchase order and approve it."
+SOD-06,Medium,ERP,po_create,goods_receipt,"Create a purchase order and confirm receipt of the goods."
+SOD-07,High,ERP,erp_user_admin,"ap_payment_approve|gl_journal_post|gl_journal_approve|payroll_approve|vendor_maintain","Administer ERP users (can grant oneself any role) and hold a financial transaction role."
+SOD-08,High,GitHub,github:repo-admins,github:developers,"Author code and administer the repository, which allows bypassing branch protection to push to main."

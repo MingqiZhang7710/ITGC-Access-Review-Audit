@@ -1,0 +1,1362 @@
+[
+  {
+    "key": "LFC-1000",
+    "title": "Optimize shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-06-28T15:01:00Z",
+    "created_at": "2026-06-26T15:01:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1001",
+    "title": "Update fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-06-25T14:25:00Z",
+    "created_at": "2026-06-23T14:25:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1002",
+    "title": "Harden fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-06-25T14:43:00Z",
+    "created_at": "2026-06-23T14:43:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1003",
+    "title": "Update SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-06-29T09:32:00Z",
+    "created_at": "2026-06-27T09:32:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1004",
+    "title": "Add fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-07-01T15:59:00Z",
+    "created_at": "2026-06-29T15:59:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1005",
+    "title": "Refactor SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-07-01T15:08:00Z",
+    "created_at": "2026-06-29T15:08:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1006",
+    "title": "Harden EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-06-30T11:13:00Z",
+    "created_at": "2026-06-28T11:13:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1007",
+    "title": "Update currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-06-29T11:22:00Z",
+    "created_at": "2026-06-27T11:22:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1008",
+    "title": "Refactor audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-07-01T15:01:00Z",
+    "created_at": "2026-06-29T15:01:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1009",
+    "title": "Refactor fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-07-03T12:50:00Z",
+    "created_at": "2026-07-01T12:50:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1010",
+    "title": "Harden audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-07-01T10:47:00Z",
+    "created_at": "2026-06-29T10:47:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1011",
+    "title": "Update SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-07-01T14:06:00Z",
+    "created_at": "2026-06-29T14:06:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1012",
+    "title": "Optimize shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-07-06T15:18:00Z",
+    "created_at": "2026-07-04T15:18:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1013",
+    "title": "Harden vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-07-03T13:45:00Z",
+    "created_at": "2026-07-01T13:45:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1014",
+    "title": "Update invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-07-07T11:40:00Z",
+    "created_at": "2026-07-05T11:40:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1015",
+    "title": "Optimize EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-07-05T13:05:00Z",
+    "created_at": "2026-07-03T13:05:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1016",
+    "title": "Harden fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-07-07T13:52:00Z",
+    "created_at": "2026-07-05T13:52:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1017",
+    "title": "Update carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-03T13:07:00Z",
+    "created_at": "2026-07-01T13:07:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1018",
+    "title": "Refactor shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-07-06T09:23:00Z",
+    "created_at": "2026-07-04T09:23:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1019",
+    "title": "Add fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-07-04T10:32:00Z",
+    "created_at": "2026-07-02T10:32:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1020",
+    "title": "Fix EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-07-05T14:47:00Z",
+    "created_at": "2026-07-03T14:47:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1021",
+    "title": "Optimize PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-07-05T11:52:00Z",
+    "created_at": "2026-07-03T11:52:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1022",
+    "title": "Optimize EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-07-07T10:15:00Z",
+    "created_at": "2026-07-05T10:15:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1023",
+    "title": "Fix carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-11T12:37:00Z",
+    "created_at": "2026-07-09T12:37:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1024",
+    "title": "Refactor carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-08T12:34:00Z",
+    "created_at": "2026-07-06T12:34:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1025",
+    "title": "Fix payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-07-12T15:32:00Z",
+    "created_at": "2026-07-10T15:32:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1026",
+    "title": "Fix carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-09T15:14:00Z",
+    "created_at": "2026-07-07T15:14:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1028",
+    "title": "Harden SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-07-09T15:15:00Z",
+    "created_at": "2026-07-07T15:15:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1029",
+    "title": "Add EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-07-11T11:00:00Z",
+    "created_at": "2026-07-09T11:00:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1030",
+    "title": "Update fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-07-12T12:43:00Z",
+    "created_at": "2026-07-10T12:43:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1031",
+    "title": "Update vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-07-11T09:38:00Z",
+    "created_at": "2026-07-09T09:38:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1032",
+    "title": "Refactor PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-07-15T11:53:00Z",
+    "created_at": "2026-07-13T11:53:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1033",
+    "title": "Add GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-07-12T11:58:00Z",
+    "created_at": "2026-07-10T11:58:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1034",
+    "title": "Refactor GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-07-16T12:24:00Z",
+    "created_at": "2026-07-14T12:24:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1035",
+    "title": "Fix carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-16T15:02:00Z",
+    "created_at": "2026-07-14T15:02:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1036",
+    "title": "Fix payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-07-19T12:51:00Z",
+    "created_at": "2026-07-17T12:51:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1037",
+    "title": "Harden PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-07-19T10:50:00Z",
+    "created_at": "2026-07-17T10:50:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1038",
+    "title": "Update audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-07-20T10:03:00Z",
+    "created_at": "2026-07-18T10:03:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1039",
+    "title": "Update EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-07-17T09:44:00Z",
+    "created_at": "2026-07-15T09:44:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1040",
+    "title": "Optimize audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-07-21T12:34:00Z",
+    "created_at": "2026-07-19T12:34:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1041",
+    "title": "Fix currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-07-19T14:51:00Z",
+    "created_at": "2026-07-17T14:51:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1042",
+    "title": "Harden carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-16T14:04:00Z",
+    "created_at": "2026-07-14T14:04:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1043",
+    "title": "Optimize currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-07-18T15:38:00Z",
+    "created_at": "2026-07-16T15:38:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1044",
+    "title": "Add carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-18T10:50:00Z",
+    "created_at": "2026-07-16T10:50:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1045",
+    "title": "Fix payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-07-19T15:54:00Z",
+    "created_at": "2026-07-17T15:54:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1046",
+    "title": "Fix GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-07-20T09:03:00Z",
+    "created_at": "2026-07-18T09:03:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1047",
+    "title": "Add shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-07-22T14:32:00Z",
+    "created_at": "2026-07-20T14:32:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1048",
+    "title": "Refactor payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-07-21T13:35:00Z",
+    "created_at": "2026-07-19T13:35:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1049",
+    "title": "Fix vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-07-24T11:18:00Z",
+    "created_at": "2026-07-22T11:18:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1050",
+    "title": "Update GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-07-21T11:16:00Z",
+    "created_at": "2026-07-19T11:16:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1051",
+    "title": "Update audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-07-24T12:57:00Z",
+    "created_at": "2026-07-22T12:57:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1052",
+    "title": "Add fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-07-26T11:34:00Z",
+    "created_at": "2026-07-24T11:34:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1053",
+    "title": "Update payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-07-23T09:12:00Z",
+    "created_at": "2026-07-21T09:12:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1054",
+    "title": "Harden carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-26T09:33:00Z",
+    "created_at": "2026-07-24T09:33:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1055",
+    "title": "Harden currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-07-25T11:52:00Z",
+    "created_at": "2026-07-23T11:52:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1056",
+    "title": "Fix shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-07-27T10:27:00Z",
+    "created_at": "2026-07-25T10:27:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1057",
+    "title": "Refactor payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-07-24T10:12:00Z",
+    "created_at": "2026-07-22T10:12:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1058",
+    "title": "Update SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-07-26T13:28:00Z",
+    "created_at": "2026-07-24T13:28:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1059",
+    "title": "Harden PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-07-30T14:19:00Z",
+    "created_at": "2026-07-28T14:19:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1060",
+    "title": "Refactor carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-07-30T10:44:00Z",
+    "created_at": "2026-07-28T10:44:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1061",
+    "title": "Harden SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-07-27T11:47:00Z",
+    "created_at": "2026-07-25T11:47:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1062",
+    "title": "Optimize invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-07-30T12:13:00Z",
+    "created_at": "2026-07-28T12:13:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1063",
+    "title": "Fix SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-07-28T09:27:00Z",
+    "created_at": "2026-07-26T09:27:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1064",
+    "title": "Update vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-08-02T13:48:00Z",
+    "created_at": "2026-07-31T13:48:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1065",
+    "title": "Optimize shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-08-03T09:31:00Z",
+    "created_at": "2026-08-01T09:31:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1066",
+    "title": "Fix payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-03T12:54:00Z",
+    "created_at": "2026-08-01T12:54:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1067",
+    "title": "Add invoice export mapping",
+    "status": "Open",
+    "approved_at": null,
+    "created_at": "2026-07-28T15:56:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1068",
+    "title": "Add vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-08-01T10:46:00Z",
+    "created_at": "2026-07-30T10:46:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1069",
+    "title": "Harden payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-03T15:20:00Z",
+    "created_at": "2026-08-01T15:20:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1070",
+    "title": "Refactor GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-08-04T14:03:00Z",
+    "created_at": "2026-08-02T14:03:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1071",
+    "title": "Harden EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-07-31T14:46:00Z",
+    "created_at": "2026-07-29T14:46:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1072",
+    "title": "Fix GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-08-04T10:24:00Z",
+    "created_at": "2026-08-02T10:24:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1073",
+    "title": "Update fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-08-06T11:07:00Z",
+    "created_at": "2026-08-04T11:07:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1074",
+    "title": "Optimize payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-04T10:12:00Z",
+    "created_at": "2026-08-02T10:12:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1075",
+    "title": "Fix PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-08-04T11:55:00Z",
+    "created_at": "2026-08-02T11:55:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1076",
+    "title": "Fix fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-08-06T14:10:00Z",
+    "created_at": "2026-08-04T14:10:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1077",
+    "title": "Add carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-08-08T09:40:00Z",
+    "created_at": "2026-08-06T09:40:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1078",
+    "title": "Refactor EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-08-07T11:39:00Z",
+    "created_at": "2026-08-05T11:39:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1080",
+    "title": "Add PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-08-09T14:53:00Z",
+    "created_at": "2026-08-07T14:53:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1081",
+    "title": "Harden currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-11T15:28:00Z",
+    "created_at": "2026-08-09T15:28:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1082",
+    "title": "Optimize audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-08-08T14:17:00Z",
+    "created_at": "2026-08-06T14:17:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1083",
+    "title": "Fix GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-08-07T10:03:00Z",
+    "created_at": "2026-08-05T10:03:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1084",
+    "title": "Refactor EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-08-12T14:47:00Z",
+    "created_at": "2026-08-10T14:47:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1085",
+    "title": "Optimize SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-08-10T11:02:00Z",
+    "created_at": "2026-08-08T11:02:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1086",
+    "title": "Optimize audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-08-12T12:44:00Z",
+    "created_at": "2026-08-10T12:44:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1087",
+    "title": "Refactor invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-08-11T12:29:00Z",
+    "created_at": "2026-08-09T12:29:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1088",
+    "title": "Update carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-08-15T13:27:00Z",
+    "created_at": "2026-08-13T13:27:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1089",
+    "title": "Fix carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-08-16T11:45:00Z",
+    "created_at": "2026-08-14T11:45:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1090",
+    "title": "Harden payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-11T13:32:00Z",
+    "created_at": "2026-08-09T13:32:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1091",
+    "title": "Harden carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-08-13T13:08:00Z",
+    "created_at": "2026-08-11T13:08:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1092",
+    "title": "Update PO approval callback",
+    "status": "Open",
+    "approved_at": null,
+    "created_at": "2026-08-12T13:57:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1093",
+    "title": "Refactor PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-08-12T12:24:00Z",
+    "created_at": "2026-08-10T12:24:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1094",
+    "title": "Harden invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-08-13T13:06:00Z",
+    "created_at": "2026-08-11T13:06:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1095",
+    "title": "Fix carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-08-17T15:27:00Z",
+    "created_at": "2026-08-15T15:27:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1096",
+    "title": "Harden carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-08-19T09:39:00Z",
+    "created_at": "2026-08-17T09:39:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1097",
+    "title": "Fix SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-08-18T10:23:00Z",
+    "created_at": "2026-08-16T10:23:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1098",
+    "title": "Harden PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-08-15T10:50:00Z",
+    "created_at": "2026-08-13T10:50:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1099",
+    "title": "Optimize PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-08-18T13:35:00Z",
+    "created_at": "2026-08-16T13:35:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1100",
+    "title": "Update audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-08-16T15:39:00Z",
+    "created_at": "2026-08-14T15:39:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1101",
+    "title": "Update audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-08-19T09:58:00Z",
+    "created_at": "2026-08-17T09:58:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1102",
+    "title": "Refactor payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-23T15:59:00Z",
+    "created_at": "2026-08-21T15:59:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1103",
+    "title": "Refactor shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-08-21T09:39:00Z",
+    "created_at": "2026-08-19T09:39:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1104",
+    "title": "Harden SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-08-19T09:52:00Z",
+    "created_at": "2026-08-17T09:52:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1105",
+    "title": "Add currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-19T09:21:00Z",
+    "created_at": "2026-08-17T09:21:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1106",
+    "title": "Add vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-08-19T12:44:00Z",
+    "created_at": "2026-08-17T12:44:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1107",
+    "title": "Optimize invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-08-24T10:28:00Z",
+    "created_at": "2026-08-22T10:28:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1108",
+    "title": "Harden PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-08-21T13:47:00Z",
+    "created_at": "2026-08-19T13:47:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1109",
+    "title": "Fix shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-08-24T12:57:00Z",
+    "created_at": "2026-08-22T12:57:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1110",
+    "title": "Harden payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-23T10:52:00Z",
+    "created_at": "2026-08-21T10:52:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1111",
+    "title": "Optimize invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-08-25T10:23:00Z",
+    "created_at": "2026-08-23T10:23:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1112",
+    "title": "Add payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-08-26T15:59:00Z",
+    "created_at": "2026-08-24T15:59:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1113",
+    "title": "Refactor currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-25T14:25:00Z",
+    "created_at": "2026-08-23T14:25:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1114",
+    "title": "Harden vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-08-22T10:35:00Z",
+    "created_at": "2026-08-20T10:35:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1115",
+    "title": "Update currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-27T15:32:00Z",
+    "created_at": "2026-08-25T15:32:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1116",
+    "title": "Harden currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-27T15:56:00Z",
+    "created_at": "2026-08-25T15:56:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1117",
+    "title": "Refactor GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-08-30T11:21:00Z",
+    "created_at": "2026-08-28T11:21:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1118",
+    "title": "Optimize vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-08-27T14:09:00Z",
+    "created_at": "2026-08-25T14:09:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1119",
+    "title": "Add EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-08-30T13:45:00Z",
+    "created_at": "2026-08-28T13:45:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1120",
+    "title": "Fix fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-08-28T12:18:00Z",
+    "created_at": "2026-08-26T12:18:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1121",
+    "title": "Update audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-08-30T11:18:00Z",
+    "created_at": "2026-08-28T11:18:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1122",
+    "title": "Optimize currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-27T14:06:00Z",
+    "created_at": "2026-08-25T14:06:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1124",
+    "title": "Add audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-08-30T09:13:00Z",
+    "created_at": "2026-08-28T09:13:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1125",
+    "title": "Fix vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-08-31T15:13:00Z",
+    "created_at": "2026-08-29T15:13:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1126",
+    "title": "Fix currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-08-29T14:01:00Z",
+    "created_at": "2026-08-27T14:01:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1127",
+    "title": "Optimize invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-03T15:14:00Z",
+    "created_at": "2026-09-01T15:14:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1128",
+    "title": "Optimize vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-09-03T09:25:00Z",
+    "created_at": "2026-09-01T09:25:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1129",
+    "title": "Optimize vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-09-03T15:17:00Z",
+    "created_at": "2026-09-01T15:17:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1130",
+    "title": "Add invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-04T11:04:00Z",
+    "created_at": "2026-09-02T11:04:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1131",
+    "title": "Update GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-09-02T12:51:00Z",
+    "created_at": "2026-08-31T12:51:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1132",
+    "title": "Add audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-09-03T13:30:00Z",
+    "created_at": "2026-09-01T13:30:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1133",
+    "title": "Refactor SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-09-02T12:02:00Z",
+    "created_at": "2026-08-31T12:02:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1134",
+    "title": "Optimize audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-09-03T12:10:00Z",
+    "created_at": "2026-09-01T12:10:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1135",
+    "title": "Harden payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-09-05T12:26:00Z",
+    "created_at": "2026-09-03T12:26:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1136",
+    "title": "Harden vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-09-05T12:54:00Z",
+    "created_at": "2026-09-03T12:54:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1137",
+    "title": "Fix shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-09-07T14:38:00Z",
+    "created_at": "2026-09-05T14:38:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1139",
+    "title": "Refactor audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-09-06T12:57:00Z",
+    "created_at": "2026-09-04T12:57:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1140",
+    "title": "Update GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-09-10T09:28:00Z",
+    "created_at": "2026-09-08T09:28:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1141",
+    "title": "Update currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-09-08T11:39:00Z",
+    "created_at": "2026-09-06T11:39:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1142",
+    "title": "Update shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-09-08T14:26:00Z",
+    "created_at": "2026-09-06T14:26:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1143",
+    "title": "Update invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-12T10:48:00Z",
+    "created_at": "2026-09-10T10:48:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1144",
+    "title": "Harden PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-09-11T13:10:00Z",
+    "created_at": "2026-09-09T13:10:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1145",
+    "title": "Add carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-09-12T11:15:00Z",
+    "created_at": "2026-09-10T11:15:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1146",
+    "title": "Refactor invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-11T10:52:00Z",
+    "created_at": "2026-09-09T10:52:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1147",
+    "title": "Harden SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-09-10T09:44:00Z",
+    "created_at": "2026-09-08T09:44:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1148",
+    "title": "Fix shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-09-11T13:21:00Z",
+    "created_at": "2026-09-09T13:21:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1149",
+    "title": "Harden SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-09-15T12:58:00Z",
+    "created_at": "2026-09-13T12:58:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1150",
+    "title": "Fix payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-09-14T10:56:00Z",
+    "created_at": "2026-09-12T10:56:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1151",
+    "title": "Fix invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-15T11:28:00Z",
+    "created_at": "2026-09-13T11:28:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1152",
+    "title": "Harden EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-09-13T10:40:00Z",
+    "created_at": "2026-09-11T10:40:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1153",
+    "title": "Update currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-09-13T12:18:00Z",
+    "created_at": "2026-09-11T12:18:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1154",
+    "title": "Fix shipment status webhook",
+    "status": "Approved",
+    "approved_at": "2026-09-16T15:23:00Z",
+    "created_at": "2026-09-14T15:23:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1155",
+    "title": "Optimize fuel surcharge calc",
+    "status": "Approved",
+    "approved_at": "2026-09-17T12:07:00Z",
+    "created_at": "2026-09-15T12:07:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1156",
+    "title": "Harden vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-09-15T14:31:00Z",
+    "created_at": "2026-09-13T14:31:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1157",
+    "title": "Harden audit log fields",
+    "status": "Approved",
+    "approved_at": "2026-09-18T11:05:00Z",
+    "created_at": "2026-09-16T11:05:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1158",
+    "title": "Fix EDI 214 parser",
+    "status": "Approved",
+    "approved_at": "2026-09-17T15:48:00Z",
+    "created_at": "2026-09-15T15:48:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1159",
+    "title": "Refactor carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-09-21T14:33:00Z",
+    "created_at": "2026-09-19T14:33:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1160",
+    "title": "Refactor invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-21T13:23:00Z",
+    "created_at": "2026-09-19T13:23:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1161",
+    "title": "Harden GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-09-22T11:50:00Z",
+    "created_at": "2026-09-20T11:50:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1162",
+    "title": "Harden GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-09-17T11:50:00Z",
+    "created_at": "2026-09-15T11:50:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1164",
+    "title": "Refactor carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-09-23T15:58:00Z",
+    "created_at": "2026-09-21T15:58:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1166",
+    "title": "Refactor payment batch retry",
+    "status": "Approved",
+    "approved_at": "2026-09-20T15:13:00Z",
+    "created_at": "2026-09-18T15:13:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1167",
+    "title": "Fix carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-09-19T09:21:00Z",
+    "created_at": "2026-09-17T09:21:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1168",
+    "title": "Add invoice export mapping",
+    "status": "Approved",
+    "approved_at": "2026-09-26T10:30:00Z",
+    "created_at": "2026-09-24T10:30:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1169",
+    "title": "Optimize vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-09-27T12:21:00Z",
+    "created_at": "2026-09-25T12:21:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1170",
+    "title": "Add GL posting adapter",
+    "status": "Approved",
+    "approved_at": "2026-09-23T11:15:00Z",
+    "created_at": "2026-09-21T11:15:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1171",
+    "title": "Update SFTP key rotation",
+    "status": "Approved",
+    "approved_at": "2026-09-24T15:39:00Z",
+    "created_at": "2026-09-22T15:39:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1172",
+    "title": "Fix currency rounding",
+    "status": "Approved",
+    "approved_at": "2026-09-23T13:55:00Z",
+    "created_at": "2026-09-21T13:55:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1173",
+    "title": "Optimize carrier rate lookup",
+    "status": "Approved",
+    "approved_at": "2026-09-24T12:48:00Z",
+    "created_at": "2026-09-22T12:48:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1174",
+    "title": "Refactor PO approval callback",
+    "status": "Approved",
+    "approved_at": "2026-09-25T15:43:00Z",
+    "created_at": "2026-09-23T15:43:00Z",
+    "approver": "Change Advisory Board"
+  },
+  {
+    "key": "LFC-1175",
+    "title": "Refactor vendor sync job",
+    "status": "Approved",
+    "approved_at": "2026-09-24T13:01:00Z",
+    "created_at": "2026-09-22T13:01:00Z",
+    "approver": "Change Advisory Board"
+  }
+]

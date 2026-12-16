@@ -1,0 +1,9 @@
+[project]
+name = "itgc-lab"
+version = "1.0.0"
+description = "SOX ITGC access review and change management audit lab for a fictional company"
+requires-python = ">=3.11"
+dependencies = ["faker", "openpyxl", "reportlab", "matplotlib", "requests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

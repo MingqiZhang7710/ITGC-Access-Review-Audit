@@ -1,0 +1,43 @@
+{
+  "value": [
+    {
+      "displayName": "GRP-PRIV-GlobalAdmins",
+      "members": [
+        {
+          "id": "3632ebef-530c-4533-9350-435314819897",
+          "userPrincipalName": "elizabeth.hughes@larkspur-freight.example"
+        }
+      ]
+    },
+    {
+      "displayName": "GRP-PRIV-UserAdmins",
+      "members": [
+        {
+          "id": "23c27938-3726-47a2-80e4-4470b95a7f4b",
+          "userPrincipalName": "julie.petersen@larkspur-freight.example"
+        }
+      ]
+    },
+    {
+      "displayName": "GRP-PRIV-ServerAdmins",
+      "members": [
+        {
+          "id": "e563b681-cb98-43fe-907e-68a00d553b28",
+          "userPrincipalName": "nicholas.jenkins@larkspur-freight.example"
+        },
+        {
+          "id": "6e6e292e-18f5-4db3-9e5d-5bc10c1b76a3",
+          "userPrincipalName": "melanie.rogers@larkspur-freight.example"
+        },
+        {
+          "id": "a5674e24-b7b1-4895-a888-cc53e6c5f91d",
+          "userPrincipalName": "andrew.wilson@larkspur-freight.example"
+        },
+        {
+          "id": "569752ff-7fec-4141-adc1-28e318c96f3a",
+          "userPrincipalName": "svc-backup@larkspur-freight.example"
+        }
+      ]
+    }
+  ]
+}

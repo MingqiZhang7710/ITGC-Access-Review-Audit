@@ -1,0 +1,13 @@
+system,entitlement,employee_id,account,approved_by,approved_on
+entra,GRP-PRIV-GlobalAdmins,E10042,elizabeth.hughes@larkspur-freight.example,Chief Information Officer,2024-10-30
+keycloak,erp_config_admin,E10042,elizabeth.hughes,Chief Information Officer,2024-10-30
+entra,GRP-PRIV-ServerAdmins,E10043,nicholas.jenkins@larkspur-freight.example,Chief Information Officer,2024-10-30
+entra,GRP-PRIV-ServerAdmins,E10044,melanie.rogers@larkspur-freight.example,Chief Information Officer,2024-10-30
+entra,GRP-PRIV-UserAdmins,E10045,julie.petersen@larkspur-freight.example,Chief Information Officer,2025-12-01
+keycloak,erp_user_admin,E10045,julie.petersen,Chief Information Officer,2025-12-01
+keycloak,erp_config_admin,E10048,mary.reed,Chief Information Officer,2024-10-30
+keycloak,erp_user_admin,E10048,mary.reed,Chief Information Officer,2024-10-30
+entra,GRP-PRIV-ServerAdmins,E10049,andrew.wilson@larkspur-freight.example,Chief Information Officer,2024-10-30
+keycloak,erp_config_admin,E10053,randy.salinas,Chief Information Officer,2024-10-30
+keycloak,erp_user_admin,E10053,randy.salinas,Chief Information Officer,2024-10-30
+entra,GRP-PRIV-ServerAdmins,,svc-backup@larkspur-freight.example,Chief Information Officer,2025-05-18

@@ -1,0 +1,10 @@
+# Secrets and local state
+.env
+.lab/
+# Live runs contain real tenant object IDs and account names: keep them local
+runs/
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

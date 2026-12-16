@@ -1,0 +1,1734 @@
+{
+  "value": [
+    {
+      "id": "2a79b6bc-3752-44fa-871f-55031919210a",
+      "userPrincipalName": "steven.mccoy@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "873f2489-20bf-4b24-9f6c-5977699e817d",
+      "userPrincipalName": "jeffrey.parker@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "51f2f6fc-f2d9-4147-853a-7c93a8f4e88c",
+      "userPrincipalName": "wayne.shepard@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ee0d43f1-950e-4cf4-b4a5-8d4ff7b5fae0",
+      "userPrincipalName": "dawn.short@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "9f67035a-2174-4f8f-9fae-4fea962f4880",
+      "userPrincipalName": "brendan.zimmerman@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "dfbaeb99-124b-4e11-a827-9860be0e3fac",
+      "userPrincipalName": "yvonne.owens@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "19d4c4ce-0cc2-43dd-bbc2-8545a4009c47",
+      "userPrincipalName": "miranda.silva@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "9d4326a3-4e10-4ffb-954d-dc3ae8df80e0",
+      "userPrincipalName": "anthony.williams@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a2922d5c-14b6-43ea-8928-c1bba9293721",
+      "userPrincipalName": "michelle.thompson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "31b9081f-52f1-4dd6-a0c5-1130dbd7db28",
+      "userPrincipalName": "amanda.jones@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "61f337d3-f2ee-4355-a779-0ce0b6af1cf9",
+      "userPrincipalName": "nicholas.morris@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "80478058-36f1-4690-ab2e-af2eed5d2d6c",
+      "userPrincipalName": "megan.patton@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "2db2df34-3a14-49c0-af7e-4c5718639a0b",
+      "userPrincipalName": "savannah.merritt@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "259e8f91-8040-4924-bde6-3ccb4cb0c3c6",
+      "userPrincipalName": "john.smith@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "0fc31097-965a-4fcd-89f7-b19162c6b25f",
+      "userPrincipalName": "joshua.spence@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ec110bcd-810e-40de-bb7f-7d63a94a768e",
+      "userPrincipalName": "william.gardner@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "8fbc7fe9-291e-45a3-9d96-a8606c26a293",
+      "userPrincipalName": "james.mejia@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "48a37854-ec7f-4d1e-8573-b8de62dfb23f",
+      "userPrincipalName": "amanda.martin@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "62b79c16-1188-4900-b7c5-234c6a677095",
+      "userPrincipalName": "joseph.bailey@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "18857056-55e9-40ab-8b5e-2c53c5d3258c",
+      "userPrincipalName": "angela.rice@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "75e7472c-bfcb-43f3-b1ff-9b5f631e3e23",
+      "userPrincipalName": "dustin.white@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "904dedaa-aeeb-4b17-8ec7-d5f613d51f21",
+      "userPrincipalName": "austin.foster@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ea21fc40-3618-4b84-9e07-c37cdc8f98b8",
+      "userPrincipalName": "trevor.brewer@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "79305637-d5c4-4ec8-8c02-3c4b67b9979d",
+      "userPrincipalName": "amanda.baker@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1f319d73-9c87-4d9e-b6a5-543d3da3abf0",
+      "userPrincipalName": "alexander.murphy@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6d500101-1162-439e-9459-a0d6d29a4a14",
+      "userPrincipalName": "jessica.cooper@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "eb9050b9-b516-4828-bdb6-8a56930bc0b7",
+      "userPrincipalName": "joseph.dodson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "616670c2-45d4-4b2c-80f0-272cdf1d2629",
+      "userPrincipalName": "carl.cox@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e10ae47e-0e6d-4d74-a282-3777d682e649",
+      "userPrincipalName": "christina.king@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "dc579f99-467a-4486-9326-962944aa281f",
+      "userPrincipalName": "mary.roth@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d6e9bd41-b88e-400c-8b16-e1f95cd92195",
+      "userPrincipalName": "luis.walters@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "24efbfc8-a3bb-45e4-b3b0-368d20f27833",
+      "userPrincipalName": "sherry.arnold@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "0bc1e2ce-6bda-42c2-8bce-5bb17711d0a8",
+      "userPrincipalName": "kenneth.norris@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "eb9d399d-dc5e-44fe-a9e1-1bc10bb087bd",
+      "userPrincipalName": "natasha.davis@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1ac2f499-afae-440a-9d26-c518f13f076f",
+      "userPrincipalName": "bernard.jackson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f644f71f-a97e-4723-b513-b3678bd5b406",
+      "userPrincipalName": "joshua.myers@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e02a4428-e68d-4bfa-8232-fbbd7f047e43",
+      "userPrincipalName": "heather.johnson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "45ce9a87-a2b9-4a0f-90ee-31d7376af788",
+      "userPrincipalName": "lindsey.valenzuela@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c819f801-d93a-4f61-82e6-99c95b712125",
+      "userPrincipalName": "charles.rivera@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1b471a34-4419-4ff9-86b1-c73d701afbae",
+      "userPrincipalName": "alexander.williams@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "09676cab-c9a7-4c75-8fd8-9d8ac8f62214",
+      "userPrincipalName": "jason.waller@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3632ebef-530c-4533-9350-435314819897",
+      "userPrincipalName": "elizabeth.hughes@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e563b681-cb98-43fe-907e-68a00d553b28",
+      "userPrincipalName": "nicholas.jenkins@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6e6e292e-18f5-4db3-9e5d-5bc10c1b76a3",
+      "userPrincipalName": "melanie.rogers@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "23c27938-3726-47a2-80e4-4470b95a7f4b",
+      "userPrincipalName": "julie.petersen@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "8026781d-7303-4bbe-8274-05462920b859",
+      "userPrincipalName": "sara.williams@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "49fcb98c-890f-44c5-afdc-3d8c7e24629e",
+      "userPrincipalName": "brittany.richardson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "830a064e-a69a-4402-9fb4-7446a89b5abe",
+      "userPrincipalName": "mary.reed@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a5674e24-b7b1-4895-a888-cc53e6c5f91d",
+      "userPrincipalName": "andrew.wilson@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "84def7bd-c02f-48fd-977d-71b1d4cf6c20",
+      "userPrincipalName": "caleb.aguirre@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1af0478d-7ad4-40cc-a5c3-e6c1f800e83e",
+      "userPrincipalName": "caitlin.jackson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6ebca3ae-2342-41c7-9569-04bc6d827bdf",
+      "userPrincipalName": "amy.rose@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "02c8ceb7-07ed-49d8-b5d4-ce5d7f7a2d1e",
+      "userPrincipalName": "randy.salinas@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c2266550-5975-49fd-95e8-9c438f20c0ca",
+      "userPrincipalName": "monica.yu@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ed6c5354-7b75-4f3c-b91e-e27d5504c4b1",
+      "userPrincipalName": "michelle.stark@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "bfa3a0d4-a26d-4434-a18b-cfd2ccf3434c",
+      "userPrincipalName": "april.valdez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c80418bb-17e0-4858-9ab2-d0376bd24d6b",
+      "userPrincipalName": "kimberly.davis@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "aa534f5e-b8aa-4b65-99b2-78c4e7928c33",
+      "userPrincipalName": "tom.cline@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6032d95a-2fcb-4a25-8158-c69e8dce76b5",
+      "userPrincipalName": "michael.villa@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1a2f46f6-422d-4972-bb59-8f95a7fc40cf",
+      "userPrincipalName": "martha.long@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ea5a83d8-41cc-414a-b6dd-000e4cbb0e80",
+      "userPrincipalName": "janet.burns@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "63485316-5bdc-4cb7-96ed-9dcd39d43004",
+      "userPrincipalName": "arthur.ali@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7dbaf1a2-2f3e-49d0-accf-62242de74420",
+      "userPrincipalName": "matthew.davis@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "64b54e96-5c4e-4da8-bba3-0c85adc669b3",
+      "userPrincipalName": "katie.jones@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "86d79a64-1cfd-47f2-8849-22cc8cdffa59",
+      "userPrincipalName": "jesse.roth@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "cc69b12b-0046-4bc4-858c-7cf86c8004b2",
+      "userPrincipalName": "angie.moreno@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ae7fb6ad-7bd8-465f-a9cc-b9200e8c9038",
+      "userPrincipalName": "george.moody@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "8c70e7c9-c24b-4724-bc69-ce92f47581e5",
+      "userPrincipalName": "robert.burnett@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7fe3415c-4d27-40b1-9465-3187859de7c0",
+      "userPrincipalName": "laura.young@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "28e7ba95-d71d-4a12-97a0-8c2694f5b1a0",
+      "userPrincipalName": "lisa.harvey@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6739603f-2a3d-40ef-9034-2cefff3c627f",
+      "userPrincipalName": "marisa.navarro@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "4c750a0d-ef76-44c4-bd47-8426a0a0a6bf",
+      "userPrincipalName": "ashley.mosley@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ac3cadd1-5896-41b3-9784-7a1bdfd52789",
+      "userPrincipalName": "ivan.chavez@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "a2cbfcf8-9617-4713-8602-7a1dae4c8630",
+      "userPrincipalName": "brandi.mendez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "cf9030af-f96f-4279-9e21-765ae48056a0",
+      "userPrincipalName": "alicia.stevens@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d37ce693-e17d-471c-949f-2e940346debb",
+      "userPrincipalName": "amanda.duncan@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a318a00e-bde7-4c91-89e2-b91e707c9a98",
+      "userPrincipalName": "stephanie.humphrey@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7ba8716d-afc0-4f1d-8fa8-7dc45aef9c88",
+      "userPrincipalName": "david.schroeder@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a5cba9f0-4bb0-4b1a-8046-7520988f3735",
+      "userPrincipalName": "carl.smith@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f2d5953a-9b56-402c-83db-1a1ce929d89d",
+      "userPrincipalName": "nicholas.bell@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "70d55146-f912-4ebd-8a82-22f364cf6885",
+      "userPrincipalName": "randy.dillon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6bbe1b6b-bdb4-414f-bf88-e01fcf5841e2",
+      "userPrincipalName": "sarah.harris@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "be5b974d-2089-4d52-a6f4-2238c5144037",
+      "userPrincipalName": "charles.hahn@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "4edfec1f-1d5f-4cfa-b64d-f3be9299bdc2",
+      "userPrincipalName": "robert.salas@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ddce88ef-cfd0-46e9-ba28-a1fe987d3532",
+      "userPrincipalName": "russell.hunter@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e7d477af-6d0f-46ba-8cec-b2c8138f9792",
+      "userPrincipalName": "linda.maldonado@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3fce1883-2143-4704-89e7-c077b5c6343f",
+      "userPrincipalName": "mary.hughes@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "9ece0c1e-fd51-4a56-8869-0255bd6667a9",
+      "userPrincipalName": "jeremiah.mack@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "84d01a0e-3eb4-4d12-b686-fd53aade2c52",
+      "userPrincipalName": "sherry.woods@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "4e971cb3-38f2-4b6c-8ed3-850425218615",
+      "userPrincipalName": "cathy.rocha@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "aa8247db-652f-4616-b70e-98bdabe7f0b3",
+      "userPrincipalName": "bailey.martin@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "08534fad-672a-442a-b701-9fc4c80ff3cb",
+      "userPrincipalName": "claudia.wilson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "0d105d45-0d12-40d8-9fb2-02b32642f48f",
+      "userPrincipalName": "dennis.taylor@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "0327a41b-2455-4a67-a93e-99e3ef2c3251",
+      "userPrincipalName": "kathleen.gordon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c85b5fd8-51b5-4c8e-8e52-dcc996867ccf",
+      "userPrincipalName": "elizabeth.middleton@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "2de09c1f-ee3c-4fd8-8dea-11f999282cce",
+      "userPrincipalName": "holly.curry@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f7082e45-7fe7-4f08-85ad-432c5f3c2e53",
+      "userPrincipalName": "joseph.perez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "2636fd7c-a82d-4d42-bfeb-ca6bd4776b63",
+      "userPrincipalName": "dana.gordon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6012c5b3-e8ba-4663-9140-4f33b8a28ca6",
+      "userPrincipalName": "matthew.flores@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "21944621-8fa8-440e-b48b-c7c9e273d16e",
+      "userPrincipalName": "matthew.bennett@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "49525276-bbd6-4cb5-babf-0c83eca8f29c",
+      "userPrincipalName": "monica.garcia@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "b1333556-c337-4f78-bc5a-1ee80a781ddd",
+      "userPrincipalName": "henry.arias@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "836dd876-e857-4930-bbea-dc671e91ad62",
+      "userPrincipalName": "patricia.scott@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7831fccd-2416-4a63-9874-af6fe826c05d",
+      "userPrincipalName": "troy.lane@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a1c1910c-fcdd-4b75-8822-ffd81a9d16be",
+      "userPrincipalName": "judith.chaney@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "5525eea0-631d-4985-9209-49412ffa5933",
+      "userPrincipalName": "jason.obrien@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c214674b-a9da-4582-ad39-b95e8cb91cc5",
+      "userPrincipalName": "cody.leon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d1218b7c-5c41-4b85-84fe-98db39b355b5",
+      "userPrincipalName": "daniel.bishop@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "62290b75-eb9f-4caa-8a65-fd9e47c9a7e1",
+      "userPrincipalName": "amber.smith@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "2c615840-675b-4cbc-a905-06eba3685bc6",
+      "userPrincipalName": "michael.bowman@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "913e4ab4-c9ca-4add-a0f2-79a44a3ae568",
+      "userPrincipalName": "gloria.mosley@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "22b225e1-c6ea-46c8-a48d-72cac6886d1f",
+      "userPrincipalName": "catherine.ford@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f7d7284a-fabd-4a84-b787-1a23f01af8e8",
+      "userPrincipalName": "william.gomez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "66d51226-ddb4-450a-b9f1-0c7722aa720a",
+      "userPrincipalName": "alexandra.franklin@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "182378e5-a29f-4ad1-b76b-79ff1508d128",
+      "userPrincipalName": "karla.cunningham@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "094cb495-d2ee-40f5-a9ba-b3636c157446",
+      "userPrincipalName": "amy.crane@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f859ac26-52ad-4b12-922a-8372f0ffe5c8",
+      "userPrincipalName": "lauren.thomas@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d84c8851-a10d-41e1-bf18-ef05a16e0a36",
+      "userPrincipalName": "daniel.bentley@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "0c6ec876-1625-4d2b-99b0-1297cfbc224c",
+      "userPrincipalName": "angela.huber@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "31ca744f-6ead-499c-b882-ab1879f98fd0",
+      "userPrincipalName": "robert.bishop@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "9f5a8458-9fb5-4028-a70c-b6bbe13711dc",
+      "userPrincipalName": "brian.mcgee@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "33091a27-ca82-4ee1-89b0-ca962852262a",
+      "userPrincipalName": "curtis.christensen@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "fb255f6e-c0a0-4c84-abda-6b660c1bd0ec",
+      "userPrincipalName": "jenny.collins@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d0190c4a-a1fa-4feb-b1c0-ffc9efa0ea33",
+      "userPrincipalName": "kevin.vargas@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "4c87c3b0-0fe7-44fb-b5b3-abb7a1bae30a",
+      "userPrincipalName": "jeffrey.scott@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c3ffa949-1e8c-4e04-8782-a057b4d7f456",
+      "userPrincipalName": "laura.hunt@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "be65135c-16f6-40b7-b95d-b7e08dd5dbe4",
+      "userPrincipalName": "mary.payne@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "6d4f5277-1f44-432d-8042-ad95229a47ef",
+      "userPrincipalName": "sandra.nguyen@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "93cb9ceb-abc0-4c31-b804-cd817bcdccee",
+      "userPrincipalName": "robert.hall@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7ce330cc-ca02-4e83-b3e4-b9df40babe2e",
+      "userPrincipalName": "jason.washington@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "e770772b-0ed7-4df9-ab74-79756c32f478",
+      "userPrincipalName": "nicole.kelly@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "07f44462-1bbd-4244-9c39-573b28c480b3",
+      "userPrincipalName": "nicole.oliver@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "410a0150-cbc0-479d-91a7-497a541cba3f",
+      "userPrincipalName": "leah.wallace@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "cd559c6c-c547-4da7-9266-4f3bfe1177b4",
+      "userPrincipalName": "savannah.smith@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "aade9a68-b2f9-4ded-8288-ffb459614771",
+      "userPrincipalName": "jennifer.calderon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c7ed6e0a-3ff0-4d7b-8c1b-2da3dbb4604b",
+      "userPrincipalName": "brian.carr@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1896202f-2243-46bc-b38d-bb7cbb840c37",
+      "userPrincipalName": "jose.carrillo@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1f46e2d1-458e-43b3-a37d-3def52a83030",
+      "userPrincipalName": "misty.hendricks@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a155b09f-526c-41b7-8f41-25ee028fd8e3",
+      "userPrincipalName": "debbie.soto@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7ad39dfb-a150-43bc-859f-d31f4175b4f3",
+      "userPrincipalName": "amanda.richardson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "bc4b755c-1646-4f3a-818c-0682bc68cf5c",
+      "userPrincipalName": "mary.gill@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3df0f779-34ca-4c69-a410-69a0f4c0c880",
+      "userPrincipalName": "christopher.hogan@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7dee98da-d670-4aaf-993d-966dce861392",
+      "userPrincipalName": "alyssa.anderson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ace22cff-f9e6-429a-a7fe-429f7bf08890",
+      "userPrincipalName": "monique.steele@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "121a224a-8333-4516-9da7-f94d133f3e1f",
+      "userPrincipalName": "grace.solomon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "cd5f3c36-2301-4517-a94c-89eac5845978",
+      "userPrincipalName": "timothy.hoffman@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e5c7bba3-2158-4192-84fb-a4187ce69ce1",
+      "userPrincipalName": "amy.fletcher@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e253a7f1-9a6e-45a5-8471-da32f4608d1f",
+      "userPrincipalName": "jessica.thompson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3441e463-f430-4234-964b-46a99c8e883a",
+      "userPrincipalName": "scott.fleming@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f1b973c0-6976-40b0-876b-a247b863ec3e",
+      "userPrincipalName": "carolyn.hodge@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "89a2dc5f-8f3e-4769-af94-2ef70a861430",
+      "userPrincipalName": "nicole.scott@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d5bd5a27-f027-4b45-92ed-2b1e83473911",
+      "userPrincipalName": "carlos.davis@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a27ccabd-431b-4a21-acb1-9a80f14c296a",
+      "userPrincipalName": "sean.wolfe@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "fee5b23c-db64-48b4-8fb1-6c31df1b0466",
+      "userPrincipalName": "charles.johnston@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d1f1c1dc-e328-4c85-a798-1d71a284dcb4",
+      "userPrincipalName": "yvette.drake@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e240958e-6401-48a4-aeed-3d84f920873c",
+      "userPrincipalName": "brandon.hart@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f879633a-b4e3-4c24-978f-e4e8df327227",
+      "userPrincipalName": "ellen.zimmerman@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "38199446-8a1b-437e-b67f-2eb633fdfe4f",
+      "userPrincipalName": "shawn.taylor@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1bdac023-cb57-4ed4-997a-248ea31fdf48",
+      "userPrincipalName": "christine.williamson@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "ea41af68-d9a7-4795-9b77-67e88b1f6632",
+      "userPrincipalName": "thomas.vargas@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "d254000c-7d2e-43bd-84a3-9ce9c79a5a13",
+      "userPrincipalName": "brendan.sanchez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "34ed3ce7-cbb3-46e0-99d1-93ac765b4806",
+      "userPrincipalName": "cheryl.burton@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ab474e00-07cb-46f5-9692-c19dbf1331cb",
+      "userPrincipalName": "vincent.rivera@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "21ec8fac-159c-4d61-a0a2-577ccc725430",
+      "userPrincipalName": "debbie.jones@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7d5d27e8-b83a-42f5-bc7b-1f1ac05d1be0",
+      "userPrincipalName": "troy.williams@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "5b7f5977-cd38-4494-8462-a5e3917d58d9",
+      "userPrincipalName": "anthony.saunders@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "09af2458-42ec-4c03-8fcf-6960f98287f6",
+      "userPrincipalName": "heidi.warner@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "3d3b9cd5-6ff1-45cf-90d8-084cc510034f",
+      "userPrincipalName": "dillon.harrison@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "41c80c56-256b-4403-a0b9-308066a5dd19",
+      "userPrincipalName": "william.bernard@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6015e0b0-8b62-4558-b3c1-2c26c6bcb5a0",
+      "userPrincipalName": "chad.wilson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c163627b-b59b-423b-891e-55a35b5ce29d",
+      "userPrincipalName": "luis.foster@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "fb0ed92f-70a7-4c77-b1ee-e262516e6c66",
+      "userPrincipalName": "jessica.reyes@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "9762042b-ee21-4599-b6a0-b4a1d4048a07",
+      "userPrincipalName": "joshua.rodriguez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3675c015-fe41-462d-b5cb-5b5f09ec6a06",
+      "userPrincipalName": "susan.sanford@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e76c32f2-4d6f-42db-8c1b-3c9007c5b03b",
+      "userPrincipalName": "deanna.greer@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "6bbfa65a-1c5a-4c17-ba27-b3728b16ffe0",
+      "userPrincipalName": "emma.mccormick@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "8df8bf3b-2549-42c7-841f-54e020e7de06",
+      "userPrincipalName": "emily.jimenez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c92569f4-6afb-4a63-a007-3fe30217dc14",
+      "userPrincipalName": "anthony.king@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "234ca638-f0b5-4bb5-a2e4-c3340ec1046b",
+      "userPrincipalName": "courtney.harper@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "887f9ea6-259a-4ad8-99c4-f6af9584f0b2",
+      "userPrincipalName": "gregory.dixon@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c828ddd3-32ef-4cdf-ae8a-099562e20232",
+      "userPrincipalName": "brenda.dean@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "dd28a0ce-498f-4954-a644-d8bb67aad262",
+      "userPrincipalName": "christine.gutierrez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "977ab2b3-aaa9-4dc2-be08-af6b035c8df0",
+      "userPrincipalName": "felicia.jefferson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "4f37364c-7bc1-49d7-9743-ec2807b90b98",
+      "userPrincipalName": "ronald.walker@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "78b10280-6444-4d52-a0a0-e4428fa01ce8",
+      "userPrincipalName": "jon.duncan@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "0402a49f-be1b-427f-a4ee-5438c59e201a",
+      "userPrincipalName": "leslie.gardner@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "69d7cb3f-f78b-43d3-b70e-020282179bb1",
+      "userPrincipalName": "jennifer.bowers@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "9f1f0757-850e-4165-9fe4-58eb1115c910",
+      "userPrincipalName": "victor.holland@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "64c2f49a-130a-4600-adea-3a850b2b8d25",
+      "userPrincipalName": "jerry.holmes@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "fdd11c22-cfb8-4120-b783-6dc093a32732",
+      "userPrincipalName": "chad.walton@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "48220a23-f2b7-4dda-9047-02a51d2c2a30",
+      "userPrincipalName": "carlos.stevenson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3614fa82-e2e7-4dad-9934-f41aac3fa5ce",
+      "userPrincipalName": "louis.hernandez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1ed80b33-c068-4aa9-9cfc-b3314de85a5f",
+      "userPrincipalName": "linda.thomas@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "f5c04c21-a3e3-457c-85cc-6260a02a6366",
+      "userPrincipalName": "michael.ramirez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e0263fb0-2ee1-49a3-8026-1244270a4327",
+      "userPrincipalName": "ashley.green@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "09890c27-d9f4-403a-8d73-15247180339e",
+      "userPrincipalName": "karen.garrett@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c46e7d70-711c-44f2-9a06-d258b16d7a97",
+      "userPrincipalName": "angelica.lee@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "12250e31-face-42bd-9c5c-c989888cdfa7",
+      "userPrincipalName": "ryan.harding@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "fbc83cb3-818d-485a-a7dd-1e35f714f869",
+      "userPrincipalName": "jill.lawrence@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "75cab9c5-a603-412d-9885-4cc148daaad2",
+      "userPrincipalName": "kayla.brewer@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3aa7ac78-423c-4c8e-86f2-a0264626b08f",
+      "userPrincipalName": "tonya.figueroa@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "bb951488-81b5-400f-92cd-ccc0a9e53486",
+      "userPrincipalName": "justin.rodriguez@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "7a2026ae-6c09-4224-b4ad-0f174bac1c70",
+      "userPrincipalName": "yvette.barnes@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "3ed1d474-f35c-42c7-a632-965a23427103",
+      "userPrincipalName": "joanna.hicks@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "741ec774-0f27-4b5b-993e-2edd73750a0f",
+      "userPrincipalName": "angela.nelson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "c46e8ec7-4698-4738-b34f-0977de7c7ff0",
+      "userPrincipalName": "michele.little@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "1f422db0-b513-4569-bada-5fe8f0a9951d",
+      "userPrincipalName": "scott.farley@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "63c35183-cea4-43c1-b424-c99038a22b4b",
+      "userPrincipalName": "scott.mcconnell@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "a51172da-6e6d-4926-b824-332e7051ccba",
+      "userPrincipalName": "yolanda.webster@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e333b0d1-280a-4e2a-9a3c-cd1338cfb37c",
+      "userPrincipalName": "carrie.bowman@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "e0017460-ca88-414c-91e2-1d89e579265a",
+      "userPrincipalName": "sarah.goodman@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "bc9dc04a-3157-4f47-8d1b-eac5881d4389",
+      "userPrincipalName": "jeremiah.mcgee@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "b25b3016-c226-4d6a-ad36-17dab226007f",
+      "userPrincipalName": "corey.robinson@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "5d53a64e-574e-4f7a-84ef-7a389c207dd7",
+      "userPrincipalName": "gregory.vega@larkspur-freight.example",
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isMfaRegistered": true
+    },
+    {
+      "id": "295c793b-3c34-4610-b435-da8f29cb4bf8",
+      "userPrincipalName": "svc-erp-integration@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "569752ff-7fec-4141-adc1-28e318c96f3a",
+      "userPrincipalName": "svc-backup@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "b841d2f0-d3a5-4a38-bf3f-74c608a1bbfe",
+      "userPrincipalName": "svc-hr-sync@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "308f3707-30c7-4e5c-b358-f5ab92e0db29",
+      "userPrincipalName": "test.admin@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "b6489aff-4d62-4f9c-b9ba-01751865ffc0",
+      "userPrincipalName": "svc-legacy-ftp@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    },
+    {
+      "id": "65810dcf-5d42-4e6f-96f7-feb4de1cba6f",
+      "userPrincipalName": "j.walsh.consultant@larkspur-freight.example",
+      "methodsRegistered": [],
+      "isMfaRegistered": false
+    }
+  ]
+}

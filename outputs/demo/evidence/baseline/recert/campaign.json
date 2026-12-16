@@ -1,0 +1,1392 @@
+{
+  "campaign": {
+    "campaign_id": "UAR-2026Q3",
+    "extract_at": "2026-07-03T23:00:00Z",
+    "launched_at": "2026-07-06T23:00:00Z",
+    "due_at": "2026-07-20T23:00:00Z",
+    "scope": "Keycloak ERP realm roles; Entra ID privileged groups",
+    "performed_by": "IT Operations"
+  },
+  "items": [
+    {
+      "system": "keycloak",
+      "account": "alexander.murphy",
+      "employee_id": "E10025",
+      "entitlement": "po_approve",
+      "reviewer_employee_id": "E10024",
+      "item_id": "UAR-Q-0001",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "alexander.murphy",
+      "employee_id": "E10025",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10024",
+      "item_id": "UAR-Q-0002",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "alexander.williams",
+      "employee_id": "E10040",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10006",
+      "item_id": "UAR-Q-0003",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "alexander.williams",
+      "employee_id": "E10040",
+      "entitlement": "payroll_maintain",
+      "reviewer_employee_id": "E10006",
+      "item_id": "UAR-Q-0004",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "alexander.williams",
+      "employee_id": "E10040",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10006",
+      "item_id": "UAR-Q-0005",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.baker",
+      "employee_id": "E10024",
+      "entitlement": "po_approve",
+      "reviewer_employee_id": "E10002",
+      "item_id": "UAR-Q-0006",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.baker",
+      "employee_id": "E10024",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10002",
+      "item_id": "UAR-Q-0007",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.jones",
+      "employee_id": "E10010",
+      "entitlement": "gl_journal_approve",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0008",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.jones",
+      "employee_id": "E10010",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0009",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.jones",
+      "employee_id": "E10010",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0010",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.martin",
+      "employee_id": "E10018",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0011",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.martin",
+      "employee_id": "E10018",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0012",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.richardson",
+      "employee_id": "E10140",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10122",
+      "item_id": "UAR-Q-0013",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "amanda.richardson",
+      "employee_id": "E10140",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10122",
+      "item_id": "UAR-Q-0014",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "angela.huber",
+      "employee_id": "E10119",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10003",
+      "item_id": "UAR-Q-0015",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "angela.rice",
+      "employee_id": "E10020",
+      "entitlement": "erp_user_admin",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0016",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "angela.rice",
+      "employee_id": "E10020",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0017",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "angela.rice",
+      "employee_id": "E10020",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0018",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "anthony.saunders",
+      "employee_id": "E10166",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10124",
+      "item_id": "UAR-Q-0019",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "anthony.williams",
+      "employee_id": "E10008",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0020",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "anthony.williams",
+      "employee_id": "E10008",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0021",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "austin.foster",
+      "employee_id": "E10022",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0022",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "bernard.jackson",
+      "employee_id": "E10035",
+      "entitlement": "payroll_approve",
+      "reviewer_employee_id": "E10034",
+      "item_id": "UAR-Q-0023",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "bernard.jackson",
+      "employee_id": "E10035",
+      "entitlement": "payroll_maintain",
+      "reviewer_employee_id": "E10034",
+      "item_id": "UAR-Q-0024",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "bernard.jackson",
+      "employee_id": "E10035",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10034",
+      "item_id": "UAR-Q-0025",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "brandon.hart",
+      "employee_id": "E10156",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10120",
+      "item_id": "UAR-Q-0026",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "brendan.sanchez",
+      "employee_id": "E10161",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10125",
+      "item_id": "UAR-Q-0027",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "brian.carr",
+      "employee_id": "E10136",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10124",
+      "item_id": "UAR-Q-0028",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "brian.mcgee",
+      "employee_id": "E10121",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0029",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "brian.mcgee",
+      "employee_id": "E10121",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0030",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "caleb.aguirre",
+      "employee_id": "E10050",
+      "entitlement": "erp_user_admin",
+      "reviewer_employee_id": "E10084",
+      "item_id": "UAR-Q-0031",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "carl.cox",
+      "employee_id": "E10028",
+      "entitlement": "po_create",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0032",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "carl.cox",
+      "employee_id": "E10028",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0033",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "carolyn.hodge",
+      "employee_id": "E10150",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10120",
+      "item_id": "UAR-Q-0034",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "carolyn.hodge",
+      "employee_id": "E10150",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10120",
+      "item_id": "UAR-Q-0035",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "chad.wilson",
+      "employee_id": "E10170",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10122",
+      "item_id": "UAR-Q-0036",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "chad.wilson",
+      "employee_id": "E10170",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10122",
+      "item_id": "UAR-Q-0037",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "christina.king",
+      "employee_id": "E10029",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0038",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "christina.king",
+      "employee_id": "E10029",
+      "entitlement": "vendor_maintain",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0039",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "curtis.christensen",
+      "employee_id": "E10122",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0040",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "curtis.christensen",
+      "employee_id": "E10122",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0041",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "deanna.greer",
+      "employee_id": "E10175",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10121",
+      "item_id": "UAR-Q-0042",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "deanna.greer",
+      "employee_id": "E10175",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10121",
+      "item_id": "UAR-Q-0043",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "dustin.white",
+      "employee_id": "E10021",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0044",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "elizabeth.hughes",
+      "employee_id": "E10042",
+      "entitlement": "erp_config_admin",
+      "reviewer_employee_id": "E10004",
+      "item_id": "UAR-Q-0045",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "emma.mccormick",
+      "employee_id": "E10176",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10122",
+      "item_id": "UAR-Q-0046",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "grace.solomon",
+      "employee_id": "E10145",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10121",
+      "item_id": "UAR-Q-0047",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "grace.solomon",
+      "employee_id": "E10145",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10121",
+      "item_id": "UAR-Q-0048",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "heather.johnson",
+      "employee_id": "E10037",
+      "entitlement": "payroll_maintain",
+      "reviewer_employee_id": "E10035",
+      "item_id": "UAR-Q-0049",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "james.mejia",
+      "employee_id": "E10017",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0050",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "jason.washington",
+      "employee_id": "E10130",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10124",
+      "item_id": "UAR-Q-0051",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jason.washington",
+      "employee_id": "E10130",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10124",
+      "item_id": "UAR-Q-0052",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jeffrey.parker",
+      "employee_id": "E10002",
+      "entitlement": "ap_payment_approve",
+      "reviewer_employee_id": "E10001",
+      "item_id": "UAR-Q-0053",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jeffrey.parker",
+      "employee_id": "E10002",
+      "entitlement": "gl_journal_approve",
+      "reviewer_employee_id": "E10001",
+      "item_id": "UAR-Q-0054",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jeffrey.parker",
+      "employee_id": "E10002",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10001",
+      "item_id": "UAR-Q-0055",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jeffrey.scott",
+      "employee_id": "E10125",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0056",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jeffrey.scott",
+      "employee_id": "E10125",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0057",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jennifer.calderon",
+      "employee_id": "E10135",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10123",
+      "item_id": "UAR-Q-0058",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jennifer.calderon",
+      "employee_id": "E10135",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10123",
+      "item_id": "UAR-Q-0059",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jenny.collins",
+      "employee_id": "E10123",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0060",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jenny.collins",
+      "employee_id": "E10123",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0061",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jessica.cooper",
+      "employee_id": "E10026",
+      "entitlement": "po_create",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0062",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "jessica.cooper",
+      "employee_id": "E10026",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0063",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "john.smith",
+      "employee_id": "E10014",
+      "entitlement": "ap_invoice_enter",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0064",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "john.smith",
+      "employee_id": "E10014",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0065",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "joseph.bailey",
+      "employee_id": "E10019",
+      "entitlement": "ap_invoice_enter",
+      "reviewer_employee_id": "E10084",
+      "item_id": "UAR-Q-0066",
+      "decision": "Revoke",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "joseph.dodson",
+      "employee_id": "E10027",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0067",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "joseph.dodson",
+      "employee_id": "E10027",
+      "entitlement": "vendor_maintain",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0068",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "joshua.spence",
+      "employee_id": "E10015",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0069",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "joshua.spence",
+      "employee_id": "E10015",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0070",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "julie.petersen",
+      "employee_id": "E10045",
+      "entitlement": "erp_user_admin",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0071",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "kenneth.norris",
+      "employee_id": "E10033",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0072",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "kenneth.norris",
+      "employee_id": "E10033",
+      "entitlement": "vendor_maintain",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0073",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "kevin.vargas",
+      "employee_id": "E10124",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0074",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "kevin.vargas",
+      "employee_id": "E10124",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0075",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "laura.hunt",
+      "employee_id": "E10126",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10120",
+      "item_id": "UAR-Q-0076",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "luis.foster",
+      "employee_id": "E10171",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10123",
+      "item_id": "UAR-Q-0077",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "luis.walters",
+      "employee_id": "E10031",
+      "entitlement": "ap_payment_approve",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0078",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "luis.walters",
+      "employee_id": "E10031",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0079",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "luis.walters",
+      "employee_id": "E10031",
+      "entitlement": "vendor_maintain",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0080",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "mary.gill",
+      "employee_id": "E10141",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10123",
+      "item_id": "UAR-Q-0081",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "mary.reed",
+      "employee_id": "E10048",
+      "entitlement": "erp_config_admin",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0082",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "mary.reed",
+      "employee_id": "E10048",
+      "entitlement": "erp_user_admin",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0083",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "mary.roth",
+      "employee_id": "E10030",
+      "entitlement": "po_approve",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0084",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "mary.roth",
+      "employee_id": "E10030",
+      "entitlement": "po_create",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0085",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "mary.roth",
+      "employee_id": "E10030",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10025",
+      "item_id": "UAR-Q-0086",
+      "decision": "Keep",
+      "decided_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "megan.patton",
+      "employee_id": "E10012",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0087",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "michelle.thompson",
+      "employee_id": "E10009",
+      "entitlement": "ap_invoice_enter",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0088",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "michelle.thompson",
+      "employee_id": "E10009",
+      "entitlement": "ap_payment_approve",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0089",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "michelle.thompson",
+      "employee_id": "E10009",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0090",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "miranda.silva",
+      "employee_id": "E10007",
+      "entitlement": "gl_journal_approve",
+      "reviewer_employee_id": "E10006",
+      "item_id": "UAR-Q-0091",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "miranda.silva",
+      "employee_id": "E10007",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10006",
+      "item_id": "UAR-Q-0092",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "natasha.davis",
+      "employee_id": "E10034",
+      "entitlement": "payroll_approve",
+      "reviewer_employee_id": "E10001",
+      "item_id": "UAR-Q-0093",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "natasha.davis",
+      "employee_id": "E10034",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10001",
+      "item_id": "UAR-Q-0094",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "nicholas.morris",
+      "employee_id": "E10011",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0095",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "nicole.kelly",
+      "employee_id": "E10131",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10125",
+      "item_id": "UAR-Q-0096",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "nicole.scott",
+      "employee_id": "E10151",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10121",
+      "item_id": "UAR-Q-0097",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "randy.salinas",
+      "employee_id": "E10053",
+      "entitlement": "erp_config_admin",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0098",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "randy.salinas",
+      "employee_id": "E10053",
+      "entitlement": "erp_user_admin",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0099",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "robert.bishop",
+      "employee_id": "E10120",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0100",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "robert.bishop",
+      "employee_id": "E10120",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0101",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "savannah.merritt",
+      "employee_id": "E10013",
+      "entitlement": "gl_journal_post",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0102",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "savannah.merritt",
+      "employee_id": "E10013",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0103",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "sherry.arnold",
+      "employee_id": "E10032",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0104",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "sherry.arnold",
+      "employee_id": "E10032",
+      "entitlement": "po_create",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0105",
+      "decision": "Revoke",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "sherry.arnold",
+      "employee_id": "E10032",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0106",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "steven.mccoy",
+      "employee_id": "E10001",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10002",
+      "item_id": "UAR-Q-0107",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "thomas.vargas",
+      "employee_id": "E10160",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10124",
+      "item_id": "UAR-Q-0108",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "thomas.vargas",
+      "employee_id": "E10160",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10124",
+      "item_id": "UAR-Q-0109",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "timothy.hoffman",
+      "employee_id": "E10146",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10122",
+      "item_id": "UAR-Q-0110",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "trevor.brewer",
+      "employee_id": "E10023",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10024",
+      "item_id": "UAR-Q-0111",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "trevor.brewer",
+      "employee_id": "E10023",
+      "entitlement": "vendor_maintain",
+      "reviewer_employee_id": "E10024",
+      "item_id": "UAR-Q-0112",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "troy.williams",
+      "employee_id": "E10165",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10123",
+      "item_id": "UAR-Q-0113",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "troy.williams",
+      "employee_id": "E10165",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10123",
+      "item_id": "UAR-Q-0114",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "wayne.shepard",
+      "employee_id": "E10003",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10001",
+      "item_id": "UAR-Q-0115",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "william.gardner",
+      "employee_id": "E10016",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10007",
+      "item_id": "UAR-Q-0116",
+      "decision": "Pending",
+      "decided_at": null
+    },
+    {
+      "system": "keycloak",
+      "account": "yvette.drake",
+      "employee_id": "E10155",
+      "entitlement": "goods_receipt",
+      "reviewer_employee_id": "E10125",
+      "item_id": "UAR-Q-0117",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "yvette.drake",
+      "employee_id": "E10155",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10125",
+      "item_id": "UAR-Q-0118",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "yvonne.owens",
+      "employee_id": "E10006",
+      "entitlement": "ap_payment_approve",
+      "reviewer_employee_id": "E10002",
+      "item_id": "UAR-Q-0119",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "yvonne.owens",
+      "employee_id": "E10006",
+      "entitlement": "gl_journal_approve",
+      "reviewer_employee_id": "E10002",
+      "item_id": "UAR-Q-0120",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "yvonne.owens",
+      "employee_id": "E10006",
+      "entitlement": "readonly",
+      "reviewer_employee_id": "E10002",
+      "item_id": "UAR-Q-0121",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "elizabeth.hughes@larkspur-freight.example",
+      "employee_id": "E10042",
+      "entitlement": "GRP-PRIV-GlobalAdmins",
+      "reviewer_employee_id": "E10004",
+      "item_id": "UAR-Q-0122",
+      "decision": "Keep",
+      "decided_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "nicholas.jenkins@larkspur-freight.example",
+      "employee_id": "E10043",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "reviewer_employee_id": "E10042",
+      "item_id": "UAR-Q-0123",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "melanie.rogers@larkspur-freight.example",
+      "employee_id": "E10044",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0124",
+      "decision": "Keep",
+      "decided_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "andrew.wilson@larkspur-freight.example",
+      "employee_id": "E10049",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0125",
+      "decision": "Keep",
+      "decided_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "ivan.chavez@larkspur-freight.example",
+      "employee_id": "E10073",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "reviewer_employee_id": "E10055",
+      "item_id": "UAR-Q-0126",
+      "decision": "Keep",
+      "decided_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "julie.petersen@larkspur-freight.example",
+      "employee_id": "E10045",
+      "entitlement": "GRP-PRIV-UserAdmins",
+      "reviewer_employee_id": "E10043",
+      "item_id": "UAR-Q-0127",
+      "decision": "Keep",
+      "decided_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "system": "entra",
+      "account": "caleb.aguirre@larkspur-freight.example",
+      "employee_id": "E10050",
+      "entitlement": "GRP-PRIV-UserAdmins",
+      "reviewer_employee_id": "E10084",
+      "item_id": "UAR-Q-0128",
+      "decision": "Keep",
+      "decided_at": "2026-07-14T21:00:00Z"
+    },
+    {
+      "system": "keycloak",
+      "account": "robert.bishop",
+      "employee_id": "E10120",
+      "entitlement": "po_approve",
+      "reviewer_employee_id": "E10119",
+      "item_id": "UAR-Q-0129",
+      "decision": "Revoke",
+      "decided_at": "2026-07-16T21:00:00Z"
+    }
+  ],
+  "signoffs": [
+    {
+      "reviewer_employee_id": "E10001",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10002",
+      "signed_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10003",
+      "signed_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10004",
+      "signed_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10006",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10024",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10025",
+      "signed_at": "2026-07-29T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10034",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10035",
+      "signed_at": "2026-07-15T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10042",
+      "signed_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10043",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10055",
+      "signed_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10084",
+      "signed_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10119",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10120",
+      "signed_at": "2026-07-16T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10121",
+      "signed_at": "2026-07-18T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10122",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10123",
+      "signed_at": "2026-07-17T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10124",
+      "signed_at": "2026-07-19T21:00:00Z"
+    },
+    {
+      "reviewer_employee_id": "E10125",
+      "signed_at": "2026-07-18T21:00:00Z"
+    }
+  ],
+  "revocations": [
+    {
+      "item_id": "UAR-Q-0129",
+      "account": "robert.bishop",
+      "entitlement": "po_approve",
+      "removed_at": "2026-07-18T21:00:00Z"
+    }
+  ]
+}

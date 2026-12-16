@@ -1,0 +1,1172 @@
+{
+  "E10024": [
+    {
+      "item_id": "UAR-0001",
+      "user": "Alexander Murphy",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "alexander.murphy",
+      "entitlement": "po_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0002",
+      "user": "Alexander Murphy",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "alexander.murphy",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0100",
+      "user": "Trevor Brewer",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "trevor.brewer",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0101",
+      "user": "Trevor Brewer",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "trevor.brewer",
+      "entitlement": "vendor_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    }
+  ],
+  "E10006": [
+    {
+      "item_id": "UAR-0003",
+      "user": "Alexander Williams",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "alexander.williams",
+      "entitlement": "gl_journal_post",
+      "decision": "Keep",
+      "decided_at": "2026-10-24T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0004",
+      "user": "Alexander Williams",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "alexander.williams",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-24T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0079",
+      "user": "Miranda Silva",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "miranda.silva",
+      "entitlement": "gl_journal_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-24T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0080",
+      "user": "Miranda Silva",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "miranda.silva",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-24T09:00:00Z"
+    }
+  ],
+  "E10002": [
+    {
+      "item_id": "UAR-0005",
+      "user": "Amanda Baker",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "amanda.baker",
+      "entitlement": "po_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0006",
+      "user": "Amanda Baker",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "amanda.baker",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0094",
+      "user": "Steven Mccoy",
+      "department": "Executive",
+      "system": "keycloak",
+      "account": "steven.mccoy",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0105",
+      "user": "Yvonne Owens",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "yvonne.owens",
+      "entitlement": "ap_payment_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0106",
+      "user": "Yvonne Owens",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "yvonne.owens",
+      "entitlement": "gl_journal_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0107",
+      "user": "Yvonne Owens",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "yvonne.owens",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    }
+  ],
+  "E10007": [
+    {
+      "item_id": "UAR-0007",
+      "user": "Amanda Jones",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "amanda.jones",
+      "entitlement": "gl_journal_post",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0008",
+      "user": "Amanda Jones",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "amanda.jones",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0012",
+      "user": "Angela Rice",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "angela.rice",
+      "entitlement": "gl_journal_post",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0013",
+      "user": "Angela Rice",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "angela.rice",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0015",
+      "user": "Anthony Williams",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "anthony.williams",
+      "entitlement": "gl_journal_post",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0016",
+      "user": "Anthony Williams",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "anthony.williams",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0017",
+      "user": "Austin Foster",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "austin.foster",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0036",
+      "user": "Dustin White",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "dustin.white",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0042",
+      "user": "James Mejia",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "james.mejia",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0056",
+      "user": "John Smith",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "john.smith",
+      "entitlement": "ap_invoice_enter",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0057",
+      "user": "John Smith",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "john.smith",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0060",
+      "user": "Joshua Spence",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "joshua.spence",
+      "entitlement": "gl_journal_post",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0061",
+      "user": "Joshua Spence",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "joshua.spence",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0076",
+      "user": "Megan Patton",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "megan.patton",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0077",
+      "user": "Michelle Thompson",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "michelle.thompson",
+      "entitlement": "ap_invoice_enter",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0078",
+      "user": "Michelle Thompson",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "michelle.thompson",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0083",
+      "user": "Nicholas Morris",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "nicholas.morris",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0090",
+      "user": "Savannah Merritt",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "savannah.merritt",
+      "entitlement": "gl_journal_post",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0091",
+      "user": "Savannah Merritt",
+      "department": "Finance & Accounting",
+      "system": "keycloak",
+      "account": "savannah.merritt",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    }
+  ],
+  "E10122": [
+    {
+      "item_id": "UAR-0009",
+      "user": "Amanda Richardson",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "amanda.richardson",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0010",
+      "user": "Amanda Richardson",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "amanda.richardson",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0030",
+      "user": "Chad Wilson",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "chad.wilson",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0031",
+      "user": "Chad Wilson",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "chad.wilson",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0038",
+      "user": "Emma Mccormick",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "emma.mccormick",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0099",
+      "user": "Timothy Hoffman",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "timothy.hoffman",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    }
+  ],
+  "E10003": [
+    {
+      "item_id": "UAR-0011",
+      "user": "Angela Huber",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "angela.huber",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    }
+  ],
+  "E10124": [
+    {
+      "item_id": "UAR-0014",
+      "user": "Anthony Saunders",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "anthony.saunders",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0023",
+      "user": "Brian Carr",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "brian.carr",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0043",
+      "user": "Jason Washington",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jason.washington",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0044",
+      "user": "Jason Washington",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jason.washington",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0097",
+      "user": "Thomas Vargas",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "thomas.vargas",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0098",
+      "user": "Thomas Vargas",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "thomas.vargas",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    }
+  ],
+  "E10034": [
+    {
+      "item_id": "UAR-0018",
+      "user": "Bernard Jackson",
+      "department": "HR & Payroll",
+      "system": "keycloak",
+      "account": "bernard.jackson",
+      "entitlement": "payroll_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0019",
+      "user": "Bernard Jackson",
+      "department": "HR & Payroll",
+      "system": "keycloak",
+      "account": "bernard.jackson",
+      "entitlement": "payroll_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0020",
+      "user": "Bernard Jackson",
+      "department": "HR & Payroll",
+      "system": "keycloak",
+      "account": "bernard.jackson",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    }
+  ],
+  "E10120": [
+    {
+      "item_id": "UAR-0021",
+      "user": "Brandon Hart",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "brandon.hart",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0028",
+      "user": "Carolyn Hodge",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "carolyn.hodge",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0029",
+      "user": "Carolyn Hodge",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "carolyn.hodge",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0067",
+      "user": "Laura Hunt",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "laura.hunt",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    }
+  ],
+  "E10125": [
+    {
+      "item_id": "UAR-0022",
+      "user": "Brendan Sanchez",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "brendan.sanchez",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-23T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0084",
+      "user": "Nicole Kelly",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "nicole.kelly",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-23T09:00:00Z"
+    }
+  ],
+  "E10119": [
+    {
+      "item_id": "UAR-0024",
+      "user": "Brian Mcgee",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "brian.mcgee",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0025",
+      "user": "Brian Mcgee",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "brian.mcgee",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0048",
+      "user": "Jeffrey Scott",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jeffrey.scott",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0049",
+      "user": "Jeffrey Scott",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jeffrey.scott",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0052",
+      "user": "Jenny Collins",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jenny.collins",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0053",
+      "user": "Jenny Collins",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jenny.collins",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0065",
+      "user": "Kevin Vargas",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "kevin.vargas",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0066",
+      "user": "Kevin Vargas",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "kevin.vargas",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0088",
+      "user": "Robert Bishop",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "robert.bishop",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0089",
+      "user": "Robert Bishop",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "robert.bishop",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0092",
+      "user": "Sherry Arnold",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "sherry.arnold",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0093",
+      "user": "Sherry Arnold",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "sherry.arnold",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-25T09:00:00Z"
+    }
+  ],
+  "E10025": [
+    {
+      "item_id": "UAR-0026",
+      "user": "Carl Cox",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "carl.cox",
+      "entitlement": "po_create",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0027",
+      "user": "Carl Cox",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "carl.cox",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0032",
+      "user": "Christina King",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "christina.king",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0033",
+      "user": "Christina King",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "christina.king",
+      "entitlement": "vendor_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0054",
+      "user": "Jessica Cooper",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "jessica.cooper",
+      "entitlement": "po_create",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0055",
+      "user": "Jessica Cooper",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "jessica.cooper",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0058",
+      "user": "Joseph Dodson",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "joseph.dodson",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0059",
+      "user": "Joseph Dodson",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "joseph.dodson",
+      "entitlement": "vendor_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0063",
+      "user": "Kenneth Norris",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "kenneth.norris",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0064",
+      "user": "Kenneth Norris",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "kenneth.norris",
+      "entitlement": "vendor_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0069",
+      "user": "Luis Walters",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "luis.walters",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0070",
+      "user": "Luis Walters",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "luis.walters",
+      "entitlement": "vendor_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0074",
+      "user": "Mary Roth",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "mary.roth",
+      "entitlement": "po_create",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0075",
+      "user": "Mary Roth",
+      "department": "Procurement",
+      "system": "keycloak",
+      "account": "mary.roth",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    }
+  ],
+  "E10121": [
+    {
+      "item_id": "UAR-0034",
+      "user": "Deanna Greer",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "deanna.greer",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0035",
+      "user": "Deanna Greer",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "deanna.greer",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0039",
+      "user": "Grace Solomon",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "grace.solomon",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0040",
+      "user": "Grace Solomon",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "grace.solomon",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0085",
+      "user": "Nicole Scott",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "nicole.scott",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    }
+  ],
+  "E10004": [
+    {
+      "item_id": "UAR-0037",
+      "user": "Elizabeth Hughes",
+      "department": "IT Operations",
+      "system": "keycloak",
+      "account": "elizabeth.hughes",
+      "entitlement": "erp_config_admin",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0108",
+      "user": "Elizabeth Hughes",
+      "department": "IT Operations",
+      "system": "entra",
+      "account": "elizabeth.hughes@larkspur-freight.example",
+      "entitlement": "GRP-PRIV-GlobalAdmins",
+      "decision": "Keep",
+      "decided_at": "2026-10-22T09:00:00Z"
+    }
+  ],
+  "E10035": [
+    {
+      "item_id": "UAR-0041",
+      "user": "Heather Johnson",
+      "department": "HR & Payroll",
+      "system": "keycloak",
+      "account": "heather.johnson",
+      "entitlement": "payroll_maintain",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    }
+  ],
+  "E10001": [
+    {
+      "item_id": "UAR-0045",
+      "user": "Jeffrey Parker",
+      "department": "Executive",
+      "system": "keycloak",
+      "account": "jeffrey.parker",
+      "entitlement": "ap_payment_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0046",
+      "user": "Jeffrey Parker",
+      "department": "Executive",
+      "system": "keycloak",
+      "account": "jeffrey.parker",
+      "entitlement": "gl_journal_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0047",
+      "user": "Jeffrey Parker",
+      "department": "Executive",
+      "system": "keycloak",
+      "account": "jeffrey.parker",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0081",
+      "user": "Natasha Davis",
+      "department": "HR & Payroll",
+      "system": "keycloak",
+      "account": "natasha.davis",
+      "entitlement": "payroll_approve",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0082",
+      "user": "Natasha Davis",
+      "department": "HR & Payroll",
+      "system": "keycloak",
+      "account": "natasha.davis",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0104",
+      "user": "Wayne Shepard",
+      "department": "Executive",
+      "system": "keycloak",
+      "account": "wayne.shepard",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-19T09:00:00Z"
+    }
+  ],
+  "E10123": [
+    {
+      "item_id": "UAR-0050",
+      "user": "Jennifer Calderon",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jennifer.calderon",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0051",
+      "user": "Jennifer Calderon",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "jennifer.calderon",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0068",
+      "user": "Luis Foster",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "luis.foster",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0071",
+      "user": "Mary Gill",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "mary.gill",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0102",
+      "user": "Troy Williams",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "troy.williams",
+      "entitlement": "goods_receipt",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0103",
+      "user": "Troy Williams",
+      "department": "Operations & Logistics",
+      "system": "keycloak",
+      "account": "troy.williams",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    }
+  ],
+  "E10043": [
+    {
+      "item_id": "UAR-0062",
+      "user": "Julie Petersen",
+      "department": "IT Operations",
+      "system": "keycloak",
+      "account": "julie.petersen",
+      "entitlement": "erp_user_admin",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0072",
+      "user": "Mary Reed",
+      "department": "IT Operations",
+      "system": "keycloak",
+      "account": "mary.reed",
+      "entitlement": "erp_config_admin",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0073",
+      "user": "Mary Reed",
+      "department": "IT Operations",
+      "system": "keycloak",
+      "account": "mary.reed",
+      "entitlement": "erp_user_admin",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0086",
+      "user": "Randy Salinas",
+      "department": "IT Operations",
+      "system": "keycloak",
+      "account": "randy.salinas",
+      "entitlement": "erp_config_admin",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0087",
+      "user": "Randy Salinas",
+      "department": "IT Operations",
+      "system": "keycloak",
+      "account": "randy.salinas",
+      "entitlement": "erp_user_admin",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0110",
+      "user": "Melanie Rogers",
+      "department": "IT Operations",
+      "system": "entra",
+      "account": "melanie.rogers@larkspur-freight.example",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0111",
+      "user": "Andrew Wilson",
+      "department": "IT Operations",
+      "system": "entra",
+      "account": "andrew.wilson@larkspur-freight.example",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0112",
+      "user": "svc-backup@larkspur-freight.example",
+      "department": "",
+      "system": "entra",
+      "account": "svc-backup@larkspur-freight.example",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0113",
+      "user": "Julie Petersen",
+      "department": "IT Operations",
+      "system": "entra",
+      "account": "julie.petersen@larkspur-freight.example",
+      "entitlement": "GRP-PRIV-UserAdmins",
+      "decision": "Keep",
+      "decided_at": "2026-10-21T09:00:00Z"
+    }
+  ],
+  "E10048": [
+    {
+      "item_id": "UAR-0095",
+      "user": "svc-integration",
+      "department": "",
+      "system": "keycloak",
+      "account": "svc-integration",
+      "entitlement": "readonly",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    },
+    {
+      "item_id": "UAR-0096",
+      "user": "svc-integration",
+      "department": "",
+      "system": "keycloak",
+      "account": "svc-integration",
+      "entitlement": "ap_invoice_enter",
+      "decision": "Keep",
+      "decided_at": "2026-10-18T09:00:00Z"
+    }
+  ],
+  "E10042": [
+    {
+      "item_id": "UAR-0109",
+      "user": "Nicholas Jenkins",
+      "department": "IT Operations",
+      "system": "entra",
+      "account": "nicholas.jenkins@larkspur-freight.example",
+      "entitlement": "GRP-PRIV-ServerAdmins",
+      "decision": "Keep",
+      "decided_at": "2026-10-20T09:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# Lab configuration. Every value here is fictional.
+
+[company]
+name = "Larkspur Freight Co."
+short = "LFC"
+domain = "larkspur-freight.example"   # .example is reserved (RFC 2606), so no real mailbox exists
+ticket_prefix = "LFC"
+
+[engagement]
+title = "FY2026 SOX ITGC Testing - Q3 interim"
+preparer = "Lab auditor"
+reviewer = "Audit manager (simulated)"
+seed = 20260930
+
+# Simulated mode: a fixed quarter in the past keeps every run byte-for-byte reproducible.
+[simulated]
+period_start = "2026-07-01"
+period_end = "2026-09-30"
+as_of = "2026-09-30T23:00:00Z"
+remediation_date = "2026-10-10"
+retest_start = "2026-10-15"
+retest_end = "2026-11-30"
+retest_as_of = "2026-11-30T23:00:00Z"
+
+[thresholds]
+dormant_days = 90
+recert_signoff_days = 14
+recert_revoke_action_days = 7
+backup_rerun_hours = 24
+termination_lookback_days = 365
+transfer_lookback_days = 365
+
+[sampling]
+# Attribute sampling check: confidence and tolerable deviation rate, zero expected deviations.
+confidence = 0.90
+tolerable_deviation_rate = 0.10

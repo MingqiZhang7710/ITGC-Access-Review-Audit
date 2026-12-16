@@ -1,0 +1,3874 @@
+[
+  {
+    "number": 216,
+    "title": "LFC-1215: Refactor shipment status webhook",
+    "body": "Implements LFC-1215.\n\nTested locally and in CI.",
+    "user": {
+      "login": "jroth-lfc"
+    },
+    "created_at": "2026-10-15T10:24:00Z",
+    "merged_at": "2026-10-16T06:24:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1215",
+      "sha": "ac255b6cd8890c18d5f56a860814865781ee1a7a"
+    },
+    "merge_commit_sha": "ddb5a813e98715674713cb8989a2502af44898ad",
+    "commits": [
+      "806bfa17060919f1eef99ecc6867dde65168dbdd",
+      "ac255b6cd8890c18d5f56a860814865781ee1a7a"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "ac255b6cd8890c18d5f56a860814865781ee1a7a",
+        "submitted_at": "2026-10-16T05:55:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "ac255b6cd8890c18d5f56a860814865781ee1a7a",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-16T05:54:00Z"
+      }
+    ]
+  },
+  {
+    "number": 217,
+    "title": "LFC-1216: Update currency rounding",
+    "body": "Implements LFC-1216.\n\nTested locally and in CI.",
+    "user": {
+      "login": "nbell-lfc"
+    },
+    "created_at": "2026-10-15T10:19:00Z",
+    "merged_at": "2026-10-15T14:19:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1216",
+      "sha": "cbaa8c51671ebecd396391d1ed8c40de55f25e0e"
+    },
+    "merge_commit_sha": "243657ee6f38649f0fa2dec40d56434092e9cdf8",
+    "commits": [
+      "d0b2cffb5f334864b8015a0699a873f691fd9927",
+      "cbaa8c51671ebecd396391d1ed8c40de55f25e0e"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "cbaa8c51671ebecd396391d1ed8c40de55f25e0e",
+        "submitted_at": "2026-10-15T12:59:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "cbaa8c51671ebecd396391d1ed8c40de55f25e0e",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-15T13:49:00Z"
+      }
+    ]
+  },
+  {
+    "number": 218,
+    "title": "LFC-1217: Refactor SFTP key rotation",
+    "body": "Implements LFC-1217.\n\nTested locally and in CI.",
+    "user": {
+      "login": "csmith-lfc"
+    },
+    "created_at": "2026-10-15T10:38:00Z",
+    "merged_at": "2026-10-16T05:38:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1217",
+      "sha": "0d26bf9dd4794e0e4032535244d7d11781b24c30"
+    },
+    "merge_commit_sha": "59c1580044e8332185fcd220314ea3ef0b5293fe",
+    "commits": [
+      "a6c2ada269d7a481e783e930417154016b9607cb",
+      "0d26bf9dd4794e0e4032535244d7d11781b24c30"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "0d26bf9dd4794e0e4032535244d7d11781b24c30",
+        "submitted_at": "2026-10-16T05:15:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "0d26bf9dd4794e0e4032535244d7d11781b24c30",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-16T05:08:00Z"
+      }
+    ]
+  },
+  {
+    "number": 219,
+    "title": "LFC-1218: Optimize payment batch retry",
+    "body": "Implements LFC-1218.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-10-16T14:56:00Z",
+    "merged_at": "2026-10-17T16:56:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1218",
+      "sha": "f929fc1f6d809e8505b6dcbb8b6a2a118d7dce26"
+    },
+    "merge_commit_sha": "2fa92d415b785cf814abc120d9bf4302901c90df",
+    "commits": [
+      "7a75bc5f47d8594a8686c722b02aaf07eb752a79",
+      "f929fc1f6d809e8505b6dcbb8b6a2a118d7dce26"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "f929fc1f6d809e8505b6dcbb8b6a2a118d7dce26",
+        "submitted_at": "2026-10-17T15:55:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "f929fc1f6d809e8505b6dcbb8b6a2a118d7dce26",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-17T16:26:00Z"
+      }
+    ]
+  },
+  {
+    "number": 220,
+    "title": "LFC-1219: Update PO approval callback",
+    "body": "Implements LFC-1219.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-10-16T10:20:00Z",
+    "merged_at": "2026-10-17T15:20:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1219",
+      "sha": "91ddd3cbd981ab7e8edc0367dfbfbadf1646c50b"
+    },
+    "merge_commit_sha": "6099a299b867cff96198bc85229332ba089c5354",
+    "commits": [
+      "766328701eb48850b128085ad9a611cc83d6da55",
+      "91ddd3cbd981ab7e8edc0367dfbfbadf1646c50b"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "91ddd3cbd981ab7e8edc0367dfbfbadf1646c50b",
+        "submitted_at": "2026-10-17T14:47:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "91ddd3cbd981ab7e8edc0367dfbfbadf1646c50b",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-17T14:50:00Z"
+      }
+    ]
+  },
+  {
+    "number": 221,
+    "title": "LFC-1220: Update shipment status webhook",
+    "body": "Implements LFC-1220.\n\nTested locally and in CI.",
+    "user": {
+      "login": "nbell-lfc"
+    },
+    "created_at": "2026-10-16T09:06:00Z",
+    "merged_at": "2026-10-16T15:06:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1220",
+      "sha": "9ffd96a9f93a5c09a9760173987fb52afe9a44fe"
+    },
+    "merge_commit_sha": "44a589ba6b17ba56f57a2949784e0c2a822c0cda",
+    "commits": [
+      "c8fc2f8b0c7b891aafa67416d94a981c08c6f58c",
+      "9ffd96a9f93a5c09a9760173987fb52afe9a44fe"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "9ffd96a9f93a5c09a9760173987fb52afe9a44fe",
+        "submitted_at": "2026-10-16T13:45:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "9ffd96a9f93a5c09a9760173987fb52afe9a44fe",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-16T14:36:00Z"
+      }
+    ]
+  },
+  {
+    "number": 222,
+    "title": "LFC-1221: Fix vendor sync job",
+    "body": "Implements LFC-1221.\n\nTested locally and in CI.",
+    "user": {
+      "login": "nbell-lfc"
+    },
+    "created_at": "2026-10-19T11:47:00Z",
+    "merged_at": "2026-10-19T19:47:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1221",
+      "sha": "630811f75723ba8d0de6c352c7fdaa2cae5f576f"
+    },
+    "merge_commit_sha": "892e80d4c84690e155cf4a9b7d1b4f5702c82e62",
+    "commits": [
+      "473a3252d3ab79c99395c03ade660d57b57700a6",
+      "630811f75723ba8d0de6c352c7fdaa2cae5f576f"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "630811f75723ba8d0de6c352c7fdaa2cae5f576f",
+        "submitted_at": "2026-10-19T18:52:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "630811f75723ba8d0de6c352c7fdaa2cae5f576f",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-19T19:17:00Z"
+      }
+    ]
+  },
+  {
+    "number": 223,
+    "title": "LFC-1222: Harden fuel surcharge calc",
+    "body": "Implements LFC-1222.\n\nTested locally and in CI.",
+    "user": {
+      "login": "aali-lfc"
+    },
+    "created_at": "2026-10-19T10:03:00Z",
+    "merged_at": "2026-10-20T04:03:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1222",
+      "sha": "0c5585424ebaf726599953dd56d180559504dde7"
+    },
+    "merge_commit_sha": "fa9f90380a8cca2e456dfc5f035811a511db4e7a",
+    "commits": [
+      "24b8b983212865091c091a110752dd7cf8dbfeeb",
+      "0c5585424ebaf726599953dd56d180559504dde7"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "0c5585424ebaf726599953dd56d180559504dde7",
+        "submitted_at": "2026-10-20T03:24:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "0c5585424ebaf726599953dd56d180559504dde7",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-20T03:33:00Z"
+      }
+    ]
+  },
+  {
+    "number": 224,
+    "title": "LFC-1223: Add EDI 214 parser",
+    "body": "Implements LFC-1223.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mvilla-lfc"
+    },
+    "created_at": "2026-10-20T12:05:00Z",
+    "merged_at": "2026-10-20T16:05:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1223",
+      "sha": "58a5431fc6a0d3e6cfa41823d5c3601cc1f60f0b"
+    },
+    "merge_commit_sha": "d6b3dfa1d1ee1e90b320e8391f998c3c8043b2cd",
+    "commits": [
+      "4916a1b45fe91cb40e84b1e9f8071fe7af8b717b",
+      "58a5431fc6a0d3e6cfa41823d5c3601cc1f60f0b"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "58a5431fc6a0d3e6cfa41823d5c3601cc1f60f0b",
+        "submitted_at": "2026-10-20T14:38:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "58a5431fc6a0d3e6cfa41823d5c3601cc1f60f0b",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-20T15:35:00Z"
+      }
+    ]
+  },
+  {
+    "number": 225,
+    "title": "LFC-1224: Harden shipment status webhook",
+    "body": "Implements LFC-1224.\n\nTested locally and in CI.",
+    "user": {
+      "login": "aali-lfc"
+    },
+    "created_at": "2026-10-20T15:26:00Z",
+    "merged_at": "2026-10-20T20:26:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1224",
+      "sha": "8e2620a4810ee0b3beaa8fd46ea9cf1168cb5f05"
+    },
+    "merge_commit_sha": "18884d7f29da04ddb1e5eb0d1687bc230908ae8e",
+    "commits": [
+      "12e854bb5e6459e393ea08015ed55ebd99bcf2a6",
+      "8e2620a4810ee0b3beaa8fd46ea9cf1168cb5f05"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "8e2620a4810ee0b3beaa8fd46ea9cf1168cb5f05",
+        "submitted_at": "2026-10-20T19:39:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "8e2620a4810ee0b3beaa8fd46ea9cf1168cb5f05",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-20T19:56:00Z"
+      }
+    ]
+  },
+  {
+    "number": 226,
+    "title": "LFC-1225: Harden GL posting adapter",
+    "body": "Implements LFC-1225.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mdavis-lfc"
+    },
+    "created_at": "2026-10-20T15:05:00Z",
+    "merged_at": "2026-10-21T20:05:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1225",
+      "sha": "fdc149a025ae9e6456032a66083308cbb307536b"
+    },
+    "merge_commit_sha": "4f252598e16fa2100d4901fe78c54eac2bca2d53",
+    "commits": [
+      "77163c807a24ce81237bb338c9fd62ee10f5f46a",
+      "fdc149a025ae9e6456032a66083308cbb307536b"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "fdc149a025ae9e6456032a66083308cbb307536b",
+        "submitted_at": "2026-10-21T18:43:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "fdc149a025ae9e6456032a66083308cbb307536b",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-21T19:35:00Z"
+      }
+    ]
+  },
+  {
+    "number": 227,
+    "title": "LFC-1226: Optimize PO approval callback",
+    "body": "Implements LFC-1226.\n\nTested locally and in CI.",
+    "user": {
+      "login": "dschroeder-lfc"
+    },
+    "created_at": "2026-10-21T12:08:00Z",
+    "merged_at": "2026-10-22T08:08:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1226",
+      "sha": "cb1e87bb18ef417a8c29376340a5de6b52afb194"
+    },
+    "merge_commit_sha": "93d75428eb39aada0f566c115f4f85d0b4a40b17",
+    "commits": [
+      "418c2ad0d8a2fef65d36fb4492670295eb801319",
+      "cb1e87bb18ef417a8c29376340a5de6b52afb194"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "cb1e87bb18ef417a8c29376340a5de6b52afb194",
+        "submitted_at": "2026-10-22T07:05:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "cb1e87bb18ef417a8c29376340a5de6b52afb194",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-22T07:38:00Z"
+      }
+    ]
+  },
+  {
+    "number": 228,
+    "title": "LFC-1227: Refactor EDI 214 parser",
+    "body": "Implements LFC-1227.\n\nTested locally and in CI.",
+    "user": {
+      "login": "nbell-lfc"
+    },
+    "created_at": "2026-10-21T14:56:00Z",
+    "merged_at": "2026-10-22T05:56:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1227",
+      "sha": "12a2f58775657f9cfa2804c57017478ab304bc94"
+    },
+    "merge_commit_sha": "81fab60706b09dce533195ce87582376e346e946",
+    "commits": [
+      "85ff3053ca90d2a223e768b963501b26654090c3",
+      "12a2f58775657f9cfa2804c57017478ab304bc94"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "12a2f58775657f9cfa2804c57017478ab304bc94",
+        "submitted_at": "2026-10-22T05:41:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "12a2f58775657f9cfa2804c57017478ab304bc94",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-22T05:26:00Z"
+      }
+    ]
+  },
+  {
+    "number": 229,
+    "title": "LFC-1228: Harden EDI 214 parser",
+    "body": "Implements LFC-1228.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-10-21T11:01:00Z",
+    "merged_at": "2026-10-21T21:01:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1228",
+      "sha": "69f55f2ca447e952b4a5de9cf9a2417618c7215d"
+    },
+    "merge_commit_sha": "c9dc2f363fffe6e80481d27dfe9f5d977110112f",
+    "commits": [
+      "1b6c81b0fe1d476ab3a92a004170c0375367a6a7",
+      "69f55f2ca447e952b4a5de9cf9a2417618c7215d"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "69f55f2ca447e952b4a5de9cf9a2417618c7215d",
+        "submitted_at": "2026-10-21T20:32:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "69f55f2ca447e952b4a5de9cf9a2417618c7215d",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-21T20:31:00Z"
+      }
+    ]
+  },
+  {
+    "number": 230,
+    "title": "LFC-1229: Add currency rounding",
+    "body": "Implements LFC-1229.\n\nTested locally and in CI.",
+    "user": {
+      "login": "chahn-lfc"
+    },
+    "created_at": "2026-10-22T15:46:00Z",
+    "merged_at": "2026-10-23T20:46:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1229",
+      "sha": "cbbd39403b9234199ee2e72e1f4e7823188e19c3"
+    },
+    "merge_commit_sha": "9f09f2dcf6e7d3011b1f8d2718712e995e15e519",
+    "commits": [
+      "b047eae5e79e4986105eaa5ee222a6d69c9ddfae",
+      "cbbd39403b9234199ee2e72e1f4e7823188e19c3"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "cbbd39403b9234199ee2e72e1f4e7823188e19c3",
+        "submitted_at": "2026-10-23T19:46:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "cbbd39403b9234199ee2e72e1f4e7823188e19c3",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-23T20:16:00Z"
+      }
+    ]
+  },
+  {
+    "number": 231,
+    "title": "LFC-1230: Optimize EDI 214 parser",
+    "body": "Implements LFC-1230.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mnavarro-lfc"
+    },
+    "created_at": "2026-10-22T10:33:00Z",
+    "merged_at": "2026-10-22T19:33:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1230",
+      "sha": "34b21d78c431edd1838b4404b4707adec12a9df5"
+    },
+    "merge_commit_sha": "a0a235ed8c5a3f79374b535bb8872d99b230fba5",
+    "commits": [
+      "dabf4c991f4b3827f72cab7febc582f5d7a12c3a",
+      "34b21d78c431edd1838b4404b4707adec12a9df5"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "34b21d78c431edd1838b4404b4707adec12a9df5",
+        "submitted_at": "2026-10-22T18:54:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "34b21d78c431edd1838b4404b4707adec12a9df5",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-22T19:03:00Z"
+      }
+    ]
+  },
+  {
+    "number": 232,
+    "title": "LFC-1231: Add SFTP key rotation",
+    "body": "Implements LFC-1231.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lyoung-lfc"
+    },
+    "created_at": "2026-10-23T10:03:00Z",
+    "merged_at": "2026-10-24T01:03:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1231",
+      "sha": "9bafaa255e8313ff69263255c2eebb095a4337a0"
+    },
+    "merge_commit_sha": "28f6263b3a2b3dcc4df9b04941efa34e91804dc3",
+    "commits": [
+      "be575137883aae4cab9babaf57fa7b6cb54fb459",
+      "9bafaa255e8313ff69263255c2eebb095a4337a0"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "9bafaa255e8313ff69263255c2eebb095a4337a0",
+        "submitted_at": "2026-10-24T00:50:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "9bafaa255e8313ff69263255c2eebb095a4337a0",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-24T00:33:00Z"
+      }
+    ]
+  },
+  {
+    "number": 233,
+    "title": "LFC-1232: Add shipment status webhook",
+    "body": "Implements LFC-1232.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amosley-lfc"
+    },
+    "created_at": "2026-10-23T09:23:00Z",
+    "merged_at": "2026-10-24T14:23:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1232",
+      "sha": "3d06aa73c5a06dfa59e1922b10d5ef68d19199ce"
+    },
+    "merge_commit_sha": "b143d6575afb306fd77348d7abc4be1efccd4b62",
+    "commits": [
+      "e3403eb2a5c7ae71cebf7c19012fccef6157f671",
+      "3d06aa73c5a06dfa59e1922b10d5ef68d19199ce"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "3d06aa73c5a06dfa59e1922b10d5ef68d19199ce",
+        "submitted_at": "2026-10-24T13:18:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "3d06aa73c5a06dfa59e1922b10d5ef68d19199ce",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-24T13:53:00Z"
+      }
+    ]
+  },
+  {
+    "number": 234,
+    "title": "LFC-1233: Refactor payment batch retry",
+    "body": "Implements LFC-1233.\n\nTested locally and in CI.",
+    "user": {
+      "login": "shumphrey-lfc"
+    },
+    "created_at": "2026-10-23T13:02:00Z",
+    "merged_at": "2026-10-24T18:02:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1233",
+      "sha": "dc67dbf5d44d8e686803d0fe7bcd8456401d8ef7"
+    },
+    "merge_commit_sha": "311ec86fab72503b69b21f7bac0fda45fec519df",
+    "commits": [
+      "e0b8461682cdccb914c325eb7b85ed5bedc71470",
+      "dc67dbf5d44d8e686803d0fe7bcd8456401d8ef7"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "dc67dbf5d44d8e686803d0fe7bcd8456401d8ef7",
+        "submitted_at": "2026-10-24T17:01:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "dc67dbf5d44d8e686803d0fe7bcd8456401d8ef7",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-24T17:32:00Z"
+      }
+    ]
+  },
+  {
+    "number": 235,
+    "title": "LFC-1234: Harden payment batch retry",
+    "body": "Implements LFC-1234.\n\nTested locally and in CI.",
+    "user": {
+      "login": "chahn-lfc"
+    },
+    "created_at": "2026-10-26T10:05:00Z",
+    "merged_at": "2026-10-27T05:05:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1234",
+      "sha": "2d5df0883c452086a8779ab647785ad2af5d4552"
+    },
+    "merge_commit_sha": "70a6de10961b32686473149ba240510b20e14556",
+    "commits": [
+      "74d9c51de44a74a0fdf402d2034755c9888a1db8",
+      "2d5df0883c452086a8779ab647785ad2af5d4552"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "2d5df0883c452086a8779ab647785ad2af5d4552",
+        "submitted_at": "2026-10-27T04:55:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "2d5df0883c452086a8779ab647785ad2af5d4552",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-27T04:35:00Z"
+      }
+    ]
+  },
+  {
+    "number": 236,
+    "title": "LFC-1235: Optimize carrier rate lookup",
+    "body": "Implements LFC-1235.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-10-26T15:11:00Z",
+    "merged_at": "2026-10-27T13:11:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1235",
+      "sha": "9bf4f384655cc1b0bfb073879bbfc33cd56d2832"
+    },
+    "merge_commit_sha": "0013a763b891fe73db5f2f15a9a00657706f4ae4",
+    "commits": [
+      "c8394946977125cc42f5bff00daa1186bd8874fb",
+      "9bf4f384655cc1b0bfb073879bbfc33cd56d2832"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "9bf4f384655cc1b0bfb073879bbfc33cd56d2832",
+        "submitted_at": "2026-10-27T11:55:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "9bf4f384655cc1b0bfb073879bbfc33cd56d2832",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-27T12:41:00Z"
+      }
+    ]
+  },
+  {
+    "number": 237,
+    "title": "LFC-1236: Add EDI 214 parser",
+    "body": "Implements LFC-1236.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lyoung-lfc"
+    },
+    "created_at": "2026-10-26T11:35:00Z",
+    "merged_at": "2026-10-27T14:35:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1236",
+      "sha": "ea428f82ae062e85383a645355b7ca1058c488f4"
+    },
+    "merge_commit_sha": "c8f801a1af0277ebe379328e82a825ac6bc3a4c3",
+    "commits": [
+      "72ada3db98ffb2baf6f311f119bfe71e855e7eb3",
+      "ea428f82ae062e85383a645355b7ca1058c488f4"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "ea428f82ae062e85383a645355b7ca1058c488f4",
+        "submitted_at": "2026-10-27T13:49:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "ea428f82ae062e85383a645355b7ca1058c488f4",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-27T14:05:00Z"
+      }
+    ]
+  },
+  {
+    "number": 238,
+    "title": "LFC-1237: Add fuel surcharge calc",
+    "body": "Implements LFC-1237.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mnavarro-lfc"
+    },
+    "created_at": "2026-10-27T11:05:00Z",
+    "merged_at": "2026-10-28T07:05:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1237",
+      "sha": "da8b1a1a056f35d70b65835b81095369ed7c4970"
+    },
+    "merge_commit_sha": "d3caa5572b3ac83f3d0d335baa90a11979fd88ba",
+    "commits": [
+      "9159e7797be2c05229a707222b6cd066e34b7341",
+      "da8b1a1a056f35d70b65835b81095369ed7c4970"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "da8b1a1a056f35d70b65835b81095369ed7c4970",
+        "submitted_at": "2026-10-28T06:37:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "da8b1a1a056f35d70b65835b81095369ed7c4970",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-28T06:35:00Z"
+      }
+    ]
+  },
+  {
+    "number": 239,
+    "title": "LFC-1238: Optimize vendor sync job",
+    "body": "Implements LFC-1238.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amoreno-lfc"
+    },
+    "created_at": "2026-10-27T12:03:00Z",
+    "merged_at": "2026-10-27T14:03:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1238",
+      "sha": "af697062619750934aa377e1daf7952b50d9ebc6"
+    },
+    "merge_commit_sha": "bda481505a759372753e8e7ec7b98bac14e2e5e0",
+    "commits": [
+      "f436f5c7c29c444c3f1814d741d222c82d08f125",
+      "af697062619750934aa377e1daf7952b50d9ebc6"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "af697062619750934aa377e1daf7952b50d9ebc6",
+        "submitted_at": "2026-10-27T13:22:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "af697062619750934aa377e1daf7952b50d9ebc6",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-27T13:33:00Z"
+      }
+    ]
+  },
+  {
+    "number": 240,
+    "title": "LFC-1239: Fix currency rounding",
+    "body": "Implements LFC-1239.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amosley-lfc"
+    },
+    "created_at": "2026-10-28T15:37:00Z",
+    "merged_at": "2026-10-28T22:37:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1239",
+      "sha": "9654204858dd1f73e019300baea077c6b0c6ae07"
+    },
+    "merge_commit_sha": "efc4a654f8356eb0f123c18847cf94835c1ce7e8",
+    "commits": [
+      "57ebaf80432a6ff19b5dd974e0351bf71d1a25de",
+      "9654204858dd1f73e019300baea077c6b0c6ae07"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "9654204858dd1f73e019300baea077c6b0c6ae07",
+        "submitted_at": "2026-10-28T22:04:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "9654204858dd1f73e019300baea077c6b0c6ae07",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-28T22:07:00Z"
+      }
+    ]
+  },
+  {
+    "number": 241,
+    "title": "LFC-1240: Fix currency rounding",
+    "body": "Implements LFC-1240.\n\nTested locally and in CI.",
+    "user": {
+      "login": "aduncan-lfc"
+    },
+    "created_at": "2026-10-28T10:24:00Z",
+    "merged_at": "2026-10-29T01:24:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1240",
+      "sha": "8d897ee2bbff4f6d761c17c5cadead39cf05b191"
+    },
+    "merge_commit_sha": "8dbd8e936f9d108eaf8198dd8daadcdca3549437",
+    "commits": [
+      "82c9f9f95ca50d19d4e5e364d78b92c3f6ab8972",
+      "8d897ee2bbff4f6d761c17c5cadead39cf05b191"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "8d897ee2bbff4f6d761c17c5cadead39cf05b191",
+        "submitted_at": "2026-10-29T00:21:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "8d897ee2bbff4f6d761c17c5cadead39cf05b191",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-29T00:54:00Z"
+      }
+    ]
+  },
+  {
+    "number": 242,
+    "title": "LFC-1241: Fix invoice export mapping",
+    "body": "Implements LFC-1241.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mnavarro-lfc"
+    },
+    "created_at": "2026-10-28T10:29:00Z",
+    "merged_at": "2026-10-29T09:29:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1241",
+      "sha": "1fe10607fe9bcb36557ebbc19dcb0166b90de58a"
+    },
+    "merge_commit_sha": "7f57f6a73c9ddb8a091c90558e32a25bdfa50398",
+    "commits": [
+      "6ef6a911fc03372fd3a411b37dab93e52c3cd92d",
+      "1fe10607fe9bcb36557ebbc19dcb0166b90de58a"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "1fe10607fe9bcb36557ebbc19dcb0166b90de58a",
+        "submitted_at": "2026-10-29T09:02:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "1fe10607fe9bcb36557ebbc19dcb0166b90de58a",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-29T08:59:00Z"
+      }
+    ]
+  },
+  {
+    "number": 243,
+    "title": "LFC-1242: Harden SFTP key rotation",
+    "body": "Implements LFC-1242.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lyoung-lfc"
+    },
+    "created_at": "2026-10-29T15:46:00Z",
+    "merged_at": "2026-10-30T17:46:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1242",
+      "sha": "740f02b5cdff7d7fedfbbf5cdcb1c0cc08f16ad2"
+    },
+    "merge_commit_sha": "76597453ff0674edb87b8b84ac67b79bee56c53f",
+    "commits": [
+      "dd2141c7b28604f42fa99de2a0b0385e549fd7a1",
+      "740f02b5cdff7d7fedfbbf5cdcb1c0cc08f16ad2"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "740f02b5cdff7d7fedfbbf5cdcb1c0cc08f16ad2",
+        "submitted_at": "2026-10-30T17:20:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "740f02b5cdff7d7fedfbbf5cdcb1c0cc08f16ad2",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-30T17:16:00Z"
+      }
+    ]
+  },
+  {
+    "number": 244,
+    "title": "LFC-1243: Refactor carrier rate lookup",
+    "body": "Implements LFC-1243.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amoreno-lfc"
+    },
+    "created_at": "2026-10-29T12:47:00Z",
+    "merged_at": "2026-10-30T04:47:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1243",
+      "sha": "94630adf32c661d9ad2f86bb5f345c20474dbc6b"
+    },
+    "merge_commit_sha": "bd4f5c68159ce34e92db2aa4085b36fbd8ebe135",
+    "commits": [
+      "db1f4a0f27f926df0cb3c609bdae925d6d0c21c1",
+      "94630adf32c661d9ad2f86bb5f345c20474dbc6b"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "94630adf32c661d9ad2f86bb5f345c20474dbc6b",
+        "submitted_at": "2026-10-30T04:15:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "94630adf32c661d9ad2f86bb5f345c20474dbc6b",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-30T04:17:00Z"
+      }
+    ]
+  },
+  {
+    "number": 245,
+    "title": "LFC-1244: Fix payment batch retry",
+    "body": "Implements LFC-1244.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-10-29T15:12:00Z",
+    "merged_at": "2026-10-30T12:12:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1244",
+      "sha": "53fc8abec3a8d65d3d9ce0cce2cf3a2353fe6582"
+    },
+    "merge_commit_sha": "94439121a53e76d5504645df7daa63b38f560d98",
+    "commits": [
+      "1ff21601bfbc4979e4e20299a9de5542694421df",
+      "53fc8abec3a8d65d3d9ce0cce2cf3a2353fe6582"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "53fc8abec3a8d65d3d9ce0cce2cf3a2353fe6582",
+        "submitted_at": "2026-10-30T11:06:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "53fc8abec3a8d65d3d9ce0cce2cf3a2353fe6582",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-30T11:42:00Z"
+      }
+    ]
+  },
+  {
+    "number": 246,
+    "title": "LFC-1245: Add shipment status webhook",
+    "body": "Implements LFC-1245.\n\nTested locally and in CI.",
+    "user": {
+      "login": "astevens-lfc"
+    },
+    "created_at": "2026-10-30T10:59:00Z",
+    "merged_at": "2026-10-31T11:59:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1245",
+      "sha": "84ba21d07ae0ba3d54d1efca2db82eb1913c7985"
+    },
+    "merge_commit_sha": "c8d71e0f1aae4d6be5b548ca98904b04eb5d6349",
+    "commits": [
+      "27ca867d157d4b6c3a838294ed46f9538c1829ea",
+      "84ba21d07ae0ba3d54d1efca2db82eb1913c7985"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "84ba21d07ae0ba3d54d1efca2db82eb1913c7985",
+        "submitted_at": "2026-10-31T11:45:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "84ba21d07ae0ba3d54d1efca2db82eb1913c7985",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-31T11:29:00Z"
+      }
+    ]
+  },
+  {
+    "number": 247,
+    "title": "LFC-1246: Refactor payment batch retry",
+    "body": "Implements LFC-1246.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-10-30T14:48:00Z",
+    "merged_at": "2026-10-31T04:48:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1246",
+      "sha": "cc68f7eaf84930338302a8b034344d05e5a7b164"
+    },
+    "merge_commit_sha": "cf2def9a885cb0987d9f43fd2bdf4f6a8d7455c9",
+    "commits": [
+      "cc4675ebdd439dd9ff666bf4eecf18b63b3ad7c6",
+      "cc68f7eaf84930338302a8b034344d05e5a7b164"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "cc68f7eaf84930338302a8b034344d05e5a7b164",
+        "submitted_at": "2026-10-31T04:17:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "cc68f7eaf84930338302a8b034344d05e5a7b164",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-10-31T04:18:00Z"
+      }
+    ]
+  },
+  {
+    "number": 248,
+    "title": "LFC-1247: Harden audit log fields",
+    "body": "Implements LFC-1247.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-02T09:22:00Z",
+    "merged_at": "2026-11-02T16:22:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1247",
+      "sha": "1481426271c903baf8485927238851ba52e4d8fe"
+    },
+    "merge_commit_sha": "6c6efeb15b7f99f02a9251f3baeb460f495f5b6c",
+    "commits": [
+      "9b4887c0b6d15dfea97af8e95b69d6019366b790",
+      "1481426271c903baf8485927238851ba52e4d8fe"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "1481426271c903baf8485927238851ba52e4d8fe",
+        "submitted_at": "2026-11-02T15:45:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "1481426271c903baf8485927238851ba52e4d8fe",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-02T15:52:00Z"
+      }
+    ]
+  },
+  {
+    "number": 249,
+    "title": "LFC-1248: Harden audit log fields",
+    "body": "Implements LFC-1248.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mvilla-lfc"
+    },
+    "created_at": "2026-11-02T10:00:00Z",
+    "merged_at": "2026-11-03T05:00:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1248",
+      "sha": "17b70e95790e3de87c1ed22507728562b4ea47bd"
+    },
+    "merge_commit_sha": "9844d9aee97b42a27346fbed53750a1dfa5893e9",
+    "commits": [
+      "de4b891ce917ddacb8bc617555d749aacf86e66d",
+      "17b70e95790e3de87c1ed22507728562b4ea47bd"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "17b70e95790e3de87c1ed22507728562b4ea47bd",
+        "submitted_at": "2026-11-03T04:20:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "17b70e95790e3de87c1ed22507728562b4ea47bd",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-03T04:30:00Z"
+      }
+    ]
+  },
+  {
+    "number": 250,
+    "title": "LFC-1249: Fix vendor sync job",
+    "body": "Implements LFC-1249.\n\nTested locally and in CI.",
+    "user": {
+      "login": "ichavez-lfc"
+    },
+    "created_at": "2026-11-02T15:58:00Z",
+    "merged_at": "2026-11-03T11:58:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1249",
+      "sha": "8082714849a05a59879bd43c6a2aabc26fb13adf"
+    },
+    "merge_commit_sha": "15c4524e006ee48b856095645c6d0106a093fe5d",
+    "commits": [
+      "1e8ba9b0de014a026b0790895663a73b4a87955a",
+      "8082714849a05a59879bd43c6a2aabc26fb13adf"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "8082714849a05a59879bd43c6a2aabc26fb13adf",
+        "submitted_at": "2026-11-03T11:23:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "8082714849a05a59879bd43c6a2aabc26fb13adf",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-03T11:28:00Z"
+      }
+    ]
+  },
+  {
+    "number": 251,
+    "title": "LFC-1250: Harden invoice export mapping",
+    "body": "Implements LFC-1250.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mvilla-lfc"
+    },
+    "created_at": "2026-11-03T11:32:00Z",
+    "merged_at": "2026-11-04T15:32:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1250",
+      "sha": "f86a74e29a2330131f4c74d806cd23459a277e2b"
+    },
+    "merge_commit_sha": "5524473b8982528d71d3c53dafc043eb0b5a01d9",
+    "commits": [
+      "20722ef6cc3ceaf61664b18680702a1eec01f685",
+      "f86a74e29a2330131f4c74d806cd23459a277e2b"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "f86a74e29a2330131f4c74d806cd23459a277e2b",
+        "submitted_at": "2026-11-04T15:20:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "f86a74e29a2330131f4c74d806cd23459a277e2b",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-04T15:02:00Z"
+      }
+    ]
+  },
+  {
+    "number": 252,
+    "title": "LFC-1251: Optimize shipment status webhook",
+    "body": "Implements LFC-1251.\n\nTested locally and in CI.",
+    "user": {
+      "login": "aduncan-lfc"
+    },
+    "created_at": "2026-11-03T13:24:00Z",
+    "merged_at": "2026-11-04T02:24:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1251",
+      "sha": "ec17948509fb24be32039ec6e01e4c06a69e7b78"
+    },
+    "merge_commit_sha": "604547dff0d4b6c96c7c2e57eb9b54f7c104f80f",
+    "commits": [
+      "543dae3bf0945ab7db08b6ec14d9ce06ccb333ea",
+      "ec17948509fb24be32039ec6e01e4c06a69e7b78"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "ec17948509fb24be32039ec6e01e4c06a69e7b78",
+        "submitted_at": "2026-11-04T02:07:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "ec17948509fb24be32039ec6e01e4c06a69e7b78",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-04T01:54:00Z"
+      }
+    ]
+  },
+  {
+    "number": 253,
+    "title": "LFC-1252: Fix vendor sync job",
+    "body": "Implements LFC-1252.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amoreno-lfc"
+    },
+    "created_at": "2026-11-03T14:54:00Z",
+    "merged_at": "2026-11-03T22:54:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1252",
+      "sha": "593b186eae09f2b0f1878d2bcbbfaf64a253bc1e"
+    },
+    "merge_commit_sha": "4a52d7352a2026ae7ae2c3192be7c83182476347",
+    "commits": [
+      "ddc99f4d81f074c62021fd5a631f3eff2877253a",
+      "593b186eae09f2b0f1878d2bcbbfaf64a253bc1e"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "593b186eae09f2b0f1878d2bcbbfaf64a253bc1e",
+        "submitted_at": "2026-11-03T21:40:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "593b186eae09f2b0f1878d2bcbbfaf64a253bc1e",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-03T22:24:00Z"
+      }
+    ]
+  },
+  {
+    "number": 254,
+    "title": "LFC-1253: Update audit log fields",
+    "body": "Implements LFC-1253.\n\nTested locally and in CI.",
+    "user": {
+      "login": "aduncan-lfc"
+    },
+    "created_at": "2026-11-04T11:10:00Z",
+    "merged_at": "2026-11-05T17:10:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1253",
+      "sha": "b6ed087bb633b63b109a0e071091b293ddf8835a"
+    },
+    "merge_commit_sha": "12209c92be28a58e9cda5091f27017c91f3ce7be",
+    "commits": [
+      "50a6e830c2de7718984d233642367d66f502f552",
+      "b6ed087bb633b63b109a0e071091b293ddf8835a"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "b6ed087bb633b63b109a0e071091b293ddf8835a",
+        "submitted_at": "2026-11-05T15:42:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "b6ed087bb633b63b109a0e071091b293ddf8835a",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-05T16:40:00Z"
+      }
+    ]
+  },
+  {
+    "number": 255,
+    "title": "LFC-1254: Refactor audit log fields",
+    "body": "Implements LFC-1254.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mdavis-lfc"
+    },
+    "created_at": "2026-11-04T14:08:00Z",
+    "merged_at": "2026-11-05T16:08:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1254",
+      "sha": "361a70baa4be0ae116b3580bf9814f0440d6c231"
+    },
+    "merge_commit_sha": "a4328446d1302a829d9330c71b740334a05c62e8",
+    "commits": [
+      "0522b7300ad2d0d177d8257835ea37f31fb5fe84",
+      "361a70baa4be0ae116b3580bf9814f0440d6c231"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "361a70baa4be0ae116b3580bf9814f0440d6c231",
+        "submitted_at": "2026-11-05T15:00:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "361a70baa4be0ae116b3580bf9814f0440d6c231",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-05T15:38:00Z"
+      }
+    ]
+  },
+  {
+    "number": 256,
+    "title": "LFC-1255: Refactor carrier rate lookup",
+    "body": "Implements LFC-1255.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-11-05T15:21:00Z",
+    "merged_at": "2026-11-05T23:21:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1255",
+      "sha": "fcb6371ca16d07ef2d6a66ff68816d757bde3a42"
+    },
+    "merge_commit_sha": "5979967e05a8edb9bbaa34bf0db1265331abb8ed",
+    "commits": [
+      "805e3cf6d07668ae8437c6ba05417d5ae91da534",
+      "fcb6371ca16d07ef2d6a66ff68816d757bde3a42"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "fcb6371ca16d07ef2d6a66ff68816d757bde3a42",
+        "submitted_at": "2026-11-05T23:08:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "fcb6371ca16d07ef2d6a66ff68816d757bde3a42",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-05T22:51:00Z"
+      }
+    ]
+  },
+  {
+    "number": 257,
+    "title": "LFC-1256: Optimize vendor sync job",
+    "body": "Implements LFC-1256.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-11-05T13:55:00Z",
+    "merged_at": "2026-11-06T16:55:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1256",
+      "sha": "7b1e7108d346799270da56aa44264d6626ae11c5"
+    },
+    "merge_commit_sha": "29bf5e8a4aae91b26c66c0011e72da80fad7d7cc",
+    "commits": [
+      "6f1a969c88f5f6aea2ffe50ee83dd8e6d0898a2b",
+      "7b1e7108d346799270da56aa44264d6626ae11c5"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "7b1e7108d346799270da56aa44264d6626ae11c5",
+        "submitted_at": "2026-11-06T16:22:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "7b1e7108d346799270da56aa44264d6626ae11c5",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-06T16:25:00Z"
+      }
+    ]
+  },
+  {
+    "number": 258,
+    "title": "LFC-1257: Optimize SFTP key rotation",
+    "body": "Implements LFC-1257.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amosley-lfc"
+    },
+    "created_at": "2026-11-05T15:38:00Z",
+    "merged_at": "2026-11-06T09:38:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1257",
+      "sha": "e0b09cb740f4d2dacc4af71e87da2a5ce3884e32"
+    },
+    "merge_commit_sha": "81d750a47e254e6ce4eff9be4c0edd17c34039b5",
+    "commits": [
+      "a52f50ee739db5de0f83f9c77cd235cba3315810",
+      "e0b09cb740f4d2dacc4af71e87da2a5ce3884e32"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "e0b09cb740f4d2dacc4af71e87da2a5ce3884e32",
+        "submitted_at": "2026-11-06T08:09:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "e0b09cb740f4d2dacc4af71e87da2a5ce3884e32",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-06T09:08:00Z"
+      }
+    ]
+  },
+  {
+    "number": 259,
+    "title": "LFC-1258: Refactor vendor sync job",
+    "body": "Implements LFC-1258.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lharvey-lfc"
+    },
+    "created_at": "2026-11-06T09:57:00Z",
+    "merged_at": "2026-11-06T20:57:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1258",
+      "sha": "29173292dfc778db59dfe6c7319fe5d1eca52009"
+    },
+    "merge_commit_sha": "3945bf9a74fa9d7dfb04a3b060e9252cfed66a00",
+    "commits": [
+      "c8cce3d67f072b1ab747b36a239f5414df68e414",
+      "29173292dfc778db59dfe6c7319fe5d1eca52009"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "29173292dfc778db59dfe6c7319fe5d1eca52009",
+        "submitted_at": "2026-11-06T19:53:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "29173292dfc778db59dfe6c7319fe5d1eca52009",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-06T20:27:00Z"
+      }
+    ]
+  },
+  {
+    "number": 260,
+    "title": "LFC-1259: Add carrier rate lookup",
+    "body": "Implements LFC-1259.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-06T13:33:00Z",
+    "merged_at": "2026-11-07T12:33:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1259",
+      "sha": "9b9f825d23d68b12a6e360347b84b36d905e2ea3"
+    },
+    "merge_commit_sha": "4fc67bb5b58adc491159b5418374d8be6202f2db",
+    "commits": [
+      "e3b755072c040c9b941ed9459fce3de2f7badb73",
+      "9b9f825d23d68b12a6e360347b84b36d905e2ea3"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "9b9f825d23d68b12a6e360347b84b36d905e2ea3",
+        "submitted_at": "2026-11-07T12:01:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "9b9f825d23d68b12a6e360347b84b36d905e2ea3",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-07T12:03:00Z"
+      }
+    ]
+  },
+  {
+    "number": 261,
+    "title": "LFC-1260: Fix SFTP key rotation",
+    "body": "Implements LFC-1260.\n\nTested locally and in CI.",
+    "user": {
+      "login": "chahn-lfc"
+    },
+    "created_at": "2026-11-06T14:03:00Z",
+    "merged_at": "2026-11-07T06:03:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1260",
+      "sha": "d4f8daf4f1450050faa3ad073965c43458159c0d"
+    },
+    "merge_commit_sha": "254d3bdad9f37351a85d3a2f074c8b4b0a16762e",
+    "commits": [
+      "7725e98ac90f9297c07bd2390c0227bfbeed3732",
+      "d4f8daf4f1450050faa3ad073965c43458159c0d"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "d4f8daf4f1450050faa3ad073965c43458159c0d",
+        "submitted_at": "2026-11-07T04:39:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "d4f8daf4f1450050faa3ad073965c43458159c0d",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-07T05:33:00Z"
+      }
+    ]
+  },
+  {
+    "number": 262,
+    "title": "LFC-1261: Update audit log fields",
+    "body": "Implements LFC-1261.\n\nTested locally and in CI.",
+    "user": {
+      "login": "aali-lfc"
+    },
+    "created_at": "2026-11-09T13:06:00Z",
+    "merged_at": "2026-11-10T14:06:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1261",
+      "sha": "5f2755542271bfb15894db9c2610a1bc111112c5"
+    },
+    "merge_commit_sha": "7552057e80f21e893d2028b44f37493e3ae56e44",
+    "commits": [
+      "4f029b0682f443a82bef1b99d659dab5ce437699",
+      "5f2755542271bfb15894db9c2610a1bc111112c5"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "5f2755542271bfb15894db9c2610a1bc111112c5",
+        "submitted_at": "2026-11-10T13:07:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "5f2755542271bfb15894db9c2610a1bc111112c5",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-10T13:36:00Z"
+      }
+    ]
+  },
+  {
+    "number": 263,
+    "title": "LFC-1262: Update shipment status webhook",
+    "body": "Implements LFC-1262.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amosley-lfc"
+    },
+    "created_at": "2026-11-09T09:03:00Z",
+    "merged_at": "2026-11-09T20:03:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1262",
+      "sha": "6634a37e0f69c6bbbd7036b085f9097daf3b72ac"
+    },
+    "merge_commit_sha": "731398a9b163817d92d8e2621d439c19e11b5499",
+    "commits": [
+      "4750fcda36a88444b2529d18bafd07b507fa96d8",
+      "6634a37e0f69c6bbbd7036b085f9097daf3b72ac"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "6634a37e0f69c6bbbd7036b085f9097daf3b72ac",
+        "submitted_at": "2026-11-09T19:02:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "6634a37e0f69c6bbbd7036b085f9097daf3b72ac",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-09T19:33:00Z"
+      }
+    ]
+  },
+  {
+    "number": 264,
+    "title": "LFC-1263: Update EDI 214 parser",
+    "body": "Implements LFC-1263.\n\nTested locally and in CI.",
+    "user": {
+      "login": "bmendez-lfc"
+    },
+    "created_at": "2026-11-10T13:03:00Z",
+    "merged_at": "2026-11-11T18:03:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1263",
+      "sha": "8753c151f2e978adf05e7c7ccf5ec5ab0a2fa739"
+    },
+    "merge_commit_sha": "46761ee3dbe860f486d6e9a8673a1660ddd3635f",
+    "commits": [
+      "fc9ab71405952f83e1822fd8378812331c205d06",
+      "8753c151f2e978adf05e7c7ccf5ec5ab0a2fa739"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "8753c151f2e978adf05e7c7ccf5ec5ab0a2fa739",
+        "submitted_at": "2026-11-11T17:19:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "8753c151f2e978adf05e7c7ccf5ec5ab0a2fa739",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-11T17:33:00Z"
+      }
+    ]
+  },
+  {
+    "number": 265,
+    "title": "LFC-1264: Update carrier rate lookup",
+    "body": "Implements LFC-1264.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-10T09:56:00Z",
+    "merged_at": "2026-11-11T11:56:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1264",
+      "sha": "35e6d54262c51803b0ec3532a39c58f0e3892318"
+    },
+    "merge_commit_sha": "80292f1dca73f68b5a2e98d11c5ee5bfa0d890a7",
+    "commits": [
+      "7a6d31ef0b59533859c8611679ee582592e1e492",
+      "35e6d54262c51803b0ec3532a39c58f0e3892318"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "35e6d54262c51803b0ec3532a39c58f0e3892318",
+        "submitted_at": "2026-11-11T11:11:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "35e6d54262c51803b0ec3532a39c58f0e3892318",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-11T11:26:00Z"
+      }
+    ]
+  },
+  {
+    "number": 266,
+    "title": "LFC-1265: Update payment batch retry",
+    "body": "Implements LFC-1265.\n\nTested locally and in CI.",
+    "user": {
+      "login": "csmith-lfc"
+    },
+    "created_at": "2026-11-10T12:25:00Z",
+    "merged_at": "2026-11-11T15:25:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1265",
+      "sha": "432c2cbe162612b708ebb4c55a41dcbf64f57122"
+    },
+    "merge_commit_sha": "404e58d3c5c45dd4ead15aab3d0393fe5ddd0302",
+    "commits": [
+      "9aed13ed067f83a55b40f7df755e4e6b79fae9dc",
+      "432c2cbe162612b708ebb4c55a41dcbf64f57122"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "432c2cbe162612b708ebb4c55a41dcbf64f57122",
+        "submitted_at": "2026-11-11T15:03:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "432c2cbe162612b708ebb4c55a41dcbf64f57122",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-11T14:55:00Z"
+      }
+    ]
+  },
+  {
+    "number": 267,
+    "title": "LFC-1266: Add shipment status webhook",
+    "body": "Implements LFC-1266.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mdavis-lfc"
+    },
+    "created_at": "2026-11-11T09:05:00Z",
+    "merged_at": "2026-11-12T01:05:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1266",
+      "sha": "e475b5ef4f48303d35c05ea7920f7591532be393"
+    },
+    "merge_commit_sha": "d457d5c0689538f846f440b1098ea894acc6565a",
+    "commits": [
+      "6638c0aa7df07d68c84efc2aea9278ecaf62d6ad",
+      "e475b5ef4f48303d35c05ea7920f7591532be393"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "e475b5ef4f48303d35c05ea7920f7591532be393",
+        "submitted_at": "2026-11-12T00:46:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "e475b5ef4f48303d35c05ea7920f7591532be393",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-12T00:35:00Z"
+      }
+    ]
+  },
+  {
+    "number": 268,
+    "title": "LFC-1267: Add currency rounding",
+    "body": "Implements LFC-1267.\n\nTested locally and in CI.",
+    "user": {
+      "login": "ichavez-lfc"
+    },
+    "created_at": "2026-11-11T11:40:00Z",
+    "merged_at": "2026-11-11T18:40:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1267",
+      "sha": "df3acdd955b117c996994e4b5e6b4e903667ef88"
+    },
+    "merge_commit_sha": "f415bee2894721d3866ffdbad7274ff8df19af16",
+    "commits": [
+      "18df0f472bcf4b71ad765524ccd9841a6699c20b",
+      "df3acdd955b117c996994e4b5e6b4e903667ef88"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "df3acdd955b117c996994e4b5e6b4e903667ef88",
+        "submitted_at": "2026-11-11T18:20:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "df3acdd955b117c996994e4b5e6b4e903667ef88",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-11T18:10:00Z"
+      }
+    ]
+  },
+  {
+    "number": 269,
+    "title": "LFC-1268: Update fuel surcharge calc",
+    "body": "Implements LFC-1268.\n\nTested locally and in CI.",
+    "user": {
+      "login": "jburns-lfc"
+    },
+    "created_at": "2026-11-11T15:43:00Z",
+    "merged_at": "2026-11-11T18:43:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1268",
+      "sha": "7c64aa02736c25c669577d6ab3c893db22583fb5"
+    },
+    "merge_commit_sha": "0454ba71f6456be5c026ceba6e732676de54d409",
+    "commits": [
+      "95edef2b3db4183b7337e2abfa24b089cef6cac2",
+      "7c64aa02736c25c669577d6ab3c893db22583fb5"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "7c64aa02736c25c669577d6ab3c893db22583fb5",
+        "submitted_at": "2026-11-11T18:14:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "7c64aa02736c25c669577d6ab3c893db22583fb5",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-11T18:13:00Z"
+      }
+    ]
+  },
+  {
+    "number": 270,
+    "title": "LFC-1269: Refactor shipment status webhook",
+    "body": "Implements LFC-1269.\n\nTested locally and in CI.",
+    "user": {
+      "login": "ichavez-lfc"
+    },
+    "created_at": "2026-11-12T10:37:00Z",
+    "merged_at": "2026-11-13T01:37:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1269",
+      "sha": "99acc7dbbbd241d80ba52fec27c1cf5c85352faa"
+    },
+    "merge_commit_sha": "202093330196fb56395fc3d2a1340436c98f41a8",
+    "commits": [
+      "77df205ea9ec0b9692631c0efcad3ca11e281a6c",
+      "99acc7dbbbd241d80ba52fec27c1cf5c85352faa"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "99acc7dbbbd241d80ba52fec27c1cf5c85352faa",
+        "submitted_at": "2026-11-13T00:12:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "99acc7dbbbd241d80ba52fec27c1cf5c85352faa",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-13T01:07:00Z"
+      }
+    ]
+  },
+  {
+    "number": 271,
+    "title": "LFC-1270: Refactor shipment status webhook",
+    "body": "Implements LFC-1270.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amosley-lfc"
+    },
+    "created_at": "2026-11-12T09:17:00Z",
+    "merged_at": "2026-11-12T23:17:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1270",
+      "sha": "52a0f6ed5a01a8b6e20f71f10c134791234d13cf"
+    },
+    "merge_commit_sha": "7c13794c24d9c52b90b8c382c1dcd6b8a8e97f6d",
+    "commits": [
+      "ea04d4c580af7338fd4cf5fa225d7aa1d7547325",
+      "52a0f6ed5a01a8b6e20f71f10c134791234d13cf"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "52a0f6ed5a01a8b6e20f71f10c134791234d13cf",
+        "submitted_at": "2026-11-12T22:05:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "52a0f6ed5a01a8b6e20f71f10c134791234d13cf",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-12T22:47:00Z"
+      }
+    ]
+  },
+  {
+    "number": 272,
+    "title": "LFC-1271: Update EDI 214 parser",
+    "body": "Implements LFC-1271.\n\nTested locally and in CI.",
+    "user": {
+      "login": "jburns-lfc"
+    },
+    "created_at": "2026-11-13T12:09:00Z",
+    "merged_at": "2026-11-14T07:09:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1271",
+      "sha": "d8dd883cee8ac81b0045c3cbf3a1ab802a860d49"
+    },
+    "merge_commit_sha": "69b500b9b0825d66c8471121493f721ced3522e5",
+    "commits": [
+      "1f11a6246ca94d3402b2972bdbd4ce64c67325d9",
+      "d8dd883cee8ac81b0045c3cbf3a1ab802a860d49"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "d8dd883cee8ac81b0045c3cbf3a1ab802a860d49",
+        "submitted_at": "2026-11-14T05:54:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "d8dd883cee8ac81b0045c3cbf3a1ab802a860d49",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-14T06:39:00Z"
+      }
+    ]
+  },
+  {
+    "number": 273,
+    "title": "LFC-1272: Optimize vendor sync job",
+    "body": "Implements LFC-1272.\n\nTested locally and in CI.",
+    "user": {
+      "login": "dschroeder-lfc"
+    },
+    "created_at": "2026-11-13T09:56:00Z",
+    "merged_at": "2026-11-13T23:56:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1272",
+      "sha": "7fc1797ac128db9580791dd0f582421de59e25ef"
+    },
+    "merge_commit_sha": "b2d3b57101f7a224eb5859f334851c3b6fe8a019",
+    "commits": [
+      "cf034734491387749ac30f0c13dc66aa8dd938f3",
+      "7fc1797ac128db9580791dd0f582421de59e25ef"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "7fc1797ac128db9580791dd0f582421de59e25ef",
+        "submitted_at": "2026-11-13T22:59:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "7fc1797ac128db9580791dd0f582421de59e25ef",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-13T23:26:00Z"
+      }
+    ]
+  },
+  {
+    "number": 274,
+    "title": "LFC-1273: Optimize PO approval callback",
+    "body": "Implements LFC-1273.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-13T12:05:00Z",
+    "merged_at": "2026-11-14T15:05:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1273",
+      "sha": "59b30cc714a05b12c313681b58b7b6d34eae0634"
+    },
+    "merge_commit_sha": "768a91f4bda1e497c765ceac1f076cf072e12d31",
+    "commits": [
+      "dfb71cc748329fe97ada586a3ad1c95d52f93731",
+      "59b30cc714a05b12c313681b58b7b6d34eae0634"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "59b30cc714a05b12c313681b58b7b6d34eae0634",
+        "submitted_at": "2026-11-14T14:07:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "59b30cc714a05b12c313681b58b7b6d34eae0634",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-14T14:35:00Z"
+      }
+    ]
+  },
+  {
+    "number": 275,
+    "title": "LFC-1274: Update EDI 214 parser",
+    "body": "Implements LFC-1274.\n\nTested locally and in CI.",
+    "user": {
+      "login": "dschroeder-lfc"
+    },
+    "created_at": "2026-11-16T12:51:00Z",
+    "merged_at": "2026-11-17T04:51:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1274",
+      "sha": "21b770a005870a2a4fce91fab2b76fa34bea92d6"
+    },
+    "merge_commit_sha": "24a05c06880a95b3da6b79eda1509f47a83f4abf",
+    "commits": [
+      "f04584e6e49e57f97cf6e495001122dfb04b90e1",
+      "21b770a005870a2a4fce91fab2b76fa34bea92d6"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "21b770a005870a2a4fce91fab2b76fa34bea92d6",
+        "submitted_at": "2026-11-17T04:33:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "21b770a005870a2a4fce91fab2b76fa34bea92d6",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-17T04:21:00Z"
+      }
+    ]
+  },
+  {
+    "number": 276,
+    "title": "LFC-1275: Add GL posting adapter",
+    "body": "Implements LFC-1275.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mvilla-lfc"
+    },
+    "created_at": "2026-11-16T10:54:00Z",
+    "merged_at": "2026-11-17T16:54:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1275",
+      "sha": "e60d28466dc7a2a8c571ef71622da3612026bf4a"
+    },
+    "merge_commit_sha": "a73c3d85b5866c84318fe719d5120ace96659dc5",
+    "commits": [
+      "99ba3f9dac4eb40f6c225c2df92cd32bc9985695",
+      "e60d28466dc7a2a8c571ef71622da3612026bf4a"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "e60d28466dc7a2a8c571ef71622da3612026bf4a",
+        "submitted_at": "2026-11-17T16:34:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "e60d28466dc7a2a8c571ef71622da3612026bf4a",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-17T16:24:00Z"
+      }
+    ]
+  },
+  {
+    "number": 277,
+    "title": "LFC-1276: Optimize shipment status webhook",
+    "body": "Implements LFC-1276.\n\nTested locally and in CI.",
+    "user": {
+      "login": "tcline-lfc"
+    },
+    "created_at": "2026-11-16T10:39:00Z",
+    "merged_at": "2026-11-17T08:39:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1276",
+      "sha": "bf19e6fa4336b9c0f56c60cee53b1d5793a7c722"
+    },
+    "merge_commit_sha": "9de64abee838e9d82defdbfdc160db666db4414b",
+    "commits": [
+      "02ac5071fa470a03284c29eb4874bd3960732460",
+      "bf19e6fa4336b9c0f56c60cee53b1d5793a7c722"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "bf19e6fa4336b9c0f56c60cee53b1d5793a7c722",
+        "submitted_at": "2026-11-17T07:47:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "bf19e6fa4336b9c0f56c60cee53b1d5793a7c722",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-17T08:09:00Z"
+      }
+    ]
+  },
+  {
+    "number": 278,
+    "title": "LFC-1277: Optimize vendor sync job",
+    "body": "Implements LFC-1277.\n\nTested locally and in CI.",
+    "user": {
+      "login": "rdillon-lfc"
+    },
+    "created_at": "2026-11-17T10:49:00Z",
+    "merged_at": "2026-11-18T05:49:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1277",
+      "sha": "228498091723a8a7b55f544b716013c4cc0f4bb4"
+    },
+    "merge_commit_sha": "5b95c4cd7be87887de699ba05a92201ba5f97cb4",
+    "commits": [
+      "c6a5f7c1e6c52e0e2df8f110d96e0241ab614302",
+      "228498091723a8a7b55f544b716013c4cc0f4bb4"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "228498091723a8a7b55f544b716013c4cc0f4bb4",
+        "submitted_at": "2026-11-18T04:19:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "228498091723a8a7b55f544b716013c4cc0f4bb4",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-18T05:19:00Z"
+      }
+    ]
+  },
+  {
+    "number": 279,
+    "title": "LFC-1278: Fix GL posting adapter",
+    "body": "Implements LFC-1278.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-17T12:55:00Z",
+    "merged_at": "2026-11-17T18:55:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1278",
+      "sha": "b3d2c345cd52a7e583f3aeea63a267bd84a490ad"
+    },
+    "merge_commit_sha": "1747b659c42856c13e2a685b144265d64815d505",
+    "commits": [
+      "8182e5aa66fd1719ff2f05ca640fd1a9478fc13f",
+      "b3d2c345cd52a7e583f3aeea63a267bd84a490ad"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "b3d2c345cd52a7e583f3aeea63a267bd84a490ad",
+        "submitted_at": "2026-11-17T18:27:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "b3d2c345cd52a7e583f3aeea63a267bd84a490ad",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-17T18:25:00Z"
+      }
+    ]
+  },
+  {
+    "number": 280,
+    "title": "LFC-1279: Optimize SFTP key rotation",
+    "body": "Implements LFC-1279.\n\nTested locally and in CI.",
+    "user": {
+      "login": "jburns-lfc"
+    },
+    "created_at": "2026-11-18T14:02:00Z",
+    "merged_at": "2026-11-19T16:02:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1279",
+      "sha": "fdefd2d91edb004eaef112bee626e06f7512aaf7"
+    },
+    "merge_commit_sha": "f70fbe345c3983b687b0a5a0ef9aca82754141ce",
+    "commits": [
+      "fea541a81736136ecc8dcd8600ade9e5ea85a419",
+      "fdefd2d91edb004eaef112bee626e06f7512aaf7"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "fdefd2d91edb004eaef112bee626e06f7512aaf7",
+        "submitted_at": "2026-11-19T15:47:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "fdefd2d91edb004eaef112bee626e06f7512aaf7",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-19T15:32:00Z"
+      }
+    ]
+  },
+  {
+    "number": 281,
+    "title": "LFC-1280: Refactor shipment status webhook",
+    "body": "Implements LFC-1280.\n\nTested locally and in CI.",
+    "user": {
+      "login": "mvilla-lfc"
+    },
+    "created_at": "2026-11-18T11:24:00Z",
+    "merged_at": "2026-11-18T22:24:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1280",
+      "sha": "98a47753039d638b310da81ce0c037142f16b8a6"
+    },
+    "merge_commit_sha": "837de9884049a5a30e5a78ad54bc74e75c6cd336",
+    "commits": [
+      "f4a5572cf80c9158c0309ff3ff5a1835cffa5fe9",
+      "98a47753039d638b310da81ce0c037142f16b8a6"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "98a47753039d638b310da81ce0c037142f16b8a6",
+        "submitted_at": "2026-11-18T21:28:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "98a47753039d638b310da81ce0c037142f16b8a6",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-18T21:54:00Z"
+      }
+    ]
+  },
+  {
+    "number": 282,
+    "title": "LFC-1281: Add audit log fields",
+    "body": "Implements LFC-1281.\n\nTested locally and in CI.",
+    "user": {
+      "login": "rdillon-lfc"
+    },
+    "created_at": "2026-11-18T09:34:00Z",
+    "merged_at": "2026-11-19T03:34:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1281",
+      "sha": "c58dd869a6c4af2b8cd8076f512a82e0065e136d"
+    },
+    "merge_commit_sha": "5b8c938a6a16c13773badb13d601184273a92cf9",
+    "commits": [
+      "0184256fa4f093ae2fd5c7fd7990810e3024bd6f",
+      "c58dd869a6c4af2b8cd8076f512a82e0065e136d"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "c58dd869a6c4af2b8cd8076f512a82e0065e136d",
+        "submitted_at": "2026-11-19T02:54:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "c58dd869a6c4af2b8cd8076f512a82e0065e136d",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-19T03:04:00Z"
+      }
+    ]
+  },
+  {
+    "number": 283,
+    "title": "LFC-1282: Fix currency rounding",
+    "body": "Implements LFC-1282.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lyoung-lfc"
+    },
+    "created_at": "2026-11-19T10:59:00Z",
+    "merged_at": "2026-11-20T09:59:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1282",
+      "sha": "79b890081008b36c65168cd44a6583bbe6aeee9a"
+    },
+    "merge_commit_sha": "79fe40f7ed88b1a31acc31d270994895c6ce3f6a",
+    "commits": [
+      "87842d8a145cf1ad2beeaff3c24b9a6f383e98d1",
+      "79b890081008b36c65168cd44a6583bbe6aeee9a"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "79b890081008b36c65168cd44a6583bbe6aeee9a",
+        "submitted_at": "2026-11-20T08:52:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "79b890081008b36c65168cd44a6583bbe6aeee9a",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-20T09:29:00Z"
+      }
+    ]
+  },
+  {
+    "number": 284,
+    "title": "LFC-1283: Add EDI 214 parser",
+    "body": "Implements LFC-1283.\n\nTested locally and in CI.",
+    "user": {
+      "login": "kjones-lfc"
+    },
+    "created_at": "2026-11-19T11:12:00Z",
+    "merged_at": "2026-11-19T22:12:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1283",
+      "sha": "f25368b17c1cd717a58e4f79a587df0b51f74cc7"
+    },
+    "merge_commit_sha": "562c3352949d5abe772b873a8121e3f63d8e5b90",
+    "commits": [
+      "9ff218ae741adc67b18f746927265e40309dd26c",
+      "f25368b17c1cd717a58e4f79a587df0b51f74cc7"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "f25368b17c1cd717a58e4f79a587df0b51f74cc7",
+        "submitted_at": "2026-11-19T21:26:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "f25368b17c1cd717a58e4f79a587df0b51f74cc7",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-19T21:42:00Z"
+      }
+    ]
+  },
+  {
+    "number": 285,
+    "title": "LFC-1284: Optimize audit log fields",
+    "body": "Implements LFC-1284.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-11-19T09:26:00Z",
+    "merged_at": "2026-11-20T07:26:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1284",
+      "sha": "77baa8e4800a08c64c7223237c3960472b924a09"
+    },
+    "merge_commit_sha": "c8df19419c7f7b91477f5a1a69379a8c6b30df5a",
+    "commits": [
+      "0dbac2cebb8905916bb8d5440d1c5774dce3298a",
+      "77baa8e4800a08c64c7223237c3960472b924a09"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "77baa8e4800a08c64c7223237c3960472b924a09",
+        "submitted_at": "2026-11-20T06:48:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "77baa8e4800a08c64c7223237c3960472b924a09",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-20T06:56:00Z"
+      }
+    ]
+  },
+  {
+    "number": 286,
+    "title": "LFC-1285: Harden payment batch retry",
+    "body": "Implements LFC-1285.\n\nTested locally and in CI.",
+    "user": {
+      "login": "jburns-lfc"
+    },
+    "created_at": "2026-11-20T13:11:00Z",
+    "merged_at": "2026-11-20T18:11:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1285",
+      "sha": "f202124c4201025cce62ed559311ab54c70cfc18"
+    },
+    "merge_commit_sha": "66dcae6f84ebfb7b876a06447ab823735e56f747",
+    "commits": [
+      "fa1327d62474651aa074da07af6b80d8a6a1868e",
+      "f202124c4201025cce62ed559311ab54c70cfc18"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "f202124c4201025cce62ed559311ab54c70cfc18",
+        "submitted_at": "2026-11-20T17:58:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "f202124c4201025cce62ed559311ab54c70cfc18",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-20T17:41:00Z"
+      }
+    ]
+  },
+  {
+    "number": 287,
+    "title": "LFC-1286: Harden audit log fields",
+    "body": "Implements LFC-1286.\n\nTested locally and in CI.",
+    "user": {
+      "login": "rburnett-lfc"
+    },
+    "created_at": "2026-11-20T10:16:00Z",
+    "merged_at": "2026-11-21T00:16:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1286",
+      "sha": "ccb6294b891f1c813d302c06c9465fa153355644"
+    },
+    "merge_commit_sha": "588948b2781077ae1dd87f5529562f1e79b10423",
+    "commits": [
+      "fe37d4bc2cd6fb6e22f5df474c7da86a3872a07b",
+      "ccb6294b891f1c813d302c06c9465fa153355644"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "ccb6294b891f1c813d302c06c9465fa153355644",
+        "submitted_at": "2026-11-20T23:10:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "ccb6294b891f1c813d302c06c9465fa153355644",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-20T23:46:00Z"
+      }
+    ]
+  },
+  {
+    "number": 288,
+    "title": "LFC-1287: Refactor vendor sync job",
+    "body": "Implements LFC-1287.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-23T15:28:00Z",
+    "merged_at": "2026-11-24T05:28:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1287",
+      "sha": "e2eff01ad1b73209be4383f55abef609eb1c2a35"
+    },
+    "merge_commit_sha": "9c4de6dc83a2658d9343eaa60f6cca8ade2d8de9",
+    "commits": [
+      "fb834283f8678a992abaf45d5e770a0701b521bb",
+      "e2eff01ad1b73209be4383f55abef609eb1c2a35"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "e2eff01ad1b73209be4383f55abef609eb1c2a35",
+        "submitted_at": "2026-11-24T04:50:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "e2eff01ad1b73209be4383f55abef609eb1c2a35",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-24T04:58:00Z"
+      }
+    ]
+  },
+  {
+    "number": 289,
+    "title": "LFC-1288: Fix SFTP key rotation",
+    "body": "Implements LFC-1288.\n\nTested locally and in CI.",
+    "user": {
+      "login": "astevens-lfc"
+    },
+    "created_at": "2026-11-23T10:06:00Z",
+    "merged_at": "2026-11-23T16:06:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1288",
+      "sha": "bfc7d1e32d0f067e9e1bc4ab4fb0fa2a6cc3aa85"
+    },
+    "merge_commit_sha": "f5aefa9fb823d232d55a62479efdc050217343b5",
+    "commits": [
+      "f27e72875d2626a3d78b23250173baf8dc5749df",
+      "bfc7d1e32d0f067e9e1bc4ab4fb0fa2a6cc3aa85"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "bfc7d1e32d0f067e9e1bc4ab4fb0fa2a6cc3aa85",
+        "submitted_at": "2026-11-23T15:15:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "bfc7d1e32d0f067e9e1bc4ab4fb0fa2a6cc3aa85",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-23T15:36:00Z"
+      }
+    ]
+  },
+  {
+    "number": 290,
+    "title": "LFC-1289: Add shipment status webhook",
+    "body": "Implements LFC-1289.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-23T13:29:00Z",
+    "merged_at": "2026-11-24T02:29:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1289",
+      "sha": "7021b043c0ca9f670db1fd93ba5355ab0b577a3d"
+    },
+    "merge_commit_sha": "59e286fdf409077c18d6ed1385d2ff1f67a4a07b",
+    "commits": [
+      "4dda1f3f96326cd3d3fec2462e45934416bedbfe",
+      "7021b043c0ca9f670db1fd93ba5355ab0b577a3d"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "7021b043c0ca9f670db1fd93ba5355ab0b577a3d",
+        "submitted_at": "2026-11-24T01:03:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "7021b043c0ca9f670db1fd93ba5355ab0b577a3d",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-24T01:59:00Z"
+      }
+    ]
+  },
+  {
+    "number": 291,
+    "title": "LFC-1290: Update carrier rate lookup",
+    "body": "Implements LFC-1290.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lyoung-lfc"
+    },
+    "created_at": "2026-11-24T14:04:00Z",
+    "merged_at": "2026-11-25T04:04:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1290",
+      "sha": "01e941a17a135c3f28a880752755fcda80fc3b42"
+    },
+    "merge_commit_sha": "19c561fed7e12fef1fb04c3e268ce1445fe992f4",
+    "commits": [
+      "ee47860d97a700ce1f1d4660cc2b9c655e986c10",
+      "01e941a17a135c3f28a880752755fcda80fc3b42"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "01e941a17a135c3f28a880752755fcda80fc3b42",
+        "submitted_at": "2026-11-25T03:49:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "01e941a17a135c3f28a880752755fcda80fc3b42",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-25T03:34:00Z"
+      }
+    ]
+  },
+  {
+    "number": 292,
+    "title": "LFC-1291: Update audit log fields",
+    "body": "Implements LFC-1291.\n\nTested locally and in CI.",
+    "user": {
+      "login": "csmith-lfc"
+    },
+    "created_at": "2026-11-24T15:11:00Z",
+    "merged_at": "2026-11-25T04:11:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1291",
+      "sha": "be63b18043efb0261b92a503fcf53d7b47e03c18"
+    },
+    "merge_commit_sha": "15717339c8a5694dec010c807aa1c6b3a6e799b4",
+    "commits": [
+      "dccd43e371f47b6ee5a36ab886abd4c705e02e01",
+      "be63b18043efb0261b92a503fcf53d7b47e03c18"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "be63b18043efb0261b92a503fcf53d7b47e03c18",
+        "submitted_at": "2026-11-25T03:19:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "be63b18043efb0261b92a503fcf53d7b47e03c18",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-25T03:41:00Z"
+      }
+    ]
+  },
+  {
+    "number": 293,
+    "title": "LFC-1292: Optimize EDI 214 parser",
+    "body": "Implements LFC-1292.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-24T13:12:00Z",
+    "merged_at": "2026-11-24T23:12:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1292",
+      "sha": "41cce231ef5e9ba5890f1648e85e609651e44798"
+    },
+    "merge_commit_sha": "2a07f0bafa72569a6b3f3f06169616cc3469cf0d",
+    "commits": [
+      "2547e5449cd34134e2446e0bdb7504ad70e252df",
+      "41cce231ef5e9ba5890f1648e85e609651e44798"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "41cce231ef5e9ba5890f1648e85e609651e44798",
+        "submitted_at": "2026-11-24T22:13:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "41cce231ef5e9ba5890f1648e85e609651e44798",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-24T22:42:00Z"
+      }
+    ]
+  },
+  {
+    "number": 294,
+    "title": "LFC-1293: Optimize carrier rate lookup",
+    "body": "Implements LFC-1293.\n\nTested locally and in CI.",
+    "user": {
+      "login": "astevens-lfc"
+    },
+    "created_at": "2026-11-25T10:16:00Z",
+    "merged_at": "2026-11-25T14:16:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1293",
+      "sha": "4e1748499d0f00b7e5497cd2d8d8b5344fe772a3"
+    },
+    "merge_commit_sha": "8e34880494f7ec136990520bbb85a4a4c9c99c6e",
+    "commits": [
+      "a4b87f2192ff3baf05996b5bd4a4b0e7d780997b",
+      "4e1748499d0f00b7e5497cd2d8d8b5344fe772a3"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "4e1748499d0f00b7e5497cd2d8d8b5344fe772a3",
+        "submitted_at": "2026-11-25T13:47:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "4e1748499d0f00b7e5497cd2d8d8b5344fe772a3",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-25T13:46:00Z"
+      }
+    ]
+  },
+  {
+    "number": 295,
+    "title": "LFC-1294: Harden currency rounding",
+    "body": "Implements LFC-1294.\n\nTested locally and in CI.",
+    "user": {
+      "login": "sharris-lfc"
+    },
+    "created_at": "2026-11-25T10:31:00Z",
+    "merged_at": "2026-11-26T01:31:00Z",
+    "merged_by": {
+      "login": "mdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1294",
+      "sha": "6c12eb7c99f5e2549af4221f93c6cdb77e57376a"
+    },
+    "merge_commit_sha": "1683fd3491ea997eb1ac532dcb1e34370a865079",
+    "commits": [
+      "74fb60a707bfd7adeeaaf0a18337711617984dd9",
+      "6c12eb7c99f5e2549af4221f93c6cdb77e57376a"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "6c12eb7c99f5e2549af4221f93c6cdb77e57376a",
+        "submitted_at": "2026-11-26T01:06:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "6c12eb7c99f5e2549af4221f93c6cdb77e57376a",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-26T01:01:00Z"
+      }
+    ]
+  },
+  {
+    "number": 296,
+    "title": "LFC-1295: Harden GL posting adapter",
+    "body": "Implements LFC-1295.\n\nTested locally and in CI.",
+    "user": {
+      "login": "amoreno-lfc"
+    },
+    "created_at": "2026-11-26T09:26:00Z",
+    "merged_at": "2026-11-26T12:26:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1295",
+      "sha": "22815ce842e9ac660bbf36e77eb71459d952797f"
+    },
+    "merge_commit_sha": "2c910395f58d837e14704231cfb21bffac41b2d5",
+    "commits": [
+      "847378ab7bbffa31b6a2dc03d9dda5a21f8db23a",
+      "22815ce842e9ac660bbf36e77eb71459d952797f"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "22815ce842e9ac660bbf36e77eb71459d952797f",
+        "submitted_at": "2026-11-26T11:04:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "22815ce842e9ac660bbf36e77eb71459d952797f",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-26T11:56:00Z"
+      }
+    ]
+  },
+  {
+    "number": 297,
+    "title": "LFC-1296: Optimize payment batch retry",
+    "body": "Implements LFC-1296.\n\nTested locally and in CI.",
+    "user": {
+      "login": "lharvey-lfc"
+    },
+    "created_at": "2026-11-26T15:37:00Z",
+    "merged_at": "2026-11-27T08:37:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1296",
+      "sha": "7c15653ccb3bc9a9e624052280f8556c31021a08"
+    },
+    "merge_commit_sha": "c46d72e64063e7be7957414f668d20f0ffd89175",
+    "commits": [
+      "76b2ca6b31a698ca0c2b580aa743d981642b0d22",
+      "7c15653ccb3bc9a9e624052280f8556c31021a08"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "7c15653ccb3bc9a9e624052280f8556c31021a08",
+        "submitted_at": "2026-11-27T07:38:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "7c15653ccb3bc9a9e624052280f8556c31021a08",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-27T08:07:00Z"
+      }
+    ]
+  },
+  {
+    "number": 298,
+    "title": "LFC-1297: Refactor carrier rate lookup",
+    "body": "Implements LFC-1297.\n\nTested locally and in CI.",
+    "user": {
+      "login": "gmoody-lfc"
+    },
+    "created_at": "2026-11-26T10:34:00Z",
+    "merged_at": "2026-11-27T03:34:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1297",
+      "sha": "59b5f137ac522dd3ec3dedcba5c52431c8fd8453"
+    },
+    "merge_commit_sha": "8d1683485e1cfd92693bdab3586be744ee1e31a2",
+    "commits": [
+      "dbc721b44eea2517b8920864c610340638f5d476",
+      "59b5f137ac522dd3ec3dedcba5c52431c8fd8453"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "59b5f137ac522dd3ec3dedcba5c52431c8fd8453",
+        "submitted_at": "2026-11-27T02:30:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "59b5f137ac522dd3ec3dedcba5c52431c8fd8453",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-27T03:04:00Z"
+      }
+    ]
+  },
+  {
+    "number": 299,
+    "title": "LFC-1298: Harden vendor sync job",
+    "body": "Implements LFC-1298.\n\nTested locally and in CI.",
+    "user": {
+      "login": "shumphrey-lfc"
+    },
+    "created_at": "2026-11-27T12:40:00Z",
+    "merged_at": "2026-11-28T17:40:00Z",
+    "merged_by": {
+      "login": "gmoody-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1298",
+      "sha": "3b976bc046e0a2dcf2910a8d11b8d2090cf93d9c"
+    },
+    "merge_commit_sha": "f349fb815a0eb7c1fc2d0048f566afc9a072b0e7",
+    "commits": [
+      "e635f29813c06f6b0d60036547b92c3f0c9a40ba",
+      "3b976bc046e0a2dcf2910a8d11b8d2090cf93d9c"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "gmoody-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "3b976bc046e0a2dcf2910a8d11b8d2090cf93d9c",
+        "submitted_at": "2026-11-28T16:37:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "3b976bc046e0a2dcf2910a8d11b8d2090cf93d9c",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-28T17:10:00Z"
+      }
+    ]
+  },
+  {
+    "number": 300,
+    "title": "LFC-1299: Harden fuel surcharge calc",
+    "body": "Implements LFC-1299.\n\nTested locally and in CI.",
+    "user": {
+      "login": "chahn-lfc"
+    },
+    "created_at": "2026-11-27T14:02:00Z",
+    "merged_at": "2026-11-27T21:02:00Z",
+    "merged_by": {
+      "login": "mvilla-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1299",
+      "sha": "8b96ef37b3554b53a1732bf86d4f83479beac6b3"
+    },
+    "merge_commit_sha": "9659f97aa8b17bc7f09929b530b7889b7d7a129f",
+    "commits": [
+      "0805cc850d7b69366a01a32cb41983196c6f2e46",
+      "8b96ef37b3554b53a1732bf86d4f83479beac6b3"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mvilla-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "8b96ef37b3554b53a1732bf86d4f83479beac6b3",
+        "submitted_at": "2026-11-27T20:17:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "8b96ef37b3554b53a1732bf86d4f83479beac6b3",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-27T20:32:00Z"
+      }
+    ]
+  },
+  {
+    "number": 301,
+    "title": "LFC-1300: Harden carrier rate lookup",
+    "body": "Implements LFC-1300.\n\nTested locally and in CI.",
+    "user": {
+      "login": "csmith-lfc"
+    },
+    "created_at": "2026-11-27T14:31:00Z",
+    "merged_at": "2026-11-28T09:31:00Z",
+    "merged_by": {
+      "login": "mstark-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1300",
+      "sha": "b70c441e10881d014ce3e66439783b2332c943b0"
+    },
+    "merge_commit_sha": "a12e7b0d61d2d07ced332e81613e9c9528aa7c08",
+    "commits": [
+      "d5d5963395cd1a6be7e4e0974e9040e9c3f3706d",
+      "b70c441e10881d014ce3e66439783b2332c943b0"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "mstark-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "b70c441e10881d014ce3e66439783b2332c943b0",
+        "submitted_at": "2026-11-28T09:21:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "b70c441e10881d014ce3e66439783b2332c943b0",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-28T09:01:00Z"
+      }
+    ]
+  },
+  {
+    "number": 302,
+    "title": "LFC-1301: Fix EDI 214 parser",
+    "body": "Implements LFC-1301.\n\nTested locally and in CI.",
+    "user": {
+      "login": "rburnett-lfc"
+    },
+    "created_at": "2026-11-30T14:41:00Z",
+    "merged_at": "2026-11-30T16:41:00Z",
+    "merged_by": {
+      "login": "avaldez-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1301",
+      "sha": "0dbdaa0e6b4fde5f077c25ba73837a3b7fcd1996"
+    },
+    "merge_commit_sha": "e524135d7d6c2fea3ea28753a36c9176bcdbdc3e",
+    "commits": [
+      "b6a7b3d23b36b95c48187b044b29b4ec942428e7",
+      "0dbdaa0e6b4fde5f077c25ba73837a3b7fcd1996"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "avaldez-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "0dbdaa0e6b4fde5f077c25ba73837a3b7fcd1996",
+        "submitted_at": "2026-11-30T16:13:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "0dbdaa0e6b4fde5f077c25ba73837a3b7fcd1996",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-30T16:11:00Z"
+      }
+    ]
+  },
+  {
+    "number": 303,
+    "title": "LFC-1302: Fix fuel surcharge calc",
+    "body": "Implements LFC-1302.\n\nTested locally and in CI.",
+    "user": {
+      "login": "nbell-lfc"
+    },
+    "created_at": "2026-11-30T10:19:00Z",
+    "merged_at": "2026-11-30T17:00:00Z",
+    "merged_by": {
+      "login": "kdavis-lfc"
+    },
+    "base": {
+      "ref": "main"
+    },
+    "head": {
+      "ref": "feature/lfc-1302",
+      "sha": "196abe251ac7b174b51631c27bac4e804384372e"
+    },
+    "merge_commit_sha": "22d6150c6d6dbfd732148c6a26615d803cf66a14",
+    "commits": [
+      "bc4d98ca1aeb1fe1c612d9b06da8867ec9b513ec",
+      "196abe251ac7b174b51631c27bac4e804384372e"
+    ],
+    "reviews": [
+      {
+        "user": {
+          "login": "kdavis-lfc"
+        },
+        "state": "APPROVED",
+        "commit_id": "196abe251ac7b174b51631c27bac4e804384372e",
+        "submitted_at": "2026-11-30T16:15:00Z"
+      }
+    ],
+    "check_runs": [
+      {
+        "name": "test",
+        "head_sha": "196abe251ac7b174b51631c27bac4e804384372e",
+        "status": "completed",
+        "conclusion": "success",
+        "completed_at": "2026-11-30T16:30:00Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+department,allowed_entitlement
+Executive,ap_payment_approve
+Executive,gl_journal_approve
+Executive,readonly
+Finance & Accounting,ap_invoice_enter
+Finance & Accounting,ap_payment_approve
+Finance & Accounting,gl_journal_approve
+Finance & Accounting,gl_journal_post
+Finance & Accounting,readonly
+HR & Payroll,payroll_approve
+HR & Payroll,payroll_maintain
+HR & Payroll,readonly
+IT Operations,GRP-PRIV-GlobalAdmins
+IT Operations,GRP-PRIV-ServerAdmins
+IT Operations,GRP-PRIV-UserAdmins
+IT Operations,erp_config_admin
+IT Operations,erp_user_admin
+Operations & Logistics,goods_receipt
+Operations & Logistics,readonly
+Procurement,po_approve
+Procurement,po_create
+Procurement,readonly
+Procurement,vendor_maintain
